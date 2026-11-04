@@ -49,6 +49,6 @@ Open `notebooks/eurovision_voting_analysis.ipynb` and select *Restart Kernel and
 
 Everyone works in the same notebook, in their own section. To avoid merge conflicts, only one person should change it at a time, and everyone should run `git pull` first.
 
-- Kelly: data preprocessing and network analysis (Sections 1-10)
-- Soyeong: statistical analysis (Section 11)
+- Soyeong: data preprocessing and network analysis (Sections 1-10)
+- Kelly: statistical analysis (Section 11)
 - Fiona: clustering and temporal analysis (Section 12)
