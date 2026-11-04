@@ -8,7 +8,7 @@ This plan replaces the original implementation plan. Data preparation and networ
 
 ## 1. What You Need to Know First
 
-- **Roles changed.** Soyeong did data and network analysis. Kelly now does statistics. Fiona does clustering, temporal analysis, and poster figures.
+- **Roles changed.** Soyeong did data and network analysis. Kelly now does statistics. Fiona does clustering and temporal analysis. We make the poster together.
 - **There is one notebook.** All work goes in `notebooks/eurovision_voting_analysis.ipynb`, because the course requires the notebook to run from top to bottom.
 - **Graded work must be reproducible.** Every figure on the poster must be created by the notebook.
 - **We each answer questions individually.** Everyone should be able to explain the whole analysis, not only their own section.
@@ -24,7 +24,7 @@ This plan replaces the original implementation plan. Data preparation and networ
 | Network and PageRank | Which countries and relationships stand out? | Soyeong |
 | Monte Carlo tests | Which repeated high scores go beyond chance? | Kelly |
 | Communities and temporal analysis | Which groups and relationships persist, fade, or emerge? | Fiona |
-| Poster | What is the answer, shown clearly? | Fiona, with the whole team |
+| Poster | What is the answer, shown clearly? | Whole team |
 
 We should agree on the secondary question before seeing the results. A surprising public result should not change the main question afterwards.
 
@@ -46,7 +46,7 @@ All milestones are presented to the instructor in person.
 | Date | Milestone | Team goal |
 | --- | --- | --- |
 | November 5 | Plan | Held |
-| December 17 | Analysis progress report | Monte Carlo results, community results, and a draft main figure |
+| December 17 | Analysis progress report | Monte Carlo results and community results |
 | January 14 | Story draft for peer critique | A poster draft and a clear main message |
 | January 28 or February 4 | Final presentation | Final notebook, poster, and individual question preparation |
 
@@ -72,7 +72,7 @@ All milestones are presented to the instructor in person.
 | 10 | Findings so far | Soyeong | Done |
 | 11 | Statistical analysis | Kelly | To do |
 | 12 | Clustering and temporal analysis | Fiona | To do |
-| 13 | Poster figures | Fiona | To do |
+| 13 | Poster figures | Whole team | To do |
 | 14 (to add) | Conclusions | Whole team | To do |
 
 ### Files
@@ -158,11 +158,11 @@ All milestones are presented to the instructor in person.
 
 **Tools:** NumPy, Pandas, SciPy
 
-**Hand off to Fiona:** the list of statistically unusual pairs, with their evidence.
+**Hand off to Fiona and the team:** the list of statistically unusual pairs, with their evidence.
 
-## 7. Fiona: Clustering, Temporal Analysis, and Poster Figures (Sections 12-13)
+## 7. Fiona: Clustering and Temporal Analysis (Section 12)
 
-**Goal:** Show whether communities and relationships remain stable, then turn the analysis into figures.
+**Goal:** Show whether communities and relationships remain stable.
 
 ### Community and temporal analysis
 
@@ -186,23 +186,6 @@ The draft requires at least 2 opportunities in both periods. These thresholds ar
 
 **K-means is the first thing to reduce if time runs short.** It overlaps with community detection. If used, explain how missing participation is handled and how the number of clusters was chosen.
 
-### Poster figures
-
-1. Agree on the one-sentence main message with the team.
-2. Create every figure in Section 13 and save it to `visualization/poster/`.
-3. Reuse the same country order and positions across periods.
-4. Add the research question, the null model, and the limitations to the poster.
-
-**Proposed poster layout (to be agreed)**
-
-| Part | Content | Why |
-| --- | --- | --- |
-| Main | Country x country matrix, ordered by community, with yearly detail in each cell | It can show nearly all relationships without becoming unreadable |
-| Supporting | Network of the persistent and statistically unusual relationships | It keeps the network view promised in our pitch |
-| Stories | 2-3 selected relationships | They make the findings memorable |
-
-The draft network code is in Section 9 and can be reused.
-
 **Save to `results/clustering/`**
 
 - `community_results.csv`
@@ -211,7 +194,30 @@ The draft network code is in Section 9 and can be reused.
 
 **Tools:** NetworkX, scikit-learn, Pandas, Matplotlib
 
-## 8. Soyeong: Remaining Work
+## 8. Poster and Remaining Work
+
+### Poster (whole team)
+
+We make one poster together. Once Fiona's analysis is done, and by the end of December at the latest, we will meet to decide who does what. The story draft is due on January 14, so we should not start later than that.
+
+Requirements for the poster:
+
+1. Agree on a one-sentence main message as a team.
+2. Create every figure in Section 13 of the notebook and save it to `visualization/poster/`.
+3. Reuse the same country order and positions across periods.
+4. Include the research question, the null model, and the limitations.
+
+**Layout idea to discuss**
+
+| Part | Content | Why |
+| --- | --- | --- |
+| Main | Country x country matrix, ordered by community, with yearly detail in each cell | It can show nearly all relationships without becoming unreadable |
+| Supporting | Network of the persistent and statistically unusual relationships | It keeps the network view promised in our pitch |
+| Stories | 2-3 selected relationships | They make the findings memorable |
+
+The draft network code in Section 9 of the notebook can be reused.
+
+### Soyeong
 
 1. Support questions about the data and network sections.
 2. Check that each merge still runs from top to bottom.
@@ -262,17 +268,19 @@ git switch -c your-branch-name
 | Target | Kelly | Fiona | Soyeong |
 | --- | --- | --- | --- |
 | Now | Choose the null model and test rules | Choose the community method and classification rules | Hand over the code |
-| By December 17 | Complete jury tests | Complete community detection and a draft main figure | Check that merges run |
-| Between December 17 and January 14 | Run the public comparison | Complete classification and poster draft | Help write conclusions |
-| Before January 14 | Check the statistical text | Prepare figures for peer critique | Test the notebook on a fresh clone |
-| Before the final presentation | Finalize results | Finalize poster figures | Run the final full check |
+| By December 17 | Complete jury tests | Complete community detection | Check that merges run |
+| By the end of December | Run the public comparison | Complete classification | Help write conclusions |
+| Before January 14 | Check the statistical text | Check the temporal text | Test the notebook on a fresh clone |
+| Before the final presentation | Finalize results | Finalize results | Run the final full check |
+
+**Whole team:** Meet about the poster once Fiona's analysis is done, and by the end of December at the latest. Prepare a poster draft for January 14, then finalize the poster and presentation.
 
 ## 11. Open Questions
 
 **For the team**
 
 1. Do we add the secondary public question?
-2. Do we use the matrix as the main figure?
+2. Do we use the matrix as the main figure, and who does which poster task? We will decide after Fiona's analysis, and by the end of December at the latest.
 3. What are the final test and classification rules?
 4. Who presents each part?
 
