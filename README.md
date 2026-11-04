@@ -16,7 +16,7 @@ A statistical and network analysis of Eurovision jury voting alliances.
 ```text
 data/raw/              Source data used by the analysis (do not edit)
 data/processed/        cleaned_votes.csv, voting_opportunities.csv
-notebooks/             Analysis notebooks, run in numeric order
+notebooks/             eurovision_voting_analysis.ipynb, the full analysis
 results/network/       Network files, PageRank results, draft network figure
 results/statistics/    Statistical test results
 results/clustering/    Clustering and temporal results
@@ -30,7 +30,7 @@ python3 -m pip install -r requirements.txt
 python3 -m jupyter lab
 ```
 
-Open the notebooks from the `notebooks` folder. Their file paths are relative to it.
+Open `notebooks/eurovision_voting_analysis.ipynb` and select *Restart Kernel and Run All Cells*. It runs from the raw data and creates every processed file and figure. Its file paths are relative to the `notebooks` folder.
 
 ## Using the data
 
@@ -47,6 +47,8 @@ Open the notebooks from the `notebooks` folder. Their file paths are relative to
 
 ## Team
 
-- Kelly: data preprocessing and network analysis
-- Soyeong: statistical analysis
-- Fiona: clustering and temporal analysis
+Everyone works in the same notebook, in their own section. To avoid merge conflicts, only one person should change it at a time, and everyone should run `git pull` first.
+
+- Kelly: data preprocessing and network analysis (Sections 1-10)
+- Soyeong: statistical analysis (Section 11)
+- Fiona: clustering and temporal analysis (Section 12)
