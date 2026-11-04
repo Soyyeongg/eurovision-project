@@ -41,7 +41,7 @@ Open `notebooks/eurovision_voting_analysis.ipynb` and select *Restart Kernel and
 - `weight` is the raw average normalized score per eligible opportunity.
 - `adjusted_weight` pulls low-opportunity pairs toward the overall mean, using `PRIOR_STRENGTH = 3`.
 - `pagerank_adjusted` is the main PageRank value. `pagerank_raw` is kept for comparison.
-- `public_opportunities.csv` keeps all 9,076 public votes. Filter to `excluded_public_voter == False` for analysis, which leaves 8,770. Rest of the World and San Marino are excluded, and other substitute public results may remain (see Section 10A of the notebook).
+- `public_opportunities.csv` keeps all 9,076 public votes. Filter to `excluded_public_voter == False` for analysis, which leaves 8,770. Rest of the World and San Marino are excluded, and other substitute public results may remain (see Section 5A of the notebook).
 
 ## Data source
 
