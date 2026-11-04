@@ -1,0 +1,52 @@
+# 12 Points Forever?
+
+A statistical and network analysis of Eurovision jury voting alliances.
+
+**Research question:** Do Eurovision jury voting alliances remain stable over time beyond what would be expected by chance?
+
+## Scope
+
+- Grand Final jury votes, 2016-2025, excluding 2020 (contest cancelled)
+- Periods: 2016-2025 (overall), 2016-2019 and 2021-2025 (comparison)
+- Strong preference: 10 or 12 points
+- Normalized score: awarded points / 12
+
+## Project structure
+
+```text
+data/raw/              Source data used by the analysis (do not edit)
+data/processed/        cleaned_votes.csv, voting_opportunities.csv
+notebooks/             Analysis notebooks, run in numeric order
+results/network/       Network files, PageRank results, draft network figure
+results/statistics/    Statistical test results
+results/clustering/    Clustering and temporal results
+visualization/poster/  A0 poster files
+```
+
+## Setup
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 -m jupyter lab
+```
+
+Open the notebooks from the `notebooks` folder. Their file paths are relative to it.
+
+## Using the data
+
+- `voting_opportunities.csv` keeps all 8,999 eligible votes. Filter to `substitute_jury == False` for analysis, which leaves 8,827.
+- 172 votes are excluded because they are substitute results calculated by the EBU, not real jury votes: Belarus (2019), and Azerbaijan, Georgia, Montenegro, Poland, Romania, and San Marino (2022).
+- Network and PageRank files already exclude them.
+- `weight` is the raw average normalized score per eligible opportunity.
+- `adjusted_weight` pulls low-opportunity pairs toward the overall mean, using `PRIOR_STRENGTH = 3`.
+- `pagerank_adjusted` is the main PageRank value. `pagerank_raw` is kept for comparison.
+
+## Data source
+
+`data/raw` is a subset of the [Graph Drawing Contest Eurovision dataset](https://github.com/Graph-Drawing-Contest/eurovision-dataset) at commit `1f39f6b`: the Grand Final results, contestant files, and country names for the years above. Lyrics and other rounds are not included. See that repository for its original sources.
+
+## Team
+
+- Kelly: data preprocessing and network analysis
+- Soyeong: statistical analysis
+- Fiona: clustering and temporal analysis
