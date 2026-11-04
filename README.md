@@ -7,6 +7,7 @@ A statistical and network analysis of Eurovision jury voting alliances.
 ## Scope
 
 - Grand Final jury votes, 2016-2025, excluding 2020 (contest cancelled)
+- Grand Final public votes for the same years, prepared for comparison
 - Periods: 2016-2025 (overall), 2016-2019 and 2021-2025 (comparison)
 - Strong preference: 10 or 12 points
 - Normalized score: awarded points / 12
@@ -15,7 +16,7 @@ A statistical and network analysis of Eurovision jury voting alliances.
 
 ```text
 data/raw/              Source data used by the analysis (do not edit)
-data/processed/        cleaned_votes.csv, voting_opportunities.csv
+data/processed/        cleaned_votes.csv, voting_opportunities.csv, public_opportunities.csv
 notebooks/             eurovision_voting_analysis.ipynb, the full analysis
 results/network/       Network files, PageRank results, draft network figure
 results/statistics/    Statistical test results
@@ -40,6 +41,7 @@ Open `notebooks/eurovision_voting_analysis.ipynb` and select *Restart Kernel and
 - `weight` is the raw average normalized score per eligible opportunity.
 - `adjusted_weight` pulls low-opportunity pairs toward the overall mean, using `PRIOR_STRENGTH = 3`.
 - `pagerank_adjusted` is the main PageRank value. `pagerank_raw` is kept for comparison.
+- `public_opportunities.csv` keeps all 9,076 public votes. Filter to `excluded_public_voter == False` for analysis, which leaves 8,770. Rest of the World and San Marino are excluded, and other substitute public results may remain (see Section 10A of the notebook).
 
 ## Data source
 
