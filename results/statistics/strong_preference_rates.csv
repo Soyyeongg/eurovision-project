@@ -1,0 +1,1850 @@
+from_code,from_country,to_code,to_country,opportunities,strong_votes,strong_preference_rate
+AZ,Azerbaijan,RU,Russia,3,3,1.0
+LU,Luxembourg,FR,France,2,2,1.0
+RU,Russia,MD,Moldova,2,2,1.0
+AL,Albania,MK,North Macedonia,1,1,1.0
+AM,Armenia,MK,North Macedonia,1,1,1.0
+AT,Austria,MK,North Macedonia,1,1,1.0
+BA,Bosnia and Herzegovina,AU,Australia,1,1,1.0
+BA,Bosnia and Herzegovina,UA,Ukraine,1,1,1.0
+BY,Belarus,RU,Russia,1,1,1.0
+CH,Switzerland,MK,North Macedonia,1,1,1.0
+DK,Denmark,MK,North Macedonia,1,1,1.0
+GB,United Kingdom,MK,North Macedonia,1,1,1.0
+HR,Croatia,MK,North Macedonia,1,1,1.0
+HU,Hungary,MK,North Macedonia,1,1,1.0
+IT,Italy,MK,North Macedonia,1,1,1.0
+MD,Moldova,MK,North Macedonia,1,1,1.0
+ME,Montenegro,RO,Romania,1,1,1.0
+NO,Norway,MK,North Macedonia,1,1,1.0
+RS,Serbia,MK,North Macedonia,1,1,1.0
+RU,Russia,AM,Armenia,1,1,1.0
+UA,Ukraine,BY,Belarus,1,1,1.0
+CY,Cyprus,GR,Greece,6,5,0.8333333333333334
+SM,San Marino,IT,Italy,8,6,0.75
+IE,Ireland,BG,Bulgaria,4,3,0.75
+GR,Greece,CY,Cyprus,7,5,0.7142857142857143
+FI,Finland,SE,Sweden,9,6,0.6666666666666666
+EE,Estonia,CH,Switzerland,6,4,0.6666666666666666
+IS,Iceland,AU,Australia,6,4,0.6666666666666666
+NL,Netherlands,CH,Switzerland,6,4,0.6666666666666666
+BG,Bulgaria,AT,Austria,3,2,0.6666666666666666
+CY,Cyprus,RU,Russia,3,2,0.6666666666666666
+GR,Greece,RU,Russia,3,2,0.6666666666666666
+ME,Montenegro,AL,Albania,3,2,0.6666666666666666
+ME,Montenegro,GR,Greece,3,2,0.6666666666666666
+ME,Montenegro,RS,Serbia,3,2,0.6666666666666666
+RU,Russia,AZ,Azerbaijan,3,2,0.6666666666666666
+IE,Ireland,BE,Belgium,5,3,0.6
+AL,Albania,CH,Switzerland,6,3,0.5
+AT,Austria,CH,Switzerland,6,3,0.5
+BE,Belgium,AT,Austria,6,3,0.5
+DK,Denmark,CH,Switzerland,6,3,0.5
+ES,Spain,CH,Switzerland,6,3,0.5
+FI,Finland,CH,Switzerland,6,3,0.5
+SE,Sweden,AU,Australia,6,3,0.5
+SE,Sweden,CH,Switzerland,6,3,0.5
+AT,Austria,MT,Malta,4,2,0.5
+FI,Finland,BG,Bulgaria,4,2,0.5
+GE,Georgia,AZ,Azerbaijan,4,2,0.5
+GE,Georgia,BE,Belgium,4,2,0.5
+MD,Moldova,BG,Bulgaria,4,2,0.5
+MK,North Macedonia,BG,Bulgaria,4,2,0.5
+AM,Armenia,GE,Georgia,2,1,0.5
+AU,Australia,IE,Ireland,2,1,0.5
+AZ,Azerbaijan,BY,Belarus,2,1,0.5
+AZ,Azerbaijan,IE,Ireland,2,1,0.5
+BY,Belarus,LT,Lithuania,2,1,0.5
+BY,Belarus,PT,Portugal,2,1,0.5
+CH,Switzerland,IE,Ireland,2,1,0.5
+CZ,Czechia,IE,Ireland,2,1,0.5
+ES,Spain,IE,Ireland,2,1,0.5
+GB,United Kingdom,GE,Georgia,2,1,0.5
+HU,Hungary,AL,Albania,2,1,0.5
+HU,Hungary,MT,Malta,2,1,0.5
+HU,Hungary,PT,Portugal,2,1,0.5
+IL,Israel,LU,Luxembourg,2,1,0.5
+IT,Italy,IE,Ireland,2,1,0.5
+LT,Lithuania,GE,Georgia,2,1,0.5
+LU,Luxembourg,AT,Austria,2,1,0.5
+LU,Luxembourg,CH,Switzerland,2,1,0.5
+MD,Moldova,RO,Romania,2,1,0.5
+ME,Montenegro,RU,Russia,2,1,0.5
+PT,Portugal,IE,Ireland,2,1,0.5
+PT,Portugal,RU,Russia,2,1,0.5
+RO,Romania,MT,Malta,2,1,0.5
+RU,Russia,GR,Greece,2,1,0.5
+UA,Ukraine,IE,Ireland,2,1,0.5
+AL,Albania,IT,Italy,9,4,0.4444444444444444
+CZ,Czechia,SE,Sweden,9,4,0.4444444444444444
+DE,Germany,SE,Sweden,9,4,0.4444444444444444
+EE,Estonia,SE,Sweden,9,4,0.4444444444444444
+HR,Croatia,IT,Italy,9,4,0.4444444444444444
+IE,Ireland,SE,Sweden,9,4,0.4444444444444444
+IL,Israel,SE,Sweden,9,4,0.4444444444444444
+LV,Latvia,SE,Sweden,9,4,0.4444444444444444
+MT,Malta,IT,Italy,9,4,0.4444444444444444
+NO,Norway,SE,Sweden,9,4,0.4444444444444444
+SI,Slovenia,IT,Italy,9,4,0.4444444444444444
+MD,Moldova,UA,Ukraine,7,3,0.42857142857142855
+AU,Australia,BE,Belgium,5,2,0.4
+GE,Georgia,CH,Switzerland,5,2,0.4
+GR,Greece,AZ,Azerbaijan,5,2,0.4
+GR,Greece,MD,Moldova,5,2,0.4
+MK,North Macedonia,RS,Serbia,5,2,0.4
+PL,Poland,AU,Australia,5,2,0.4
+PL,Poland,CH,Switzerland,5,2,0.4
+SM,San Marino,CH,Switzerland,5,2,0.4
+AM,Armenia,FR,France,8,3,0.375
+AM,Armenia,SE,Sweden,8,3,0.375
+AL,Albania,FR,France,9,3,0.3333333333333333
+AU,Australia,SE,Sweden,9,3,0.3333333333333333
+DE,Germany,FR,France,9,3,0.3333333333333333
+DK,Denmark,SE,Sweden,9,3,0.3333333333333333
+ES,Spain,IT,Italy,9,3,0.3333333333333333
+GB,United Kingdom,SE,Sweden,9,3,0.3333333333333333
+IS,Iceland,SE,Sweden,9,3,0.3333333333333333
+NL,Netherlands,SE,Sweden,9,3,0.3333333333333333
+AM,Armenia,PT,Portugal,6,2,0.3333333333333333
+AU,Australia,CH,Switzerland,6,2,0.3333333333333333
+BE,Belgium,CH,Switzerland,6,2,0.3333333333333333
+CH,Switzerland,EE,Estonia,6,2,0.3333333333333333
+CH,Switzerland,GR,Greece,6,2,0.3333333333333333
+DE,Germany,AT,Austria,6,2,0.3333333333333333
+DK,Denmark,AU,Australia,6,2,0.3333333333333333
+EE,Estonia,FI,Finland,6,2,0.3333333333333333
+FI,Finland,AU,Australia,6,2,0.3333333333333333
+GB,United Kingdom,AU,Australia,6,2,0.3333333333333333
+IE,Ireland,CH,Switzerland,6,2,0.3333333333333333
+LV,Latvia,CH,Switzerland,6,2,0.3333333333333333
+MD,Moldova,AU,Australia,6,2,0.3333333333333333
+MK,North Macedonia,IT,Italy,6,2,0.3333333333333333
+MT,Malta,CH,Switzerland,6,2,0.3333333333333333
+NL,Netherlands,AT,Austria,6,2,0.3333333333333333
+PT,Portugal,CH,Switzerland,6,2,0.3333333333333333
+SE,Sweden,AT,Austria,6,2,0.3333333333333333
+SI,Slovenia,AT,Austria,6,2,0.3333333333333333
+AU,Australia,LV,Latvia,3,1,0.3333333333333333
+BG,Bulgaria,AM,Armenia,3,1,0.3333333333333333
+BG,Bulgaria,GR,Greece,3,1,0.3333333333333333
+BY,Belarus,AT,Austria,3,1,0.3333333333333333
+BY,Belarus,BG,Bulgaria,3,1,0.3333333333333333
+BY,Belarus,CY,Cyprus,3,1,0.3333333333333333
+CZ,Czechia,HU,Hungary,3,1,0.3333333333333333
+DK,Denmark,LV,Latvia,3,1,0.3333333333333333
+ES,Spain,HU,Hungary,3,1,0.3333333333333333
+FR,France,RU,Russia,3,1,0.3333333333333333
+GB,United Kingdom,LV,Latvia,3,1,0.3333333333333333
+HR,Croatia,HU,Hungary,3,1,0.3333333333333333
+HU,Hungary,BG,Bulgaria,3,1,0.3333333333333333
+HU,Hungary,CZ,Czechia,3,1,0.3333333333333333
+HU,Hungary,DK,Denmark,3,1,0.3333333333333333
+LT,Lithuania,LV,Latvia,3,1,0.3333333333333333
+MD,Moldova,RU,Russia,3,1,0.3333333333333333
+ME,Montenegro,AM,Armenia,3,1,0.3333333333333333
+ME,Montenegro,MT,Malta,3,1,0.3333333333333333
+MK,North Macedonia,EE,Estonia,3,1,0.3333333333333333
+MT,Malta,RU,Russia,3,1,0.3333333333333333
+PL,Poland,IS,Iceland,3,1,0.3333333333333333
+PL,Poland,SM,San Marino,3,1,0.3333333333333333
+PT,Portugal,BG,Bulgaria,3,1,0.3333333333333333
+RO,Romania,AT,Austria,3,1,0.3333333333333333
+RO,Romania,AZ,Azerbaijan,3,1,0.3333333333333333
+RO,Romania,BG,Bulgaria,3,1,0.3333333333333333
+RS,Serbia,HU,Hungary,3,1,0.3333333333333333
+SM,San Marino,RU,Russia,3,1,0.3333333333333333
+CH,Switzerland,NL,Netherlands,7,2,0.2857142857142857
+CZ,Czechia,PT,Portugal,7,2,0.2857142857142857
+FR,France,PT,Portugal,7,2,0.2857142857142857
+GB,United Kingdom,PT,Portugal,7,2,0.2857142857142857
+HR,Croatia,PT,Portugal,7,2,0.2857142857142857
+IS,Iceland,NL,Netherlands,7,2,0.2857142857142857
+IS,Iceland,PT,Portugal,7,2,0.2857142857142857
+NO,Norway,PT,Portugal,7,2,0.2857142857142857
+PL,Poland,UA,Ukraine,7,2,0.2857142857142857
+UA,Ukraine,LT,Lithuania,7,2,0.2857142857142857
+UA,Ukraine,PT,Portugal,7,2,0.2857142857142857
+AZ,Azerbaijan,IL,Israel,8,2,0.25
+CZ,Czechia,UA,Ukraine,8,2,0.25
+FR,France,IL,Israel,8,2,0.25
+FR,France,UA,Ukraine,8,2,0.25
+GE,Georgia,IT,Italy,8,2,0.25
+IT,Italy,UA,Ukraine,8,2,0.25
+LT,Lithuania,UA,Ukraine,8,2,0.25
+LV,Latvia,UA,Ukraine,8,2,0.25
+MD,Moldova,IT,Italy,8,2,0.25
+PT,Portugal,ES,Spain,8,2,0.25
+UA,Ukraine,FR,France,8,2,0.25
+UA,Ukraine,GB,United Kingdom,8,2,0.25
+AL,Albania,BG,Bulgaria,4,1,0.25
+AM,Armenia,MD,Moldova,4,1,0.25
+AT,Austria,BG,Bulgaria,4,1,0.25
+AT,Austria,IS,Iceland,4,1,0.25
+AU,Australia,MT,Malta,4,1,0.25
+AZ,Azerbaijan,MD,Moldova,4,1,0.25
+AZ,Azerbaijan,MT,Malta,4,1,0.25
+BE,Belgium,BG,Bulgaria,4,1,0.25
+BE,Belgium,IS,Iceland,4,1,0.25
+BG,Bulgaria,BE,Belgium,4,1,0.25
+BG,Bulgaria,LT,Lithuania,4,1,0.25
+BG,Bulgaria,MD,Moldova,4,1,0.25
+CH,Switzerland,BG,Bulgaria,4,1,0.25
+CY,Cyprus,HR,Croatia,4,1,0.25
+CY,Cyprus,MT,Malta,4,1,0.25
+CZ,Czechia,SI,Slovenia,4,1,0.25
+DK,Denmark,IS,Iceland,4,1,0.25
+EE,Estonia,BG,Bulgaria,4,1,0.25
+FI,Finland,HR,Croatia,4,1,0.25
+FR,France,BG,Bulgaria,4,1,0.25
+GB,United Kingdom,DK,Denmark,4,1,0.25
+GB,United Kingdom,IS,Iceland,4,1,0.25
+GE,Georgia,CZ,Czechia,4,1,0.25
+GE,Georgia,DK,Denmark,4,1,0.25
+HR,Croatia,BG,Bulgaria,4,1,0.25
+HR,Croatia,IS,Iceland,4,1,0.25
+HR,Croatia,SI,Slovenia,4,1,0.25
+HU,Hungary,AU,Australia,4,1,0.25
+IE,Ireland,MT,Malta,4,1,0.25
+IS,Iceland,HR,Croatia,4,1,0.25
+IT,Italy,DK,Denmark,4,1,0.25
+LT,Lithuania,HR,Croatia,4,1,0.25
+LV,Latvia,IS,Iceland,4,1,0.25
+MK,North Macedonia,PT,Portugal,4,1,0.25
+MT,Malta,BG,Bulgaria,4,1,0.25
+MT,Malta,HR,Croatia,4,1,0.25
+NL,Netherlands,BG,Bulgaria,4,1,0.25
+NL,Netherlands,IS,Iceland,4,1,0.25
+NO,Norway,BG,Bulgaria,4,1,0.25
+NO,Norway,MT,Malta,4,1,0.25
+PL,Poland,BE,Belgium,4,1,0.25
+PL,Poland,SI,Slovenia,4,1,0.25
+PT,Portugal,AZ,Azerbaijan,4,1,0.25
+PT,Portugal,CZ,Czechia,4,1,0.25
+RO,Romania,AU,Australia,4,1,0.25
+RO,Romania,NL,Netherlands,4,1,0.25
+RO,Romania,PT,Portugal,4,1,0.25
+RS,Serbia,HR,Croatia,4,1,0.25
+RS,Serbia,MT,Malta,4,1,0.25
+RS,Serbia,SI,Slovenia,4,1,0.25
+RU,Russia,IT,Italy,4,1,0.25
+RU,Russia,SE,Sweden,4,1,0.25
+SE,Sweden,HR,Croatia,4,1,0.25
+SE,Sweden,MT,Malta,4,1,0.25
+SI,Slovenia,BG,Bulgaria,4,1,0.25
+SI,Slovenia,IS,Iceland,4,1,0.25
+AT,Austria,IT,Italy,9,2,0.2222222222222222
+BE,Belgium,IT,Italy,9,2,0.2222222222222222
+CH,Switzerland,SE,Sweden,9,2,0.2222222222222222
+CY,Cyprus,FR,France,9,2,0.2222222222222222
+CY,Cyprus,SE,Sweden,9,2,0.2222222222222222
+CZ,Czechia,GB,United Kingdom,9,2,0.2222222222222222
+ES,Spain,SE,Sweden,9,2,0.2222222222222222
+FR,France,IT,Italy,9,2,0.2222222222222222
+IL,Israel,DE,Germany,9,2,0.2222222222222222
+LT,Lithuania,IT,Italy,9,2,0.2222222222222222
+LV,Latvia,FR,France,9,2,0.2222222222222222
+MT,Malta,SE,Sweden,9,2,0.2222222222222222
+NL,Netherlands,FR,France,9,2,0.2222222222222222
+RS,Serbia,DE,Germany,9,2,0.2222222222222222
+RS,Serbia,FR,France,9,2,0.2222222222222222
+AM,Armenia,FI,Finland,5,1,0.2
+AM,Armenia,GR,Greece,5,1,0.2
+AU,Australia,MD,Moldova,5,1,0.2
+AZ,Azerbaijan,AL,Albania,5,1,0.2
+AZ,Azerbaijan,CH,Switzerland,5,1,0.2
+AZ,Azerbaijan,GR,Greece,5,1,0.2
+BG,Bulgaria,GB,United Kingdom,5,1,0.2
+BG,Bulgaria,IT,Italy,5,1,0.2
+BG,Bulgaria,NL,Netherlands,5,1,0.2
+CH,Switzerland,BE,Belgium,5,1,0.2
+CH,Switzerland,CZ,Czechia,5,1,0.2
+CY,Cyprus,AZ,Azerbaijan,5,1,0.2
+CY,Cyprus,MD,Moldova,5,1,0.2
+ES,Spain,AZ,Azerbaijan,5,1,0.2
+FR,France,AL,Albania,5,1,0.2
+GE,Georgia,AM,Armenia,5,1,0.2
+GE,Georgia,EE,Estonia,5,1,0.2
+GR,Greece,BE,Belgium,5,1,0.2
+GR,Greece,PL,Poland,5,1,0.2
+HR,Croatia,CZ,Czechia,5,1,0.2
+IS,Iceland,AL,Albania,5,1,0.2
+IT,Italy,AZ,Azerbaijan,5,1,0.2
+LT,Lithuania,AZ,Azerbaijan,5,1,0.2
+LV,Latvia,BE,Belgium,5,1,0.2
+MD,Moldova,EE,Estonia,5,1,0.2
+MK,North Macedonia,AU,Australia,5,1,0.2
+MK,North Macedonia,CY,Cyprus,5,1,0.2
+MK,North Macedonia,UA,Ukraine,5,1,0.2
+MT,Malta,AL,Albania,5,1,0.2
+NO,Norway,CZ,Czechia,5,1,0.2
+PT,Portugal,AL,Albania,5,1,0.2
+PT,Portugal,AT,Austria,5,1,0.2
+PT,Portugal,AU,Australia,5,1,0.2
+RO,Romania,ES,Spain,5,1,0.2
+RO,Romania,IT,Italy,5,1,0.2
+RO,Romania,SE,Sweden,5,1,0.2
+RS,Serbia,AZ,Azerbaijan,5,1,0.2
+SE,Sweden,AZ,Azerbaijan,5,1,0.2
+SI,Slovenia,AZ,Azerbaijan,5,1,0.2
+SI,Slovenia,CZ,Czechia,5,1,0.2
+SM,San Marino,EE,Estonia,5,1,0.2
+UA,Ukraine,BE,Belgium,5,1,0.2
+UA,Ukraine,CH,Switzerland,5,1,0.2
+AL,Albania,AM,Armenia,6,1,0.16666666666666666
+AL,Albania,AU,Australia,6,1,0.16666666666666666
+AT,Austria,AU,Australia,6,1,0.16666666666666666
+AT,Austria,FI,Finland,6,1,0.16666666666666666
+AU,Australia,GR,Greece,6,1,0.16666666666666666
+AZ,Azerbaijan,RS,Serbia,6,1,0.16666666666666666
+BE,Belgium,AU,Australia,6,1,0.16666666666666666
+BE,Belgium,EE,Estonia,6,1,0.16666666666666666
+CH,Switzerland,AU,Australia,6,1,0.16666666666666666
+CY,Cyprus,AT,Austria,6,1,0.16666666666666666
+CY,Cyprus,AU,Australia,6,1,0.16666666666666666
+CZ,Czechia,AU,Australia,6,1,0.16666666666666666
+CZ,Czechia,CH,Switzerland,6,1,0.16666666666666666
+DE,Germany,AU,Australia,6,1,0.16666666666666666
+DE,Germany,CH,Switzerland,6,1,0.16666666666666666
+DE,Germany,EE,Estonia,6,1,0.16666666666666666
+DK,Denmark,GR,Greece,6,1,0.16666666666666666
+EE,Estonia,AT,Austria,6,1,0.16666666666666666
+EE,Estonia,AU,Australia,6,1,0.16666666666666666
+ES,Spain,AM,Armenia,6,1,0.16666666666666666
+ES,Spain,AU,Australia,6,1,0.16666666666666666
+FI,Finland,AT,Austria,6,1,0.16666666666666666
+FR,France,AM,Armenia,6,1,0.16666666666666666
+FR,France,AT,Austria,6,1,0.16666666666666666
+FR,France,AU,Australia,6,1,0.16666666666666666
+FR,France,GR,Greece,6,1,0.16666666666666666
+GB,United Kingdom,AT,Austria,6,1,0.16666666666666666
+GB,United Kingdom,CH,Switzerland,6,1,0.16666666666666666
+GE,Georgia,PT,Portugal,6,1,0.16666666666666666
+GR,Greece,AM,Armenia,6,1,0.16666666666666666
+GR,Greece,AT,Austria,6,1,0.16666666666666666
+GR,Greece,CH,Switzerland,6,1,0.16666666666666666
+HR,Croatia,AT,Austria,6,1,0.16666666666666666
+HR,Croatia,AU,Australia,6,1,0.16666666666666666
+IE,Ireland,AT,Austria,6,1,0.16666666666666666
+IL,Israel,AT,Austria,6,1,0.16666666666666666
+IL,Israel,AU,Australia,6,1,0.16666666666666666
+IL,Israel,CH,Switzerland,6,1,0.16666666666666666
+IL,Israel,GR,Greece,6,1,0.16666666666666666
+IS,Iceland,AT,Austria,6,1,0.16666666666666666
+IS,Iceland,CH,Switzerland,6,1,0.16666666666666666
+IS,Iceland,FI,Finland,6,1,0.16666666666666666
+IT,Italy,CH,Switzerland,6,1,0.16666666666666666
+IT,Italy,EE,Estonia,6,1,0.16666666666666666
+IT,Italy,FI,Finland,6,1,0.16666666666666666
+IT,Italy,GR,Greece,6,1,0.16666666666666666
+LT,Lithuania,AT,Austria,6,1,0.16666666666666666
+LT,Lithuania,AU,Australia,6,1,0.16666666666666666
+LT,Lithuania,CH,Switzerland,6,1,0.16666666666666666
+LV,Latvia,AT,Austria,6,1,0.16666666666666666
+LV,Latvia,EE,Estonia,6,1,0.16666666666666666
+LV,Latvia,FI,Finland,6,1,0.16666666666666666
+MK,North Macedonia,ES,Spain,6,1,0.16666666666666666
+MT,Malta,AM,Armenia,6,1,0.16666666666666666
+MT,Malta,GR,Greece,6,1,0.16666666666666666
+NL,Netherlands,AU,Australia,6,1,0.16666666666666666
+NL,Netherlands,FI,Finland,6,1,0.16666666666666666
+NL,Netherlands,GR,Greece,6,1,0.16666666666666666
+NO,Norway,AT,Austria,6,1,0.16666666666666666
+NO,Norway,AU,Australia,6,1,0.16666666666666666
+NO,Norway,CH,Switzerland,6,1,0.16666666666666666
+NO,Norway,FI,Finland,6,1,0.16666666666666666
+NO,Norway,GR,Greece,6,1,0.16666666666666666
+PL,Poland,AT,Austria,6,1,0.16666666666666666
+PL,Poland,NL,Netherlands,6,1,0.16666666666666666
+PL,Poland,PT,Portugal,6,1,0.16666666666666666
+PT,Portugal,EE,Estonia,6,1,0.16666666666666666
+PT,Portugal,NL,Netherlands,6,1,0.16666666666666666
+RS,Serbia,CH,Switzerland,6,1,0.16666666666666666
+RS,Serbia,EE,Estonia,6,1,0.16666666666666666
+RS,Serbia,FI,Finland,6,1,0.16666666666666666
+SE,Sweden,FI,Finland,6,1,0.16666666666666666
+SI,Slovenia,CH,Switzerland,6,1,0.16666666666666666
+SI,Slovenia,EE,Estonia,6,1,0.16666666666666666
+SM,San Marino,PT,Portugal,6,1,0.16666666666666666
+AL,Albania,CY,Cyprus,7,1,0.14285714285714285
+AM,Armenia,IL,Israel,7,1,0.14285714285714285
+AT,Austria,NL,Netherlands,7,1,0.14285714285714285
+AT,Austria,PT,Portugal,7,1,0.14285714285714285
+AU,Australia,LT,Lithuania,7,1,0.14285714285714285
+AZ,Azerbaijan,UA,Ukraine,7,1,0.14285714285714285
+BE,Belgium,NL,Netherlands,7,1,0.14285714285714285
+CH,Switzerland,PT,Portugal,7,1,0.14285714285714285
+DE,Germany,PT,Portugal,7,1,0.14285714285714285
+DK,Denmark,NL,Netherlands,7,1,0.14285714285714285
+DK,Denmark,PT,Portugal,7,1,0.14285714285714285
+EE,Estonia,LT,Lithuania,7,1,0.14285714285714285
+ES,Spain,CY,Cyprus,7,1,0.14285714285714285
+ES,Spain,NL,Netherlands,7,1,0.14285714285714285
+ES,Spain,PT,Portugal,7,1,0.14285714285714285
+FI,Finland,NL,Netherlands,7,1,0.14285714285714285
+FR,France,NL,Netherlands,7,1,0.14285714285714285
+GE,Georgia,UA,Ukraine,7,1,0.14285714285714285
+GR,Greece,PT,Portugal,7,1,0.14285714285714285
+HR,Croatia,LT,Lithuania,7,1,0.14285714285714285
+HR,Croatia,RS,Serbia,7,1,0.14285714285714285
+IE,Ireland,CY,Cyprus,7,1,0.14285714285714285
+IE,Ireland,NL,Netherlands,7,1,0.14285714285714285
+IL,Israel,LT,Lithuania,7,1,0.14285714285714285
+IL,Israel,NL,Netherlands,7,1,0.14285714285714285
+IL,Israel,PT,Portugal,7,1,0.14285714285714285
+IT,Italy,LT,Lithuania,7,1,0.14285714285714285
+IT,Italy,NL,Netherlands,7,1,0.14285714285714285
+LT,Lithuania,NL,Netherlands,7,1,0.14285714285714285
+LT,Lithuania,PT,Portugal,7,1,0.14285714285714285
+LV,Latvia,LT,Lithuania,7,1,0.14285714285714285
+LV,Latvia,NL,Netherlands,7,1,0.14285714285714285
+LV,Latvia,PT,Portugal,7,1,0.14285714285714285
+MD,Moldova,IL,Israel,7,1,0.14285714285714285
+MT,Malta,CY,Cyprus,7,1,0.14285714285714285
+MT,Malta,PT,Portugal,7,1,0.14285714285714285
+NL,Netherlands,PT,Portugal,7,1,0.14285714285714285
+PL,Poland,CY,Cyprus,7,1,0.14285714285714285
+RS,Serbia,PT,Portugal,7,1,0.14285714285714285
+SE,Sweden,CY,Cyprus,7,1,0.14285714285714285
+SE,Sweden,NL,Netherlands,7,1,0.14285714285714285
+SE,Sweden,PT,Portugal,7,1,0.14285714285714285
+SI,Slovenia,LT,Lithuania,7,1,0.14285714285714285
+SI,Slovenia,PT,Portugal,7,1,0.14285714285714285
+SM,San Marino,NO,Norway,7,1,0.14285714285714285
+SM,San Marino,UA,Ukraine,7,1,0.14285714285714285
+UA,Ukraine,IL,Israel,7,1,0.14285714285714285
+AM,Armenia,ES,Spain,8,1,0.125
+AM,Armenia,IT,Italy,8,1,0.125
+AT,Austria,IL,Israel,8,1,0.125
+AU,Australia,IL,Israel,8,1,0.125
+AZ,Azerbaijan,IT,Italy,8,1,0.125
+AZ,Azerbaijan,SE,Sweden,8,1,0.125
+BE,Belgium,IL,Israel,8,1,0.125
+BE,Belgium,UA,Ukraine,8,1,0.125
+CZ,Czechia,IL,Israel,8,1,0.125
+DE,Germany,IL,Israel,8,1,0.125
+DE,Germany,NO,Norway,8,1,0.125
+DE,Germany,UA,Ukraine,8,1,0.125
+DK,Denmark,NO,Norway,8,1,0.125
+DK,Denmark,UA,Ukraine,8,1,0.125
+EE,Estonia,NO,Norway,8,1,0.125
+EE,Estonia,UA,Ukraine,8,1,0.125
+ES,Spain,IL,Israel,8,1,0.125
+FI,Finland,IL,Israel,8,1,0.125
+GB,United Kingdom,IL,Israel,8,1,0.125
+GB,United Kingdom,UA,Ukraine,8,1,0.125
+GE,Georgia,FR,France,8,1,0.125
+GE,Georgia,SE,Sweden,8,1,0.125
+HR,Croatia,IL,Israel,8,1,0.125
+IL,Israel,NO,Norway,8,1,0.125
+IL,Israel,UA,Ukraine,8,1,0.125
+IS,Iceland,UA,Ukraine,8,1,0.125
+IT,Italy,IL,Israel,8,1,0.125
+IT,Italy,NO,Norway,8,1,0.125
+LT,Lithuania,IL,Israel,8,1,0.125
+LT,Lithuania,NO,Norway,8,1,0.125
+MD,Moldova,GB,United Kingdom,8,1,0.125
+MD,Moldova,SE,Sweden,8,1,0.125
+PL,Poland,DE,Germany,8,1,0.125
+PL,Poland,IL,Israel,8,1,0.125
+PT,Portugal,GB,United Kingdom,8,1,0.125
+PT,Portugal,IT,Italy,8,1,0.125
+RS,Serbia,IL,Israel,8,1,0.125
+RS,Serbia,UA,Ukraine,8,1,0.125
+SI,Slovenia,UA,Ukraine,8,1,0.125
+SM,San Marino,DE,Germany,8,1,0.125
+SM,San Marino,FR,France,8,1,0.125
+SM,San Marino,IL,Israel,8,1,0.125
+UA,Ukraine,DE,Germany,8,1,0.125
+UA,Ukraine,IT,Italy,8,1,0.125
+UA,Ukraine,SE,Sweden,8,1,0.125
+AL,Albania,ES,Spain,9,1,0.1111111111111111
+AL,Albania,GB,United Kingdom,9,1,0.1111111111111111
+AL,Albania,SE,Sweden,9,1,0.1111111111111111
+AT,Austria,DE,Germany,9,1,0.1111111111111111
+AT,Austria,GB,United Kingdom,9,1,0.1111111111111111
+AT,Austria,SE,Sweden,9,1,0.1111111111111111
+AU,Australia,DE,Germany,9,1,0.1111111111111111
+AU,Australia,ES,Spain,9,1,0.1111111111111111
+AU,Australia,FR,France,9,1,0.1111111111111111
+AU,Australia,GB,United Kingdom,9,1,0.1111111111111111
+BE,Belgium,ES,Spain,9,1,0.1111111111111111
+BE,Belgium,FR,France,9,1,0.1111111111111111
+BE,Belgium,GB,United Kingdom,9,1,0.1111111111111111
+BE,Belgium,SE,Sweden,9,1,0.1111111111111111
+CH,Switzerland,DE,Germany,9,1,0.1111111111111111
+CH,Switzerland,FR,France,9,1,0.1111111111111111
+CH,Switzerland,IT,Italy,9,1,0.1111111111111111
+CY,Cyprus,IT,Italy,9,1,0.1111111111111111
+CZ,Czechia,DE,Germany,9,1,0.1111111111111111
+CZ,Czechia,FR,France,9,1,0.1111111111111111
+DE,Germany,GB,United Kingdom,9,1,0.1111111111111111
+DE,Germany,IT,Italy,9,1,0.1111111111111111
+DK,Denmark,DE,Germany,9,1,0.1111111111111111
+DK,Denmark,FR,France,9,1,0.1111111111111111
+EE,Estonia,FR,France,9,1,0.1111111111111111
+EE,Estonia,IT,Italy,9,1,0.1111111111111111
+ES,Spain,FR,France,9,1,0.1111111111111111
+FI,Finland,GB,United Kingdom,9,1,0.1111111111111111
+FR,France,GB,United Kingdom,9,1,0.1111111111111111
+FR,France,SE,Sweden,9,1,0.1111111111111111
+GB,United Kingdom,ES,Spain,9,1,0.1111111111111111
+GB,United Kingdom,FR,France,9,1,0.1111111111111111
+GR,Greece,FR,France,9,1,0.1111111111111111
+HR,Croatia,SE,Sweden,9,1,0.1111111111111111
+IE,Ireland,ES,Spain,9,1,0.1111111111111111
+IE,Ireland,FR,France,9,1,0.1111111111111111
+IL,Israel,GB,United Kingdom,9,1,0.1111111111111111
+IL,Israel,IT,Italy,9,1,0.1111111111111111
+IS,Iceland,FR,France,9,1,0.1111111111111111
+IT,Italy,DE,Germany,9,1,0.1111111111111111
+IT,Italy,ES,Spain,9,1,0.1111111111111111
+IT,Italy,GB,United Kingdom,9,1,0.1111111111111111
+IT,Italy,SE,Sweden,9,1,0.1111111111111111
+LT,Lithuania,FR,France,9,1,0.1111111111111111
+LT,Lithuania,GB,United Kingdom,9,1,0.1111111111111111
+LT,Lithuania,SE,Sweden,9,1,0.1111111111111111
+MT,Malta,ES,Spain,9,1,0.1111111111111111
+MT,Malta,GB,United Kingdom,9,1,0.1111111111111111
+NL,Netherlands,DE,Germany,9,1,0.1111111111111111
+NO,Norway,DE,Germany,9,1,0.1111111111111111
+NO,Norway,FR,France,9,1,0.1111111111111111
+NO,Norway,IT,Italy,9,1,0.1111111111111111
+RS,Serbia,IT,Italy,9,1,0.1111111111111111
+RS,Serbia,SE,Sweden,9,1,0.1111111111111111
+SE,Sweden,ES,Spain,9,1,0.1111111111111111
+SE,Sweden,FR,France,9,1,0.1111111111111111
+SE,Sweden,IT,Italy,9,1,0.1111111111111111
+SI,Slovenia,FR,France,9,1,0.1111111111111111
+SI,Slovenia,GB,United Kingdom,9,1,0.1111111111111111
+SI,Slovenia,SE,Sweden,9,1,0.1111111111111111
+AL,Albania,DE,Germany,9,0,0.0
+AT,Austria,ES,Spain,9,0,0.0
+AT,Austria,FR,France,9,0,0.0
+AU,Australia,IT,Italy,9,0,0.0
+BE,Belgium,DE,Germany,9,0,0.0
+CH,Switzerland,ES,Spain,9,0,0.0
+CH,Switzerland,GB,United Kingdom,9,0,0.0
+CY,Cyprus,DE,Germany,9,0,0.0
+CY,Cyprus,ES,Spain,9,0,0.0
+CY,Cyprus,GB,United Kingdom,9,0,0.0
+CZ,Czechia,ES,Spain,9,0,0.0
+CZ,Czechia,IT,Italy,9,0,0.0
+DE,Germany,ES,Spain,9,0,0.0
+DK,Denmark,ES,Spain,9,0,0.0
+DK,Denmark,GB,United Kingdom,9,0,0.0
+DK,Denmark,IT,Italy,9,0,0.0
+EE,Estonia,DE,Germany,9,0,0.0
+EE,Estonia,ES,Spain,9,0,0.0
+EE,Estonia,GB,United Kingdom,9,0,0.0
+ES,Spain,DE,Germany,9,0,0.0
+ES,Spain,GB,United Kingdom,9,0,0.0
+FI,Finland,DE,Germany,9,0,0.0
+FI,Finland,ES,Spain,9,0,0.0
+FI,Finland,FR,France,9,0,0.0
+FI,Finland,IT,Italy,9,0,0.0
+FR,France,DE,Germany,9,0,0.0
+FR,France,ES,Spain,9,0,0.0
+GB,United Kingdom,DE,Germany,9,0,0.0
+GB,United Kingdom,IT,Italy,9,0,0.0
+GR,Greece,DE,Germany,9,0,0.0
+GR,Greece,ES,Spain,9,0,0.0
+GR,Greece,GB,United Kingdom,9,0,0.0
+GR,Greece,IT,Italy,9,0,0.0
+GR,Greece,SE,Sweden,9,0,0.0
+HR,Croatia,DE,Germany,9,0,0.0
+HR,Croatia,ES,Spain,9,0,0.0
+HR,Croatia,FR,France,9,0,0.0
+HR,Croatia,GB,United Kingdom,9,0,0.0
+IE,Ireland,DE,Germany,9,0,0.0
+IE,Ireland,GB,United Kingdom,9,0,0.0
+IE,Ireland,IT,Italy,9,0,0.0
+IL,Israel,ES,Spain,9,0,0.0
+IL,Israel,FR,France,9,0,0.0
+IS,Iceland,DE,Germany,9,0,0.0
+IS,Iceland,ES,Spain,9,0,0.0
+IS,Iceland,GB,United Kingdom,9,0,0.0
+IS,Iceland,IT,Italy,9,0,0.0
+IT,Italy,FR,France,9,0,0.0
+LT,Lithuania,DE,Germany,9,0,0.0
+LT,Lithuania,ES,Spain,9,0,0.0
+LV,Latvia,DE,Germany,9,0,0.0
+LV,Latvia,ES,Spain,9,0,0.0
+LV,Latvia,GB,United Kingdom,9,0,0.0
+LV,Latvia,IT,Italy,9,0,0.0
+MT,Malta,DE,Germany,9,0,0.0
+MT,Malta,FR,France,9,0,0.0
+NL,Netherlands,ES,Spain,9,0,0.0
+NL,Netherlands,GB,United Kingdom,9,0,0.0
+NL,Netherlands,IT,Italy,9,0,0.0
+NO,Norway,ES,Spain,9,0,0.0
+NO,Norway,GB,United Kingdom,9,0,0.0
+RS,Serbia,ES,Spain,9,0,0.0
+RS,Serbia,GB,United Kingdom,9,0,0.0
+SE,Sweden,DE,Germany,9,0,0.0
+SE,Sweden,GB,United Kingdom,9,0,0.0
+SI,Slovenia,DE,Germany,9,0,0.0
+SI,Slovenia,ES,Spain,9,0,0.0
+AL,Albania,IL,Israel,8,0,0.0
+AL,Albania,NO,Norway,8,0,0.0
+AL,Albania,UA,Ukraine,8,0,0.0
+AM,Armenia,DE,Germany,8,0,0.0
+AM,Armenia,GB,United Kingdom,8,0,0.0
+AT,Austria,NO,Norway,8,0,0.0
+AT,Austria,UA,Ukraine,8,0,0.0
+AU,Australia,NO,Norway,8,0,0.0
+AU,Australia,UA,Ukraine,8,0,0.0
+AZ,Azerbaijan,DE,Germany,8,0,0.0
+AZ,Azerbaijan,ES,Spain,8,0,0.0
+AZ,Azerbaijan,FR,France,8,0,0.0
+AZ,Azerbaijan,GB,United Kingdom,8,0,0.0
+BE,Belgium,NO,Norway,8,0,0.0
+CH,Switzerland,IL,Israel,8,0,0.0
+CH,Switzerland,NO,Norway,8,0,0.0
+CH,Switzerland,UA,Ukraine,8,0,0.0
+CY,Cyprus,IL,Israel,8,0,0.0
+CY,Cyprus,NO,Norway,8,0,0.0
+CY,Cyprus,UA,Ukraine,8,0,0.0
+CZ,Czechia,NO,Norway,8,0,0.0
+DK,Denmark,IL,Israel,8,0,0.0
+EE,Estonia,IL,Israel,8,0,0.0
+ES,Spain,NO,Norway,8,0,0.0
+ES,Spain,UA,Ukraine,8,0,0.0
+FI,Finland,NO,Norway,8,0,0.0
+FI,Finland,UA,Ukraine,8,0,0.0
+FR,France,NO,Norway,8,0,0.0
+GB,United Kingdom,NO,Norway,8,0,0.0
+GE,Georgia,DE,Germany,8,0,0.0
+GE,Georgia,ES,Spain,8,0,0.0
+GE,Georgia,GB,United Kingdom,8,0,0.0
+GE,Georgia,IL,Israel,8,0,0.0
+GR,Greece,IL,Israel,8,0,0.0
+GR,Greece,NO,Norway,8,0,0.0
+GR,Greece,UA,Ukraine,8,0,0.0
+HR,Croatia,NO,Norway,8,0,0.0
+HR,Croatia,UA,Ukraine,8,0,0.0
+IE,Ireland,IL,Israel,8,0,0.0
+IE,Ireland,NO,Norway,8,0,0.0
+IE,Ireland,UA,Ukraine,8,0,0.0
+IS,Iceland,IL,Israel,8,0,0.0
+IS,Iceland,NO,Norway,8,0,0.0
+LV,Latvia,IL,Israel,8,0,0.0
+LV,Latvia,NO,Norway,8,0,0.0
+MD,Moldova,DE,Germany,8,0,0.0
+MD,Moldova,ES,Spain,8,0,0.0
+MD,Moldova,FR,France,8,0,0.0
+MT,Malta,IL,Israel,8,0,0.0
+MT,Malta,NO,Norway,8,0,0.0
+MT,Malta,UA,Ukraine,8,0,0.0
+NL,Netherlands,IL,Israel,8,0,0.0
+NL,Netherlands,NO,Norway,8,0,0.0
+NL,Netherlands,UA,Ukraine,8,0,0.0
+NO,Norway,IL,Israel,8,0,0.0
+NO,Norway,UA,Ukraine,8,0,0.0
+PL,Poland,ES,Spain,8,0,0.0
+PL,Poland,FR,France,8,0,0.0
+PL,Poland,GB,United Kingdom,8,0,0.0
+PL,Poland,IT,Italy,8,0,0.0
+PL,Poland,SE,Sweden,8,0,0.0
+PT,Portugal,DE,Germany,8,0,0.0
+PT,Portugal,FR,France,8,0,0.0
+PT,Portugal,NO,Norway,8,0,0.0
+PT,Portugal,SE,Sweden,8,0,0.0
+RS,Serbia,NO,Norway,8,0,0.0
+SE,Sweden,IL,Israel,8,0,0.0
+SE,Sweden,NO,Norway,8,0,0.0
+SE,Sweden,UA,Ukraine,8,0,0.0
+SI,Slovenia,IL,Israel,8,0,0.0
+SI,Slovenia,NO,Norway,8,0,0.0
+SM,San Marino,ES,Spain,8,0,0.0
+SM,San Marino,GB,United Kingdom,8,0,0.0
+SM,San Marino,SE,Sweden,8,0,0.0
+UA,Ukraine,ES,Spain,8,0,0.0
+AL,Albania,LT,Lithuania,7,0,0.0
+AL,Albania,NL,Netherlands,7,0,0.0
+AL,Albania,PT,Portugal,7,0,0.0
+AL,Albania,RS,Serbia,7,0,0.0
+AM,Armenia,NO,Norway,7,0,0.0
+AM,Armenia,UA,Ukraine,7,0,0.0
+AT,Austria,CY,Cyprus,7,0,0.0
+AT,Austria,LT,Lithuania,7,0,0.0
+AT,Austria,RS,Serbia,7,0,0.0
+AU,Australia,CY,Cyprus,7,0,0.0
+AU,Australia,NL,Netherlands,7,0,0.0
+AU,Australia,PT,Portugal,7,0,0.0
+AU,Australia,RS,Serbia,7,0,0.0
+AZ,Azerbaijan,CY,Cyprus,7,0,0.0
+AZ,Azerbaijan,NO,Norway,7,0,0.0
+BE,Belgium,CY,Cyprus,7,0,0.0
+BE,Belgium,LT,Lithuania,7,0,0.0
+BE,Belgium,PT,Portugal,7,0,0.0
+BE,Belgium,RS,Serbia,7,0,0.0
+CH,Switzerland,CY,Cyprus,7,0,0.0
+CH,Switzerland,LT,Lithuania,7,0,0.0
+CH,Switzerland,RS,Serbia,7,0,0.0
+CY,Cyprus,LT,Lithuania,7,0,0.0
+CY,Cyprus,NL,Netherlands,7,0,0.0
+CY,Cyprus,PT,Portugal,7,0,0.0
+CY,Cyprus,RS,Serbia,7,0,0.0
+CZ,Czechia,CY,Cyprus,7,0,0.0
+CZ,Czechia,LT,Lithuania,7,0,0.0
+CZ,Czechia,NL,Netherlands,7,0,0.0
+CZ,Czechia,RS,Serbia,7,0,0.0
+DE,Germany,CY,Cyprus,7,0,0.0
+DE,Germany,LT,Lithuania,7,0,0.0
+DE,Germany,NL,Netherlands,7,0,0.0
+DE,Germany,RS,Serbia,7,0,0.0
+DK,Denmark,CY,Cyprus,7,0,0.0
+DK,Denmark,LT,Lithuania,7,0,0.0
+DK,Denmark,RS,Serbia,7,0,0.0
+EE,Estonia,CY,Cyprus,7,0,0.0
+EE,Estonia,NL,Netherlands,7,0,0.0
+EE,Estonia,PT,Portugal,7,0,0.0
+EE,Estonia,RS,Serbia,7,0,0.0
+ES,Spain,LT,Lithuania,7,0,0.0
+ES,Spain,RS,Serbia,7,0,0.0
+FI,Finland,CY,Cyprus,7,0,0.0
+FI,Finland,LT,Lithuania,7,0,0.0
+FI,Finland,PT,Portugal,7,0,0.0
+FI,Finland,RS,Serbia,7,0,0.0
+FR,France,CY,Cyprus,7,0,0.0
+FR,France,LT,Lithuania,7,0,0.0
+FR,France,RS,Serbia,7,0,0.0
+GB,United Kingdom,CY,Cyprus,7,0,0.0
+GB,United Kingdom,LT,Lithuania,7,0,0.0
+GB,United Kingdom,NL,Netherlands,7,0,0.0
+GB,United Kingdom,RS,Serbia,7,0,0.0
+GE,Georgia,CY,Cyprus,7,0,0.0
+GE,Georgia,NO,Norway,7,0,0.0
+GR,Greece,LT,Lithuania,7,0,0.0
+GR,Greece,NL,Netherlands,7,0,0.0
+GR,Greece,RS,Serbia,7,0,0.0
+HR,Croatia,CY,Cyprus,7,0,0.0
+HR,Croatia,NL,Netherlands,7,0,0.0
+IE,Ireland,LT,Lithuania,7,0,0.0
+IE,Ireland,PT,Portugal,7,0,0.0
+IE,Ireland,RS,Serbia,7,0,0.0
+IL,Israel,CY,Cyprus,7,0,0.0
+IL,Israel,RS,Serbia,7,0,0.0
+IS,Iceland,CY,Cyprus,7,0,0.0
+IS,Iceland,LT,Lithuania,7,0,0.0
+IS,Iceland,RS,Serbia,7,0,0.0
+IT,Italy,CY,Cyprus,7,0,0.0
+IT,Italy,PT,Portugal,7,0,0.0
+IT,Italy,RS,Serbia,7,0,0.0
+LT,Lithuania,CY,Cyprus,7,0,0.0
+LT,Lithuania,RS,Serbia,7,0,0.0
+LV,Latvia,CY,Cyprus,7,0,0.0
+LV,Latvia,RS,Serbia,7,0,0.0
+MD,Moldova,CY,Cyprus,7,0,0.0
+MD,Moldova,NO,Norway,7,0,0.0
+MD,Moldova,RS,Serbia,7,0,0.0
+MT,Malta,LT,Lithuania,7,0,0.0
+MT,Malta,NL,Netherlands,7,0,0.0
+MT,Malta,RS,Serbia,7,0,0.0
+NL,Netherlands,CY,Cyprus,7,0,0.0
+NL,Netherlands,LT,Lithuania,7,0,0.0
+NL,Netherlands,RS,Serbia,7,0,0.0
+NO,Norway,CY,Cyprus,7,0,0.0
+NO,Norway,LT,Lithuania,7,0,0.0
+NO,Norway,NL,Netherlands,7,0,0.0
+NO,Norway,RS,Serbia,7,0,0.0
+PL,Poland,NO,Norway,7,0,0.0
+PT,Portugal,IL,Israel,7,0,0.0
+PT,Portugal,UA,Ukraine,7,0,0.0
+RS,Serbia,CY,Cyprus,7,0,0.0
+RS,Serbia,LT,Lithuania,7,0,0.0
+RS,Serbia,NL,Netherlands,7,0,0.0
+SE,Sweden,LT,Lithuania,7,0,0.0
+SE,Sweden,RS,Serbia,7,0,0.0
+SI,Slovenia,CY,Cyprus,7,0,0.0
+SI,Slovenia,NL,Netherlands,7,0,0.0
+SI,Slovenia,RS,Serbia,7,0,0.0
+SM,San Marino,CY,Cyprus,7,0,0.0
+UA,Ukraine,NO,Norway,7,0,0.0
+AL,Albania,AT,Austria,6,0,0.0
+AL,Albania,EE,Estonia,6,0,0.0
+AL,Albania,FI,Finland,6,0,0.0
+AL,Albania,GR,Greece,6,0,0.0
+AM,Armenia,AT,Austria,6,0,0.0
+AM,Armenia,AU,Australia,6,0,0.0
+AM,Armenia,CY,Cyprus,6,0,0.0
+AM,Armenia,EE,Estonia,6,0,0.0
+AM,Armenia,LT,Lithuania,6,0,0.0
+AM,Armenia,NL,Netherlands,6,0,0.0
+AM,Armenia,RS,Serbia,6,0,0.0
+AT,Austria,AM,Armenia,6,0,0.0
+AT,Austria,EE,Estonia,6,0,0.0
+AT,Austria,GR,Greece,6,0,0.0
+AU,Australia,AM,Armenia,6,0,0.0
+AU,Australia,AT,Austria,6,0,0.0
+AU,Australia,EE,Estonia,6,0,0.0
+AU,Australia,FI,Finland,6,0,0.0
+AZ,Azerbaijan,AT,Austria,6,0,0.0
+AZ,Azerbaijan,LT,Lithuania,6,0,0.0
+AZ,Azerbaijan,NL,Netherlands,6,0,0.0
+AZ,Azerbaijan,PT,Portugal,6,0,0.0
+BE,Belgium,AM,Armenia,6,0,0.0
+BE,Belgium,FI,Finland,6,0,0.0
+BE,Belgium,GR,Greece,6,0,0.0
+CH,Switzerland,AM,Armenia,6,0,0.0
+CH,Switzerland,AT,Austria,6,0,0.0
+CH,Switzerland,FI,Finland,6,0,0.0
+CY,Cyprus,AM,Armenia,6,0,0.0
+CY,Cyprus,CH,Switzerland,6,0,0.0
+CY,Cyprus,EE,Estonia,6,0,0.0
+CY,Cyprus,FI,Finland,6,0,0.0
+CZ,Czechia,AM,Armenia,6,0,0.0
+CZ,Czechia,AT,Austria,6,0,0.0
+CZ,Czechia,EE,Estonia,6,0,0.0
+CZ,Czechia,FI,Finland,6,0,0.0
+CZ,Czechia,GR,Greece,6,0,0.0
+DE,Germany,AM,Armenia,6,0,0.0
+DE,Germany,FI,Finland,6,0,0.0
+DE,Germany,GR,Greece,6,0,0.0
+DK,Denmark,AM,Armenia,6,0,0.0
+DK,Denmark,AT,Austria,6,0,0.0
+DK,Denmark,EE,Estonia,6,0,0.0
+DK,Denmark,FI,Finland,6,0,0.0
+EE,Estonia,AM,Armenia,6,0,0.0
+EE,Estonia,GR,Greece,6,0,0.0
+ES,Spain,AT,Austria,6,0,0.0
+ES,Spain,EE,Estonia,6,0,0.0
+ES,Spain,FI,Finland,6,0,0.0
+ES,Spain,GR,Greece,6,0,0.0
+FI,Finland,AM,Armenia,6,0,0.0
+FI,Finland,EE,Estonia,6,0,0.0
+FI,Finland,GR,Greece,6,0,0.0
+FR,France,CH,Switzerland,6,0,0.0
+FR,France,EE,Estonia,6,0,0.0
+FR,France,FI,Finland,6,0,0.0
+GB,United Kingdom,AM,Armenia,6,0,0.0
+GB,United Kingdom,EE,Estonia,6,0,0.0
+GB,United Kingdom,FI,Finland,6,0,0.0
+GB,United Kingdom,GR,Greece,6,0,0.0
+GE,Georgia,AT,Austria,6,0,0.0
+GE,Georgia,LT,Lithuania,6,0,0.0
+GE,Georgia,NL,Netherlands,6,0,0.0
+GE,Georgia,RS,Serbia,6,0,0.0
+GR,Greece,AU,Australia,6,0,0.0
+GR,Greece,EE,Estonia,6,0,0.0
+GR,Greece,FI,Finland,6,0,0.0
+HR,Croatia,AM,Armenia,6,0,0.0
+HR,Croatia,CH,Switzerland,6,0,0.0
+HR,Croatia,EE,Estonia,6,0,0.0
+HR,Croatia,FI,Finland,6,0,0.0
+HR,Croatia,GR,Greece,6,0,0.0
+IE,Ireland,AM,Armenia,6,0,0.0
+IE,Ireland,AU,Australia,6,0,0.0
+IE,Ireland,EE,Estonia,6,0,0.0
+IE,Ireland,FI,Finland,6,0,0.0
+IE,Ireland,GR,Greece,6,0,0.0
+IL,Israel,AM,Armenia,6,0,0.0
+IL,Israel,EE,Estonia,6,0,0.0
+IL,Israel,FI,Finland,6,0,0.0
+IS,Iceland,AM,Armenia,6,0,0.0
+IS,Iceland,EE,Estonia,6,0,0.0
+IS,Iceland,GR,Greece,6,0,0.0
+IT,Italy,AM,Armenia,6,0,0.0
+IT,Italy,AT,Austria,6,0,0.0
+IT,Italy,AU,Australia,6,0,0.0
+LT,Lithuania,AM,Armenia,6,0,0.0
+LT,Lithuania,EE,Estonia,6,0,0.0
+LT,Lithuania,FI,Finland,6,0,0.0
+LT,Lithuania,GR,Greece,6,0,0.0
+LV,Latvia,AM,Armenia,6,0,0.0
+LV,Latvia,AU,Australia,6,0,0.0
+LV,Latvia,GR,Greece,6,0,0.0
+MD,Moldova,LT,Lithuania,6,0,0.0
+MD,Moldova,NL,Netherlands,6,0,0.0
+MD,Moldova,PT,Portugal,6,0,0.0
+MK,North Macedonia,DE,Germany,6,0,0.0
+MK,North Macedonia,FR,France,6,0,0.0
+MK,North Macedonia,GB,United Kingdom,6,0,0.0
+MK,North Macedonia,NL,Netherlands,6,0,0.0
+MK,North Macedonia,SE,Sweden,6,0,0.0
+MT,Malta,AT,Austria,6,0,0.0
+MT,Malta,AU,Australia,6,0,0.0
+MT,Malta,EE,Estonia,6,0,0.0
+MT,Malta,FI,Finland,6,0,0.0
+NL,Netherlands,AM,Armenia,6,0,0.0
+NL,Netherlands,EE,Estonia,6,0,0.0
+NO,Norway,AM,Armenia,6,0,0.0
+NO,Norway,EE,Estonia,6,0,0.0
+PL,Poland,LT,Lithuania,6,0,0.0
+PL,Poland,RS,Serbia,6,0,0.0
+PT,Portugal,CY,Cyprus,6,0,0.0
+PT,Portugal,FI,Finland,6,0,0.0
+PT,Portugal,GR,Greece,6,0,0.0
+PT,Portugal,LT,Lithuania,6,0,0.0
+PT,Portugal,RS,Serbia,6,0,0.0
+RS,Serbia,AM,Armenia,6,0,0.0
+RS,Serbia,AT,Austria,6,0,0.0
+RS,Serbia,AU,Australia,6,0,0.0
+RS,Serbia,GR,Greece,6,0,0.0
+SE,Sweden,AM,Armenia,6,0,0.0
+SE,Sweden,EE,Estonia,6,0,0.0
+SE,Sweden,GR,Greece,6,0,0.0
+SI,Slovenia,AM,Armenia,6,0,0.0
+SI,Slovenia,AU,Australia,6,0,0.0
+SI,Slovenia,FI,Finland,6,0,0.0
+SI,Slovenia,GR,Greece,6,0,0.0
+SM,San Marino,AT,Austria,6,0,0.0
+SM,San Marino,LT,Lithuania,6,0,0.0
+SM,San Marino,NL,Netherlands,6,0,0.0
+SM,San Marino,RS,Serbia,6,0,0.0
+UA,Ukraine,AM,Armenia,6,0,0.0
+UA,Ukraine,AT,Austria,6,0,0.0
+UA,Ukraine,CY,Cyprus,6,0,0.0
+UA,Ukraine,FI,Finland,6,0,0.0
+UA,Ukraine,NL,Netherlands,6,0,0.0
+UA,Ukraine,RS,Serbia,6,0,0.0
+AL,Albania,AZ,Azerbaijan,5,0,0.0
+AL,Albania,BE,Belgium,5,0,0.0
+AL,Albania,CZ,Czechia,5,0,0.0
+AL,Albania,MD,Moldova,5,0,0.0
+AL,Albania,PL,Poland,5,0,0.0
+AM,Armenia,CH,Switzerland,5,0,0.0
+AM,Armenia,CZ,Czechia,5,0,0.0
+AM,Armenia,PL,Poland,5,0,0.0
+AT,Austria,AL,Albania,5,0,0.0
+AT,Austria,AZ,Azerbaijan,5,0,0.0
+AT,Austria,BE,Belgium,5,0,0.0
+AT,Austria,CZ,Czechia,5,0,0.0
+AT,Austria,MD,Moldova,5,0,0.0
+AT,Austria,PL,Poland,5,0,0.0
+AU,Australia,AL,Albania,5,0,0.0
+AU,Australia,AZ,Azerbaijan,5,0,0.0
+AU,Australia,CZ,Czechia,5,0,0.0
+AU,Australia,PL,Poland,5,0,0.0
+AZ,Azerbaijan,AM,Armenia,5,0,0.0
+AZ,Azerbaijan,AU,Australia,5,0,0.0
+AZ,Azerbaijan,EE,Estonia,5,0,0.0
+AZ,Azerbaijan,FI,Finland,5,0,0.0
+BE,Belgium,AL,Albania,5,0,0.0
+BE,Belgium,AZ,Azerbaijan,5,0,0.0
+BE,Belgium,CZ,Czechia,5,0,0.0
+BE,Belgium,MD,Moldova,5,0,0.0
+BE,Belgium,PL,Poland,5,0,0.0
+BG,Bulgaria,DE,Germany,5,0,0.0
+BG,Bulgaria,ES,Spain,5,0,0.0
+BG,Bulgaria,FR,France,5,0,0.0
+BG,Bulgaria,SE,Sweden,5,0,0.0
+BG,Bulgaria,UA,Ukraine,5,0,0.0
+CH,Switzerland,AL,Albania,5,0,0.0
+CH,Switzerland,AZ,Azerbaijan,5,0,0.0
+CH,Switzerland,MD,Moldova,5,0,0.0
+CH,Switzerland,PL,Poland,5,0,0.0
+CY,Cyprus,AL,Albania,5,0,0.0
+CY,Cyprus,BE,Belgium,5,0,0.0
+CY,Cyprus,CZ,Czechia,5,0,0.0
+CY,Cyprus,PL,Poland,5,0,0.0
+CZ,Czechia,AL,Albania,5,0,0.0
+CZ,Czechia,AZ,Azerbaijan,5,0,0.0
+CZ,Czechia,BE,Belgium,5,0,0.0
+CZ,Czechia,MD,Moldova,5,0,0.0
+CZ,Czechia,PL,Poland,5,0,0.0
+DE,Germany,AL,Albania,5,0,0.0
+DE,Germany,AZ,Azerbaijan,5,0,0.0
+DE,Germany,BE,Belgium,5,0,0.0
+DE,Germany,CZ,Czechia,5,0,0.0
+DE,Germany,MD,Moldova,5,0,0.0
+DE,Germany,PL,Poland,5,0,0.0
+DK,Denmark,AL,Albania,5,0,0.0
+DK,Denmark,AZ,Azerbaijan,5,0,0.0
+DK,Denmark,BE,Belgium,5,0,0.0
+DK,Denmark,CZ,Czechia,5,0,0.0
+DK,Denmark,MD,Moldova,5,0,0.0
+DK,Denmark,PL,Poland,5,0,0.0
+EE,Estonia,AL,Albania,5,0,0.0
+EE,Estonia,AZ,Azerbaijan,5,0,0.0
+EE,Estonia,BE,Belgium,5,0,0.0
+EE,Estonia,CZ,Czechia,5,0,0.0
+EE,Estonia,MD,Moldova,5,0,0.0
+EE,Estonia,PL,Poland,5,0,0.0
+ES,Spain,AL,Albania,5,0,0.0
+ES,Spain,BE,Belgium,5,0,0.0
+ES,Spain,CZ,Czechia,5,0,0.0
+ES,Spain,MD,Moldova,5,0,0.0
+ES,Spain,PL,Poland,5,0,0.0
+FI,Finland,AL,Albania,5,0,0.0
+FI,Finland,AZ,Azerbaijan,5,0,0.0
+FI,Finland,BE,Belgium,5,0,0.0
+FI,Finland,CZ,Czechia,5,0,0.0
+FI,Finland,MD,Moldova,5,0,0.0
+FI,Finland,PL,Poland,5,0,0.0
+FR,France,AZ,Azerbaijan,5,0,0.0
+FR,France,BE,Belgium,5,0,0.0
+FR,France,CZ,Czechia,5,0,0.0
+FR,France,MD,Moldova,5,0,0.0
+FR,France,PL,Poland,5,0,0.0
+GB,United Kingdom,AL,Albania,5,0,0.0
+GB,United Kingdom,AZ,Azerbaijan,5,0,0.0
+GB,United Kingdom,BE,Belgium,5,0,0.0
+GB,United Kingdom,CZ,Czechia,5,0,0.0
+GB,United Kingdom,MD,Moldova,5,0,0.0
+GB,United Kingdom,PL,Poland,5,0,0.0
+GE,Georgia,AL,Albania,5,0,0.0
+GE,Georgia,AU,Australia,5,0,0.0
+GE,Georgia,FI,Finland,5,0,0.0
+GE,Georgia,GR,Greece,5,0,0.0
+GR,Greece,AL,Albania,5,0,0.0
+GR,Greece,CZ,Czechia,5,0,0.0
+HR,Croatia,AL,Albania,5,0,0.0
+HR,Croatia,AZ,Azerbaijan,5,0,0.0
+HR,Croatia,BE,Belgium,5,0,0.0
+HR,Croatia,MD,Moldova,5,0,0.0
+HR,Croatia,PL,Poland,5,0,0.0
+IE,Ireland,AL,Albania,5,0,0.0
+IE,Ireland,AZ,Azerbaijan,5,0,0.0
+IE,Ireland,CZ,Czechia,5,0,0.0
+IE,Ireland,MD,Moldova,5,0,0.0
+IE,Ireland,PL,Poland,5,0,0.0
+IL,Israel,AL,Albania,5,0,0.0
+IL,Israel,AZ,Azerbaijan,5,0,0.0
+IL,Israel,BE,Belgium,5,0,0.0
+IL,Israel,CZ,Czechia,5,0,0.0
+IL,Israel,MD,Moldova,5,0,0.0
+IL,Israel,PL,Poland,5,0,0.0
+IS,Iceland,AZ,Azerbaijan,5,0,0.0
+IS,Iceland,BE,Belgium,5,0,0.0
+IS,Iceland,CZ,Czechia,5,0,0.0
+IS,Iceland,MD,Moldova,5,0,0.0
+IS,Iceland,PL,Poland,5,0,0.0
+IT,Italy,AL,Albania,5,0,0.0
+IT,Italy,BE,Belgium,5,0,0.0
+IT,Italy,CZ,Czechia,5,0,0.0
+IT,Italy,MD,Moldova,5,0,0.0
+IT,Italy,PL,Poland,5,0,0.0
+LT,Lithuania,AL,Albania,5,0,0.0
+LT,Lithuania,BE,Belgium,5,0,0.0
+LT,Lithuania,CZ,Czechia,5,0,0.0
+LT,Lithuania,MD,Moldova,5,0,0.0
+LT,Lithuania,PL,Poland,5,0,0.0
+LV,Latvia,AL,Albania,5,0,0.0
+LV,Latvia,AZ,Azerbaijan,5,0,0.0
+LV,Latvia,CZ,Czechia,5,0,0.0
+LV,Latvia,MD,Moldova,5,0,0.0
+LV,Latvia,PL,Poland,5,0,0.0
+MD,Moldova,AM,Armenia,5,0,0.0
+MD,Moldova,AT,Austria,5,0,0.0
+MD,Moldova,AZ,Azerbaijan,5,0,0.0
+MD,Moldova,BE,Belgium,5,0,0.0
+MD,Moldova,CH,Switzerland,5,0,0.0
+MD,Moldova,CZ,Czechia,5,0,0.0
+MD,Moldova,FI,Finland,5,0,0.0
+MD,Moldova,GR,Greece,5,0,0.0
+ME,Montenegro,DE,Germany,5,0,0.0
+ME,Montenegro,ES,Spain,5,0,0.0
+ME,Montenegro,FR,France,5,0,0.0
+ME,Montenegro,GB,United Kingdom,5,0,0.0
+ME,Montenegro,IL,Israel,5,0,0.0
+ME,Montenegro,IT,Italy,5,0,0.0
+ME,Montenegro,NL,Netherlands,5,0,0.0
+ME,Montenegro,SE,Sweden,5,0,0.0
+MK,North Macedonia,AZ,Azerbaijan,5,0,0.0
+MK,North Macedonia,IL,Israel,5,0,0.0
+MK,North Macedonia,NO,Norway,5,0,0.0
+MT,Malta,AZ,Azerbaijan,5,0,0.0
+MT,Malta,BE,Belgium,5,0,0.0
+MT,Malta,CZ,Czechia,5,0,0.0
+MT,Malta,MD,Moldova,5,0,0.0
+MT,Malta,PL,Poland,5,0,0.0
+NL,Netherlands,AL,Albania,5,0,0.0
+NL,Netherlands,AZ,Azerbaijan,5,0,0.0
+NL,Netherlands,BE,Belgium,5,0,0.0
+NL,Netherlands,CZ,Czechia,5,0,0.0
+NL,Netherlands,MD,Moldova,5,0,0.0
+NL,Netherlands,PL,Poland,5,0,0.0
+NO,Norway,AL,Albania,5,0,0.0
+NO,Norway,AZ,Azerbaijan,5,0,0.0
+NO,Norway,BE,Belgium,5,0,0.0
+NO,Norway,MD,Moldova,5,0,0.0
+NO,Norway,PL,Poland,5,0,0.0
+PL,Poland,AL,Albania,5,0,0.0
+PL,Poland,AM,Armenia,5,0,0.0
+PL,Poland,EE,Estonia,5,0,0.0
+PL,Poland,FI,Finland,5,0,0.0
+PL,Poland,GR,Greece,5,0,0.0
+PT,Portugal,AM,Armenia,5,0,0.0
+PT,Portugal,MD,Moldova,5,0,0.0
+RO,Romania,CY,Cyprus,5,0,0.0
+RO,Romania,DE,Germany,5,0,0.0
+RO,Romania,FR,France,5,0,0.0
+RO,Romania,GB,United Kingdom,5,0,0.0
+RO,Romania,IL,Israel,5,0,0.0
+RO,Romania,NO,Norway,5,0,0.0
+RS,Serbia,AL,Albania,5,0,0.0
+RS,Serbia,BE,Belgium,5,0,0.0
+RS,Serbia,CZ,Czechia,5,0,0.0
+RS,Serbia,MD,Moldova,5,0,0.0
+RS,Serbia,PL,Poland,5,0,0.0
+SE,Sweden,AL,Albania,5,0,0.0
+SE,Sweden,BE,Belgium,5,0,0.0
+SE,Sweden,CZ,Czechia,5,0,0.0
+SE,Sweden,MD,Moldova,5,0,0.0
+SE,Sweden,PL,Poland,5,0,0.0
+SI,Slovenia,AL,Albania,5,0,0.0
+SI,Slovenia,BE,Belgium,5,0,0.0
+SI,Slovenia,MD,Moldova,5,0,0.0
+SI,Slovenia,PL,Poland,5,0,0.0
+SM,San Marino,AL,Albania,5,0,0.0
+SM,San Marino,AM,Armenia,5,0,0.0
+SM,San Marino,AU,Australia,5,0,0.0
+SM,San Marino,FI,Finland,5,0,0.0
+SM,San Marino,GR,Greece,5,0,0.0
+UA,Ukraine,AU,Australia,5,0,0.0
+UA,Ukraine,EE,Estonia,5,0,0.0
+UA,Ukraine,GR,Greece,5,0,0.0
+UA,Ukraine,MD,Moldova,5,0,0.0
+UA,Ukraine,PL,Poland,5,0,0.0
+AL,Albania,DK,Denmark,4,0,0.0
+AL,Albania,HR,Croatia,4,0,0.0
+AL,Albania,IS,Iceland,4,0,0.0
+AL,Albania,MT,Malta,4,0,0.0
+AL,Albania,SI,Slovenia,4,0,0.0
+AM,Armenia,AL,Albania,4,0,0.0
+AM,Armenia,AZ,Azerbaijan,4,0,0.0
+AM,Armenia,BE,Belgium,4,0,0.0
+AM,Armenia,DK,Denmark,4,0,0.0
+AM,Armenia,HR,Croatia,4,0,0.0
+AM,Armenia,SI,Slovenia,4,0,0.0
+AT,Austria,DK,Denmark,4,0,0.0
+AT,Austria,HR,Croatia,4,0,0.0
+AT,Austria,SI,Slovenia,4,0,0.0
+AU,Australia,BG,Bulgaria,4,0,0.0
+AU,Australia,DK,Denmark,4,0,0.0
+AU,Australia,HR,Croatia,4,0,0.0
+AU,Australia,IS,Iceland,4,0,0.0
+AU,Australia,SI,Slovenia,4,0,0.0
+AZ,Azerbaijan,BE,Belgium,4,0,0.0
+AZ,Azerbaijan,BG,Bulgaria,4,0,0.0
+AZ,Azerbaijan,CZ,Czechia,4,0,0.0
+AZ,Azerbaijan,DK,Denmark,4,0,0.0
+AZ,Azerbaijan,HR,Croatia,4,0,0.0
+AZ,Azerbaijan,PL,Poland,4,0,0.0
+AZ,Azerbaijan,SI,Slovenia,4,0,0.0
+BE,Belgium,DK,Denmark,4,0,0.0
+BE,Belgium,HR,Croatia,4,0,0.0
+BE,Belgium,MT,Malta,4,0,0.0
+BE,Belgium,SI,Slovenia,4,0,0.0
+BG,Bulgaria,AU,Australia,4,0,0.0
+BG,Bulgaria,AZ,Azerbaijan,4,0,0.0
+BG,Bulgaria,CY,Cyprus,4,0,0.0
+BG,Bulgaria,IL,Israel,4,0,0.0
+BG,Bulgaria,NO,Norway,4,0,0.0
+BG,Bulgaria,PT,Portugal,4,0,0.0
+BG,Bulgaria,RS,Serbia,4,0,0.0
+CH,Switzerland,DK,Denmark,4,0,0.0
+CH,Switzerland,HR,Croatia,4,0,0.0
+CH,Switzerland,IS,Iceland,4,0,0.0
+CH,Switzerland,MT,Malta,4,0,0.0
+CH,Switzerland,SI,Slovenia,4,0,0.0
+CY,Cyprus,BG,Bulgaria,4,0,0.0
+CY,Cyprus,DK,Denmark,4,0,0.0
+CY,Cyprus,IS,Iceland,4,0,0.0
+CY,Cyprus,SI,Slovenia,4,0,0.0
+CZ,Czechia,BG,Bulgaria,4,0,0.0
+CZ,Czechia,DK,Denmark,4,0,0.0
+CZ,Czechia,HR,Croatia,4,0,0.0
+CZ,Czechia,IS,Iceland,4,0,0.0
+CZ,Czechia,MT,Malta,4,0,0.0
+DE,Germany,BG,Bulgaria,4,0,0.0
+DE,Germany,DK,Denmark,4,0,0.0
+DE,Germany,HR,Croatia,4,0,0.0
+DE,Germany,IS,Iceland,4,0,0.0
+DE,Germany,MT,Malta,4,0,0.0
+DE,Germany,SI,Slovenia,4,0,0.0
+DK,Denmark,BG,Bulgaria,4,0,0.0
+DK,Denmark,HR,Croatia,4,0,0.0
+DK,Denmark,MT,Malta,4,0,0.0
+DK,Denmark,SI,Slovenia,4,0,0.0
+EE,Estonia,DK,Denmark,4,0,0.0
+EE,Estonia,HR,Croatia,4,0,0.0
+EE,Estonia,IS,Iceland,4,0,0.0
+EE,Estonia,MT,Malta,4,0,0.0
+EE,Estonia,SI,Slovenia,4,0,0.0
+ES,Spain,BG,Bulgaria,4,0,0.0
+ES,Spain,DK,Denmark,4,0,0.0
+ES,Spain,HR,Croatia,4,0,0.0
+ES,Spain,IS,Iceland,4,0,0.0
+ES,Spain,MT,Malta,4,0,0.0
+ES,Spain,SI,Slovenia,4,0,0.0
+FI,Finland,DK,Denmark,4,0,0.0
+FI,Finland,IS,Iceland,4,0,0.0
+FI,Finland,MT,Malta,4,0,0.0
+FI,Finland,SI,Slovenia,4,0,0.0
+FR,France,DK,Denmark,4,0,0.0
+FR,France,HR,Croatia,4,0,0.0
+FR,France,IS,Iceland,4,0,0.0
+FR,France,MT,Malta,4,0,0.0
+FR,France,SI,Slovenia,4,0,0.0
+GB,United Kingdom,BG,Bulgaria,4,0,0.0
+GB,United Kingdom,HR,Croatia,4,0,0.0
+GB,United Kingdom,MT,Malta,4,0,0.0
+GB,United Kingdom,SI,Slovenia,4,0,0.0
+GE,Georgia,BG,Bulgaria,4,0,0.0
+GE,Georgia,HR,Croatia,4,0,0.0
+GE,Georgia,MD,Moldova,4,0,0.0
+GE,Georgia,MT,Malta,4,0,0.0
+GE,Georgia,PL,Poland,4,0,0.0
+GE,Georgia,SI,Slovenia,4,0,0.0
+GR,Greece,BG,Bulgaria,4,0,0.0
+GR,Greece,DK,Denmark,4,0,0.0
+GR,Greece,HR,Croatia,4,0,0.0
+GR,Greece,IS,Iceland,4,0,0.0
+GR,Greece,MT,Malta,4,0,0.0
+GR,Greece,SI,Slovenia,4,0,0.0
+HR,Croatia,DK,Denmark,4,0,0.0
+HR,Croatia,MT,Malta,4,0,0.0
+HU,Hungary,CY,Cyprus,4,0,0.0
+HU,Hungary,DE,Germany,4,0,0.0
+HU,Hungary,ES,Spain,4,0,0.0
+HU,Hungary,FR,France,4,0,0.0
+HU,Hungary,GB,United Kingdom,4,0,0.0
+HU,Hungary,IL,Israel,4,0,0.0
+HU,Hungary,IT,Italy,4,0,0.0
+HU,Hungary,NL,Netherlands,4,0,0.0
+HU,Hungary,SE,Sweden,4,0,0.0
+IE,Ireland,DK,Denmark,4,0,0.0
+IE,Ireland,HR,Croatia,4,0,0.0
+IE,Ireland,IS,Iceland,4,0,0.0
+IE,Ireland,SI,Slovenia,4,0,0.0
+IL,Israel,BG,Bulgaria,4,0,0.0
+IL,Israel,DK,Denmark,4,0,0.0
+IL,Israel,HR,Croatia,4,0,0.0
+IL,Israel,IS,Iceland,4,0,0.0
+IL,Israel,MT,Malta,4,0,0.0
+IL,Israel,SI,Slovenia,4,0,0.0
+IS,Iceland,BG,Bulgaria,4,0,0.0
+IS,Iceland,DK,Denmark,4,0,0.0
+IS,Iceland,MT,Malta,4,0,0.0
+IS,Iceland,SI,Slovenia,4,0,0.0
+IT,Italy,BG,Bulgaria,4,0,0.0
+IT,Italy,HR,Croatia,4,0,0.0
+IT,Italy,IS,Iceland,4,0,0.0
+IT,Italy,MT,Malta,4,0,0.0
+IT,Italy,SI,Slovenia,4,0,0.0
+LT,Lithuania,BG,Bulgaria,4,0,0.0
+LT,Lithuania,DK,Denmark,4,0,0.0
+LT,Lithuania,IS,Iceland,4,0,0.0
+LT,Lithuania,MT,Malta,4,0,0.0
+LT,Lithuania,SI,Slovenia,4,0,0.0
+LV,Latvia,BG,Bulgaria,4,0,0.0
+LV,Latvia,DK,Denmark,4,0,0.0
+LV,Latvia,HR,Croatia,4,0,0.0
+LV,Latvia,MT,Malta,4,0,0.0
+LV,Latvia,SI,Slovenia,4,0,0.0
+MD,Moldova,AL,Albania,4,0,0.0
+MD,Moldova,HR,Croatia,4,0,0.0
+MD,Moldova,PL,Poland,4,0,0.0
+MD,Moldova,SI,Slovenia,4,0,0.0
+ME,Montenegro,AT,Austria,4,0,0.0
+ME,Montenegro,AU,Australia,4,0,0.0
+ME,Montenegro,CY,Cyprus,4,0,0.0
+ME,Montenegro,DK,Denmark,4,0,0.0
+ME,Montenegro,NO,Norway,4,0,0.0
+ME,Montenegro,UA,Ukraine,4,0,0.0
+MK,North Macedonia,BE,Belgium,4,0,0.0
+MK,North Macedonia,CZ,Czechia,4,0,0.0
+MK,North Macedonia,GR,Greece,4,0,0.0
+MK,North Macedonia,LT,Lithuania,4,0,0.0
+MK,North Macedonia,MD,Moldova,4,0,0.0
+MT,Malta,DK,Denmark,4,0,0.0
+MT,Malta,IS,Iceland,4,0,0.0
+MT,Malta,SI,Slovenia,4,0,0.0
+NL,Netherlands,DK,Denmark,4,0,0.0
+NL,Netherlands,HR,Croatia,4,0,0.0
+NL,Netherlands,MT,Malta,4,0,0.0
+NL,Netherlands,SI,Slovenia,4,0,0.0
+NO,Norway,DK,Denmark,4,0,0.0
+NO,Norway,HR,Croatia,4,0,0.0
+NO,Norway,IS,Iceland,4,0,0.0
+NO,Norway,SI,Slovenia,4,0,0.0
+PL,Poland,AZ,Azerbaijan,4,0,0.0
+PL,Poland,BG,Bulgaria,4,0,0.0
+PL,Poland,CZ,Czechia,4,0,0.0
+PL,Poland,DK,Denmark,4,0,0.0
+PL,Poland,HR,Croatia,4,0,0.0
+PL,Poland,MD,Moldova,4,0,0.0
+PL,Poland,MT,Malta,4,0,0.0
+PT,Portugal,BE,Belgium,4,0,0.0
+PT,Portugal,DK,Denmark,4,0,0.0
+PT,Portugal,IS,Iceland,4,0,0.0
+PT,Portugal,PL,Poland,4,0,0.0
+PT,Portugal,SI,Slovenia,4,0,0.0
+RO,Romania,AL,Albania,4,0,0.0
+RO,Romania,MD,Moldova,4,0,0.0
+RO,Romania,RS,Serbia,4,0,0.0
+RO,Romania,UA,Ukraine,4,0,0.0
+RS,Serbia,BG,Bulgaria,4,0,0.0
+RS,Serbia,DK,Denmark,4,0,0.0
+RS,Serbia,IS,Iceland,4,0,0.0
+RU,Russia,CY,Cyprus,4,0,0.0
+RU,Russia,DE,Germany,4,0,0.0
+RU,Russia,ES,Spain,4,0,0.0
+RU,Russia,FR,France,4,0,0.0
+RU,Russia,GB,United Kingdom,4,0,0.0
+RU,Russia,IL,Israel,4,0,0.0
+RU,Russia,NL,Netherlands,4,0,0.0
+RU,Russia,RS,Serbia,4,0,0.0
+SE,Sweden,BG,Bulgaria,4,0,0.0
+SE,Sweden,DK,Denmark,4,0,0.0
+SE,Sweden,IS,Iceland,4,0,0.0
+SE,Sweden,SI,Slovenia,4,0,0.0
+SI,Slovenia,DK,Denmark,4,0,0.0
+SI,Slovenia,HR,Croatia,4,0,0.0
+SI,Slovenia,MT,Malta,4,0,0.0
+SM,San Marino,AZ,Azerbaijan,4,0,0.0
+SM,San Marino,BE,Belgium,4,0,0.0
+SM,San Marino,BG,Bulgaria,4,0,0.0
+SM,San Marino,CZ,Czechia,4,0,0.0
+SM,San Marino,DK,Denmark,4,0,0.0
+SM,San Marino,HR,Croatia,4,0,0.0
+SM,San Marino,MD,Moldova,4,0,0.0
+SM,San Marino,MT,Malta,4,0,0.0
+SM,San Marino,PL,Poland,4,0,0.0
+SM,San Marino,SI,Slovenia,4,0,0.0
+UA,Ukraine,AL,Albania,4,0,0.0
+UA,Ukraine,AZ,Azerbaijan,4,0,0.0
+UA,Ukraine,BG,Bulgaria,4,0,0.0
+UA,Ukraine,CZ,Czechia,4,0,0.0
+UA,Ukraine,HR,Croatia,4,0,0.0
+AL,Albania,HU,Hungary,3,0,0.0
+AL,Albania,LV,Latvia,3,0,0.0
+AL,Albania,RU,Russia,3,0,0.0
+AL,Albania,SM,San Marino,3,0,0.0
+AM,Armenia,BG,Bulgaria,3,0,0.0
+AM,Armenia,HU,Hungary,3,0,0.0
+AM,Armenia,IS,Iceland,3,0,0.0
+AM,Armenia,LV,Latvia,3,0,0.0
+AM,Armenia,MT,Malta,3,0,0.0
+AT,Austria,HU,Hungary,3,0,0.0
+AT,Austria,LV,Latvia,3,0,0.0
+AT,Austria,RU,Russia,3,0,0.0
+AT,Austria,SM,San Marino,3,0,0.0
+AU,Australia,HU,Hungary,3,0,0.0
+AU,Australia,RU,Russia,3,0,0.0
+AU,Australia,SM,San Marino,3,0,0.0
+AZ,Azerbaijan,HU,Hungary,3,0,0.0
+AZ,Azerbaijan,IS,Iceland,3,0,0.0
+AZ,Azerbaijan,LV,Latvia,3,0,0.0
+AZ,Azerbaijan,SM,San Marino,3,0,0.0
+BE,Belgium,HU,Hungary,3,0,0.0
+BE,Belgium,LV,Latvia,3,0,0.0
+BE,Belgium,RU,Russia,3,0,0.0
+BE,Belgium,SM,San Marino,3,0,0.0
+BG,Bulgaria,CZ,Czechia,3,0,0.0
+BG,Bulgaria,FI,Finland,3,0,0.0
+BG,Bulgaria,HU,Hungary,3,0,0.0
+BG,Bulgaria,PL,Poland,3,0,0.0
+BY,Belarus,AU,Australia,3,0,0.0
+BY,Belarus,DE,Germany,3,0,0.0
+BY,Belarus,ES,Spain,3,0,0.0
+BY,Belarus,FR,France,3,0,0.0
+BY,Belarus,GB,United Kingdom,3,0,0.0
+BY,Belarus,HU,Hungary,3,0,0.0
+BY,Belarus,IL,Israel,3,0,0.0
+BY,Belarus,IT,Italy,3,0,0.0
+BY,Belarus,NL,Netherlands,3,0,0.0
+BY,Belarus,SE,Sweden,3,0,0.0
+BY,Belarus,UA,Ukraine,3,0,0.0
+CH,Switzerland,HU,Hungary,3,0,0.0
+CH,Switzerland,LV,Latvia,3,0,0.0
+CH,Switzerland,RU,Russia,3,0,0.0
+CH,Switzerland,SM,San Marino,3,0,0.0
+CY,Cyprus,HU,Hungary,3,0,0.0
+CY,Cyprus,LV,Latvia,3,0,0.0
+CY,Cyprus,SM,San Marino,3,0,0.0
+CZ,Czechia,LV,Latvia,3,0,0.0
+CZ,Czechia,RU,Russia,3,0,0.0
+CZ,Czechia,SM,San Marino,3,0,0.0
+DE,Germany,HU,Hungary,3,0,0.0
+DE,Germany,LV,Latvia,3,0,0.0
+DE,Germany,RU,Russia,3,0,0.0
+DE,Germany,SM,San Marino,3,0,0.0
+DK,Denmark,HU,Hungary,3,0,0.0
+DK,Denmark,RU,Russia,3,0,0.0
+DK,Denmark,SM,San Marino,3,0,0.0
+EE,Estonia,HU,Hungary,3,0,0.0
+EE,Estonia,LV,Latvia,3,0,0.0
+EE,Estonia,RU,Russia,3,0,0.0
+EE,Estonia,SM,San Marino,3,0,0.0
+ES,Spain,LV,Latvia,3,0,0.0
+ES,Spain,RU,Russia,3,0,0.0
+ES,Spain,SM,San Marino,3,0,0.0
+FI,Finland,HU,Hungary,3,0,0.0
+FI,Finland,LV,Latvia,3,0,0.0
+FI,Finland,RU,Russia,3,0,0.0
+FI,Finland,SM,San Marino,3,0,0.0
+FR,France,HU,Hungary,3,0,0.0
+FR,France,LV,Latvia,3,0,0.0
+FR,France,SM,San Marino,3,0,0.0
+GB,United Kingdom,HU,Hungary,3,0,0.0
+GB,United Kingdom,RU,Russia,3,0,0.0
+GB,United Kingdom,SM,San Marino,3,0,0.0
+GE,Georgia,HU,Hungary,3,0,0.0
+GE,Georgia,IS,Iceland,3,0,0.0
+GE,Georgia,LV,Latvia,3,0,0.0
+GE,Georgia,RU,Russia,3,0,0.0
+GE,Georgia,SM,San Marino,3,0,0.0
+GR,Greece,HU,Hungary,3,0,0.0
+GR,Greece,LV,Latvia,3,0,0.0
+GR,Greece,SM,San Marino,3,0,0.0
+HR,Croatia,LV,Latvia,3,0,0.0
+HR,Croatia,RU,Russia,3,0,0.0
+HR,Croatia,SM,San Marino,3,0,0.0
+HU,Hungary,AT,Austria,3,0,0.0
+HU,Hungary,AZ,Azerbaijan,3,0,0.0
+HU,Hungary,NO,Norway,3,0,0.0
+HU,Hungary,RS,Serbia,3,0,0.0
+HU,Hungary,UA,Ukraine,3,0,0.0
+IE,Ireland,HU,Hungary,3,0,0.0
+IE,Ireland,LV,Latvia,3,0,0.0
+IE,Ireland,RU,Russia,3,0,0.0
+IE,Ireland,SM,San Marino,3,0,0.0
+IL,Israel,HU,Hungary,3,0,0.0
+IL,Israel,LV,Latvia,3,0,0.0
+IL,Israel,RU,Russia,3,0,0.0
+IL,Israel,SM,San Marino,3,0,0.0
+IS,Iceland,HU,Hungary,3,0,0.0
+IS,Iceland,LV,Latvia,3,0,0.0
+IS,Iceland,RU,Russia,3,0,0.0
+IS,Iceland,SM,San Marino,3,0,0.0
+IT,Italy,HU,Hungary,3,0,0.0
+IT,Italy,LV,Latvia,3,0,0.0
+IT,Italy,RU,Russia,3,0,0.0
+IT,Italy,SM,San Marino,3,0,0.0
+LT,Lithuania,HU,Hungary,3,0,0.0
+LT,Lithuania,RU,Russia,3,0,0.0
+LT,Lithuania,SM,San Marino,3,0,0.0
+LV,Latvia,HU,Hungary,3,0,0.0
+LV,Latvia,RU,Russia,3,0,0.0
+LV,Latvia,SM,San Marino,3,0,0.0
+MD,Moldova,DK,Denmark,3,0,0.0
+MD,Moldova,HU,Hungary,3,0,0.0
+MD,Moldova,IS,Iceland,3,0,0.0
+MD,Moldova,MT,Malta,3,0,0.0
+ME,Montenegro,AZ,Azerbaijan,3,0,0.0
+ME,Montenegro,BG,Bulgaria,3,0,0.0
+ME,Montenegro,CZ,Czechia,3,0,0.0
+ME,Montenegro,EE,Estonia,3,0,0.0
+ME,Montenegro,HU,Hungary,3,0,0.0
+ME,Montenegro,LT,Lithuania,3,0,0.0
+ME,Montenegro,PL,Poland,3,0,0.0
+ME,Montenegro,PT,Portugal,3,0,0.0
+MK,North Macedonia,AL,Albania,3,0,0.0
+MK,North Macedonia,AM,Armenia,3,0,0.0
+MK,North Macedonia,AT,Austria,3,0,0.0
+MK,North Macedonia,CH,Switzerland,3,0,0.0
+MK,North Macedonia,DK,Denmark,3,0,0.0
+MK,North Macedonia,FI,Finland,3,0,0.0
+MK,North Macedonia,HU,Hungary,3,0,0.0
+MK,North Macedonia,IS,Iceland,3,0,0.0
+MK,North Macedonia,MT,Malta,3,0,0.0
+MK,North Macedonia,PL,Poland,3,0,0.0
+MK,North Macedonia,RU,Russia,3,0,0.0
+MT,Malta,HU,Hungary,3,0,0.0
+MT,Malta,LV,Latvia,3,0,0.0
+MT,Malta,SM,San Marino,3,0,0.0
+NL,Netherlands,HU,Hungary,3,0,0.0
+NL,Netherlands,LV,Latvia,3,0,0.0
+NL,Netherlands,RU,Russia,3,0,0.0
+NL,Netherlands,SM,San Marino,3,0,0.0
+NO,Norway,HU,Hungary,3,0,0.0
+NO,Norway,LV,Latvia,3,0,0.0
+NO,Norway,RU,Russia,3,0,0.0
+NO,Norway,SM,San Marino,3,0,0.0
+PL,Poland,HU,Hungary,3,0,0.0
+PL,Poland,LV,Latvia,3,0,0.0
+PL,Poland,RU,Russia,3,0,0.0
+PT,Portugal,HR,Croatia,3,0,0.0
+PT,Portugal,MT,Malta,3,0,0.0
+PT,Portugal,SM,San Marino,3,0,0.0
+RO,Romania,BE,Belgium,3,0,0.0
+RO,Romania,CH,Switzerland,3,0,0.0
+RO,Romania,CZ,Czechia,3,0,0.0
+RO,Romania,DK,Denmark,3,0,0.0
+RO,Romania,EE,Estonia,3,0,0.0
+RO,Romania,FI,Finland,3,0,0.0
+RO,Romania,GR,Greece,3,0,0.0
+RO,Romania,LT,Lithuania,3,0,0.0
+RO,Romania,SI,Slovenia,3,0,0.0
+RS,Serbia,LV,Latvia,3,0,0.0
+RS,Serbia,RU,Russia,3,0,0.0
+RS,Serbia,SM,San Marino,3,0,0.0
+RU,Russia,AL,Albania,3,0,0.0
+RU,Russia,AU,Australia,3,0,0.0
+RU,Russia,BG,Bulgaria,3,0,0.0
+RU,Russia,CZ,Czechia,3,0,0.0
+RU,Russia,LT,Lithuania,3,0,0.0
+RU,Russia,MT,Malta,3,0,0.0
+RU,Russia,NO,Norway,3,0,0.0
+RU,Russia,UA,Ukraine,3,0,0.0
+SE,Sweden,HU,Hungary,3,0,0.0
+SE,Sweden,LV,Latvia,3,0,0.0
+SE,Sweden,RU,Russia,3,0,0.0
+SE,Sweden,SM,San Marino,3,0,0.0
+SI,Slovenia,HU,Hungary,3,0,0.0
+SI,Slovenia,LV,Latvia,3,0,0.0
+SI,Slovenia,RU,Russia,3,0,0.0
+SI,Slovenia,SM,San Marino,3,0,0.0
+SM,San Marino,HU,Hungary,3,0,0.0
+SM,San Marino,IS,Iceland,3,0,0.0
+SM,San Marino,LV,Latvia,3,0,0.0
+UA,Ukraine,DK,Denmark,3,0,0.0
+UA,Ukraine,HU,Hungary,3,0,0.0
+UA,Ukraine,IS,Iceland,3,0,0.0
+UA,Ukraine,LV,Latvia,3,0,0.0
+UA,Ukraine,MT,Malta,3,0,0.0
+UA,Ukraine,SI,Slovenia,3,0,0.0
+AL,Albania,BY,Belarus,2,0,0.0
+AL,Albania,GE,Georgia,2,0,0.0
+AL,Albania,IE,Ireland,2,0,0.0
+AL,Albania,LU,Luxembourg,2,0,0.0
+AL,Albania,RO,Romania,2,0,0.0
+AM,Armenia,BY,Belarus,2,0,0.0
+AM,Armenia,IE,Ireland,2,0,0.0
+AM,Armenia,LU,Luxembourg,2,0,0.0
+AM,Armenia,RO,Romania,2,0,0.0
+AM,Armenia,RU,Russia,2,0,0.0
+AM,Armenia,SM,San Marino,2,0,0.0
+AT,Austria,BY,Belarus,2,0,0.0
+AT,Austria,GE,Georgia,2,0,0.0
+AT,Austria,IE,Ireland,2,0,0.0
+AT,Austria,LU,Luxembourg,2,0,0.0
+AT,Austria,RO,Romania,2,0,0.0
+AU,Australia,BY,Belarus,2,0,0.0
+AU,Australia,GE,Georgia,2,0,0.0
+AU,Australia,LU,Luxembourg,2,0,0.0
+AU,Australia,RO,Romania,2,0,0.0
+AZ,Azerbaijan,GE,Georgia,2,0,0.0
+AZ,Azerbaijan,LU,Luxembourg,2,0,0.0
+BE,Belgium,BY,Belarus,2,0,0.0
+BE,Belgium,GE,Georgia,2,0,0.0
+BE,Belgium,IE,Ireland,2,0,0.0
+BE,Belgium,LU,Luxembourg,2,0,0.0
+BE,Belgium,RO,Romania,2,0,0.0
+BG,Bulgaria,AL,Albania,2,0,0.0
+BG,Bulgaria,CH,Switzerland,2,0,0.0
+BG,Bulgaria,DK,Denmark,2,0,0.0
+BG,Bulgaria,EE,Estonia,2,0,0.0
+BG,Bulgaria,HR,Croatia,2,0,0.0
+BG,Bulgaria,IS,Iceland,2,0,0.0
+BG,Bulgaria,MT,Malta,2,0,0.0
+BG,Bulgaria,RO,Romania,2,0,0.0
+BG,Bulgaria,RU,Russia,2,0,0.0
+BY,Belarus,AM,Armenia,2,0,0.0
+BY,Belarus,AZ,Azerbaijan,2,0,0.0
+BY,Belarus,BE,Belgium,2,0,0.0
+BY,Belarus,CZ,Czechia,2,0,0.0
+BY,Belarus,DK,Denmark,2,0,0.0
+BY,Belarus,HR,Croatia,2,0,0.0
+BY,Belarus,MD,Moldova,2,0,0.0
+BY,Belarus,NO,Norway,2,0,0.0
+BY,Belarus,PL,Poland,2,0,0.0
+BY,Belarus,RS,Serbia,2,0,0.0
+CH,Switzerland,BY,Belarus,2,0,0.0
+CH,Switzerland,GE,Georgia,2,0,0.0
+CH,Switzerland,LU,Luxembourg,2,0,0.0
+CH,Switzerland,RO,Romania,2,0,0.0
+CY,Cyprus,BY,Belarus,2,0,0.0
+CY,Cyprus,GE,Georgia,2,0,0.0
+CY,Cyprus,IE,Ireland,2,0,0.0
+CY,Cyprus,LU,Luxembourg,2,0,0.0
+CY,Cyprus,RO,Romania,2,0,0.0
+CZ,Czechia,BY,Belarus,2,0,0.0
+CZ,Czechia,GE,Georgia,2,0,0.0
+CZ,Czechia,LU,Luxembourg,2,0,0.0
+CZ,Czechia,RO,Romania,2,0,0.0
+DE,Germany,BY,Belarus,2,0,0.0
+DE,Germany,GE,Georgia,2,0,0.0
+DE,Germany,IE,Ireland,2,0,0.0
+DE,Germany,LU,Luxembourg,2,0,0.0
+DE,Germany,RO,Romania,2,0,0.0
+DK,Denmark,BY,Belarus,2,0,0.0
+DK,Denmark,GE,Georgia,2,0,0.0
+DK,Denmark,IE,Ireland,2,0,0.0
+DK,Denmark,LU,Luxembourg,2,0,0.0
+DK,Denmark,RO,Romania,2,0,0.0
+EE,Estonia,BY,Belarus,2,0,0.0
+EE,Estonia,GE,Georgia,2,0,0.0
+EE,Estonia,IE,Ireland,2,0,0.0
+EE,Estonia,LU,Luxembourg,2,0,0.0
+EE,Estonia,RO,Romania,2,0,0.0
+ES,Spain,BY,Belarus,2,0,0.0
+ES,Spain,GE,Georgia,2,0,0.0
+ES,Spain,LU,Luxembourg,2,0,0.0
+ES,Spain,RO,Romania,2,0,0.0
+FI,Finland,BY,Belarus,2,0,0.0
+FI,Finland,GE,Georgia,2,0,0.0
+FI,Finland,IE,Ireland,2,0,0.0
+FI,Finland,LU,Luxembourg,2,0,0.0
+FI,Finland,RO,Romania,2,0,0.0
+FR,France,BY,Belarus,2,0,0.0
+FR,France,GE,Georgia,2,0,0.0
+FR,France,IE,Ireland,2,0,0.0
+FR,France,LU,Luxembourg,2,0,0.0
+FR,France,RO,Romania,2,0,0.0
+GB,United Kingdom,BY,Belarus,2,0,0.0
+GB,United Kingdom,IE,Ireland,2,0,0.0
+GB,United Kingdom,LU,Luxembourg,2,0,0.0
+GB,United Kingdom,RO,Romania,2,0,0.0
+GE,Georgia,BY,Belarus,2,0,0.0
+GE,Georgia,IE,Ireland,2,0,0.0
+GE,Georgia,LU,Luxembourg,2,0,0.0
+GR,Greece,BY,Belarus,2,0,0.0
+GR,Greece,GE,Georgia,2,0,0.0
+GR,Greece,IE,Ireland,2,0,0.0
+GR,Greece,LU,Luxembourg,2,0,0.0
+GR,Greece,RO,Romania,2,0,0.0
+HR,Croatia,BY,Belarus,2,0,0.0
+HR,Croatia,GE,Georgia,2,0,0.0
+HR,Croatia,IE,Ireland,2,0,0.0
+HR,Croatia,LU,Luxembourg,2,0,0.0
+HR,Croatia,RO,Romania,2,0,0.0
+HU,Hungary,AM,Armenia,2,0,0.0
+HU,Hungary,BE,Belgium,2,0,0.0
+HU,Hungary,BY,Belarus,2,0,0.0
+HU,Hungary,EE,Estonia,2,0,0.0
+HU,Hungary,GR,Greece,2,0,0.0
+HU,Hungary,HR,Croatia,2,0,0.0
+HU,Hungary,LT,Lithuania,2,0,0.0
+HU,Hungary,MD,Moldova,2,0,0.0
+HU,Hungary,PL,Poland,2,0,0.0
+HU,Hungary,RU,Russia,2,0,0.0
+HU,Hungary,SI,Slovenia,2,0,0.0
+IE,Ireland,BY,Belarus,2,0,0.0
+IE,Ireland,GE,Georgia,2,0,0.0
+IE,Ireland,LU,Luxembourg,2,0,0.0
+IE,Ireland,RO,Romania,2,0,0.0
+IL,Israel,BY,Belarus,2,0,0.0
+IL,Israel,GE,Georgia,2,0,0.0
+IL,Israel,IE,Ireland,2,0,0.0
+IL,Israel,RO,Romania,2,0,0.0
+IS,Iceland,BY,Belarus,2,0,0.0
+IS,Iceland,GE,Georgia,2,0,0.0
+IS,Iceland,IE,Ireland,2,0,0.0
+IS,Iceland,LU,Luxembourg,2,0,0.0
+IS,Iceland,RO,Romania,2,0,0.0
+IT,Italy,BY,Belarus,2,0,0.0
+IT,Italy,GE,Georgia,2,0,0.0
+IT,Italy,LU,Luxembourg,2,0,0.0
+IT,Italy,RO,Romania,2,0,0.0
+LT,Lithuania,BY,Belarus,2,0,0.0
+LT,Lithuania,IE,Ireland,2,0,0.0
+LT,Lithuania,LU,Luxembourg,2,0,0.0
+LT,Lithuania,RO,Romania,2,0,0.0
+LU,Luxembourg,AM,Armenia,2,0,0.0
+LU,Luxembourg,DE,Germany,2,0,0.0
+LU,Luxembourg,EE,Estonia,2,0,0.0
+LU,Luxembourg,ES,Spain,2,0,0.0
+LU,Luxembourg,FI,Finland,2,0,0.0
+LU,Luxembourg,GB,United Kingdom,2,0,0.0
+LU,Luxembourg,GR,Greece,2,0,0.0
+LU,Luxembourg,IL,Israel,2,0,0.0
+LU,Luxembourg,IT,Italy,2,0,0.0
+LU,Luxembourg,LT,Lithuania,2,0,0.0
+LU,Luxembourg,LV,Latvia,2,0,0.0
+LU,Luxembourg,NO,Norway,2,0,0.0
+LU,Luxembourg,PT,Portugal,2,0,0.0
+LU,Luxembourg,SE,Sweden,2,0,0.0
+LU,Luxembourg,UA,Ukraine,2,0,0.0
+LV,Latvia,BY,Belarus,2,0,0.0
+LV,Latvia,GE,Georgia,2,0,0.0
+LV,Latvia,IE,Ireland,2,0,0.0
+LV,Latvia,LU,Luxembourg,2,0,0.0
+LV,Latvia,RO,Romania,2,0,0.0
+MD,Moldova,BY,Belarus,2,0,0.0
+MD,Moldova,GE,Georgia,2,0,0.0
+MD,Moldova,IE,Ireland,2,0,0.0
+MD,Moldova,LV,Latvia,2,0,0.0
+MD,Moldova,SM,San Marino,2,0,0.0
+ME,Montenegro,BE,Belgium,2,0,0.0
+ME,Montenegro,BY,Belarus,2,0,0.0
+ME,Montenegro,CH,Switzerland,2,0,0.0
+ME,Montenegro,FI,Finland,2,0,0.0
+ME,Montenegro,HR,Croatia,2,0,0.0
+ME,Montenegro,IS,Iceland,2,0,0.0
+ME,Montenegro,LV,Latvia,2,0,0.0
+ME,Montenegro,MD,Moldova,2,0,0.0
+ME,Montenegro,SI,Slovenia,2,0,0.0
+ME,Montenegro,SM,San Marino,2,0,0.0
+MK,North Macedonia,BY,Belarus,2,0,0.0
+MK,North Macedonia,HR,Croatia,2,0,0.0
+MK,North Macedonia,RO,Romania,2,0,0.0
+MK,North Macedonia,SI,Slovenia,2,0,0.0
+MK,North Macedonia,SM,San Marino,2,0,0.0
+MT,Malta,BY,Belarus,2,0,0.0
+MT,Malta,GE,Georgia,2,0,0.0
+MT,Malta,IE,Ireland,2,0,0.0
+MT,Malta,LU,Luxembourg,2,0,0.0
+MT,Malta,RO,Romania,2,0,0.0
+NL,Netherlands,BY,Belarus,2,0,0.0
+NL,Netherlands,GE,Georgia,2,0,0.0
+NL,Netherlands,IE,Ireland,2,0,0.0
+NL,Netherlands,LU,Luxembourg,2,0,0.0
+NL,Netherlands,RO,Romania,2,0,0.0
+NO,Norway,BY,Belarus,2,0,0.0
+NO,Norway,GE,Georgia,2,0,0.0
+NO,Norway,IE,Ireland,2,0,0.0
+NO,Norway,LU,Luxembourg,2,0,0.0
+NO,Norway,RO,Romania,2,0,0.0
+PL,Poland,BY,Belarus,2,0,0.0
+PL,Poland,GE,Georgia,2,0,0.0
+PL,Poland,IE,Ireland,2,0,0.0
+PL,Poland,LU,Luxembourg,2,0,0.0
+PT,Portugal,BY,Belarus,2,0,0.0
+PT,Portugal,HU,Hungary,2,0,0.0
+PT,Portugal,LU,Luxembourg,2,0,0.0
+PT,Portugal,LV,Latvia,2,0,0.0
+PT,Portugal,RO,Romania,2,0,0.0
+RO,Romania,AM,Armenia,2,0,0.0
+RO,Romania,BY,Belarus,2,0,0.0
+RO,Romania,HR,Croatia,2,0,0.0
+RO,Romania,HU,Hungary,2,0,0.0
+RO,Romania,IS,Iceland,2,0,0.0
+RO,Romania,PL,Poland,2,0,0.0
+RO,Romania,RU,Russia,2,0,0.0
+RO,Romania,SM,San Marino,2,0,0.0
+RS,Serbia,BY,Belarus,2,0,0.0
+RS,Serbia,GE,Georgia,2,0,0.0
+RS,Serbia,IE,Ireland,2,0,0.0
+RS,Serbia,LU,Luxembourg,2,0,0.0
+RS,Serbia,RO,Romania,2,0,0.0
+RU,Russia,AT,Austria,2,0,0.0
+RU,Russia,BE,Belgium,2,0,0.0
+RU,Russia,CH,Switzerland,2,0,0.0
+RU,Russia,DK,Denmark,2,0,0.0
+RU,Russia,EE,Estonia,2,0,0.0
+RU,Russia,FI,Finland,2,0,0.0
+RU,Russia,HU,Hungary,2,0,0.0
+RU,Russia,IS,Iceland,2,0,0.0
+RU,Russia,PT,Portugal,2,0,0.0
+RU,Russia,SI,Slovenia,2,0,0.0
+RU,Russia,SM,San Marino,2,0,0.0
+SE,Sweden,BY,Belarus,2,0,0.0
+SE,Sweden,GE,Georgia,2,0,0.0
+SE,Sweden,IE,Ireland,2,0,0.0
+SE,Sweden,LU,Luxembourg,2,0,0.0
+SE,Sweden,RO,Romania,2,0,0.0
+SI,Slovenia,BY,Belarus,2,0,0.0
+SI,Slovenia,GE,Georgia,2,0,0.0
+SI,Slovenia,IE,Ireland,2,0,0.0
+SI,Slovenia,LU,Luxembourg,2,0,0.0
+SI,Slovenia,RO,Romania,2,0,0.0
+SM,San Marino,BY,Belarus,2,0,0.0
+SM,San Marino,GE,Georgia,2,0,0.0
+SM,San Marino,IE,Ireland,2,0,0.0
+SM,San Marino,LU,Luxembourg,2,0,0.0
+UA,Ukraine,GE,Georgia,2,0,0.0
+UA,Ukraine,LU,Luxembourg,2,0,0.0
+UA,Ukraine,RO,Romania,2,0,0.0
+UA,Ukraine,RU,Russia,2,0,0.0
+UA,Ukraine,SM,San Marino,2,0,0.0
+AU,Australia,MK,North Macedonia,1,0,0.0
+AZ,Azerbaijan,MK,North Macedonia,1,0,0.0
+AZ,Azerbaijan,RO,Romania,1,0,0.0
+BA,Bosnia and Herzegovina,AM,Armenia,1,0,0.0
+BA,Bosnia and Herzegovina,AT,Austria,1,0,0.0
+BA,Bosnia and Herzegovina,AZ,Azerbaijan,1,0,0.0
+BA,Bosnia and Herzegovina,BE,Belgium,1,0,0.0
+BA,Bosnia and Herzegovina,BG,Bulgaria,1,0,0.0
+BA,Bosnia and Herzegovina,CY,Cyprus,1,0,0.0
+BA,Bosnia and Herzegovina,CZ,Czechia,1,0,0.0
+BA,Bosnia and Herzegovina,DE,Germany,1,0,0.0
+BA,Bosnia and Herzegovina,ES,Spain,1,0,0.0
+BA,Bosnia and Herzegovina,FR,France,1,0,0.0
+BA,Bosnia and Herzegovina,GB,United Kingdom,1,0,0.0
+BA,Bosnia and Herzegovina,GE,Georgia,1,0,0.0
+BA,Bosnia and Herzegovina,HR,Croatia,1,0,0.0
+BA,Bosnia and Herzegovina,HU,Hungary,1,0,0.0
+BA,Bosnia and Herzegovina,IL,Israel,1,0,0.0
+BA,Bosnia and Herzegovina,IT,Italy,1,0,0.0
+BA,Bosnia and Herzegovina,LT,Lithuania,1,0,0.0
+BA,Bosnia and Herzegovina,LV,Latvia,1,0,0.0
+BA,Bosnia and Herzegovina,MT,Malta,1,0,0.0
+BA,Bosnia and Herzegovina,NL,Netherlands,1,0,0.0
+BA,Bosnia and Herzegovina,PL,Poland,1,0,0.0
+BA,Bosnia and Herzegovina,RS,Serbia,1,0,0.0
+BA,Bosnia and Herzegovina,RU,Russia,1,0,0.0
+BA,Bosnia and Herzegovina,SE,Sweden,1,0,0.0
+BE,Belgium,MK,North Macedonia,1,0,0.0
+BG,Bulgaria,BY,Belarus,1,0,0.0
+BG,Bulgaria,GE,Georgia,1,0,0.0
+BG,Bulgaria,IE,Ireland,1,0,0.0
+BG,Bulgaria,LV,Latvia,1,0,0.0
+BG,Bulgaria,SI,Slovenia,1,0,0.0
+BG,Bulgaria,SM,San Marino,1,0,0.0
+BY,Belarus,AL,Albania,1,0,0.0
+BY,Belarus,EE,Estonia,1,0,0.0
+BY,Belarus,FI,Finland,1,0,0.0
+BY,Belarus,GE,Georgia,1,0,0.0
+BY,Belarus,GR,Greece,1,0,0.0
+BY,Belarus,IE,Ireland,1,0,0.0
+BY,Belarus,LV,Latvia,1,0,0.0
+BY,Belarus,MT,Malta,1,0,0.0
+BY,Belarus,RO,Romania,1,0,0.0
+BY,Belarus,SI,Slovenia,1,0,0.0
+CY,Cyprus,MK,North Macedonia,1,0,0.0
+CZ,Czechia,MK,North Macedonia,1,0,0.0
+DE,Germany,MK,North Macedonia,1,0,0.0
+EE,Estonia,MK,North Macedonia,1,0,0.0
+ES,Spain,MK,North Macedonia,1,0,0.0
+FI,Finland,MK,North Macedonia,1,0,0.0
+FR,France,MK,North Macedonia,1,0,0.0
+GE,Georgia,MK,North Macedonia,1,0,0.0
+GE,Georgia,RO,Romania,1,0,0.0
+GR,Greece,MK,North Macedonia,1,0,0.0
+HU,Hungary,CH,Switzerland,1,0,0.0
+HU,Hungary,FI,Finland,1,0,0.0
+HU,Hungary,GE,Georgia,1,0,0.0
+HU,Hungary,IE,Ireland,1,0,0.0
+HU,Hungary,IS,Iceland,1,0,0.0
+HU,Hungary,LV,Latvia,1,0,0.0
+HU,Hungary,RO,Romania,1,0,0.0
+HU,Hungary,SM,San Marino,1,0,0.0
+IE,Ireland,MK,North Macedonia,1,0,0.0
+IL,Israel,MK,North Macedonia,1,0,0.0
+IS,Iceland,MK,North Macedonia,1,0,0.0
+LT,Lithuania,MK,North Macedonia,1,0,0.0
+LU,Luxembourg,AL,Albania,1,0,0.0
+LU,Luxembourg,CY,Cyprus,1,0,0.0
+LU,Luxembourg,DK,Denmark,1,0,0.0
+LU,Luxembourg,GE,Georgia,1,0,0.0
+LU,Luxembourg,HR,Croatia,1,0,0.0
+LU,Luxembourg,IE,Ireland,1,0,0.0
+LU,Luxembourg,IS,Iceland,1,0,0.0
+LU,Luxembourg,MT,Malta,1,0,0.0
+LU,Luxembourg,NL,Netherlands,1,0,0.0
+LU,Luxembourg,PL,Poland,1,0,0.0
+LU,Luxembourg,RS,Serbia,1,0,0.0
+LU,Luxembourg,SI,Slovenia,1,0,0.0
+LU,Luxembourg,SM,San Marino,1,0,0.0
+LV,Latvia,MK,North Macedonia,1,0,0.0
+MD,Moldova,LU,Luxembourg,1,0,0.0
+ME,Montenegro,GE,Georgia,1,0,0.0
+ME,Montenegro,IE,Ireland,1,0,0.0
+ME,Montenegro,LU,Luxembourg,1,0,0.0
+ME,Montenegro,MK,North Macedonia,1,0,0.0
+MK,North Macedonia,GE,Georgia,1,0,0.0
+MK,North Macedonia,IE,Ireland,1,0,0.0
+MK,North Macedonia,LV,Latvia,1,0,0.0
+MT,Malta,MK,North Macedonia,1,0,0.0
+NL,Netherlands,MK,North Macedonia,1,0,0.0
+PL,Poland,MK,North Macedonia,1,0,0.0
+PL,Poland,RO,Romania,1,0,0.0
+PT,Portugal,GE,Georgia,1,0,0.0
+PT,Portugal,MK,North Macedonia,1,0,0.0
+RO,Romania,IE,Ireland,1,0,0.0
+RO,Romania,MK,North Macedonia,1,0,0.0
+RU,Russia,BY,Belarus,1,0,0.0
+RU,Russia,GE,Georgia,1,0,0.0
+RU,Russia,HR,Croatia,1,0,0.0
+RU,Russia,IE,Ireland,1,0,0.0
+RU,Russia,LV,Latvia,1,0,0.0
+RU,Russia,MK,North Macedonia,1,0,0.0
+RU,Russia,PL,Poland,1,0,0.0
+SE,Sweden,MK,North Macedonia,1,0,0.0
+SI,Slovenia,MK,North Macedonia,1,0,0.0
+SM,San Marino,MK,North Macedonia,1,0,0.0
+SM,San Marino,RO,Romania,1,0,0.0
