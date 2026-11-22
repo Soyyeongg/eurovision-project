@@ -19,7 +19,7 @@ data/raw/              Source data used by the analysis (do not edit)
 data/processed/        cleaned_votes.csv, voting_opportunities.csv, public_opportunities.csv
 notebooks/             eurovision_voting_analysis.ipynb, the full analysis
 results/network/       Network files, PageRank results, draft network figure
-results/statistics/    Statistical test results
+results/statistics/    Strong preference rates, Monte Carlo test results, summary chart
 results/clustering/    Clustering and temporal results
 visualization/poster/  A0 poster files
 ```
@@ -42,6 +42,9 @@ Open `notebooks/eurovision_voting_analysis.ipynb` and select *Restart Kernel and
 - `adjusted_weight` pulls low-opportunity pairs toward the overall mean, using `PRIOR_STRENGTH = 3`.
 - `pagerank_adjusted` is the main PageRank value. `pagerank_raw` is kept for comparison.
 - `public_opportunities.csv` keeps all 9,076 public votes. Filter to `excluded_public_voter == False` for analysis, which leaves 8,770. Rest of the World and San Marino are excluded, and other substitute public results may remain (see Section 5A of the notebook).
+- `results/statistics/` contains the 10,000-run popularity-weighted Monte Carlo hypothesis tests (`RANDOM_SEED = 42`, `MIN_OPPORTUNITIES = 3`, Benjamini-Hochberg `FDR < 0.05`).
+- `hypothesis_test_results.csv` (jury) and `public_hypothesis_test_results.csv` (public) contain the filtered pair-level p-values and FDR-adjusted significance flags (`significant_fdr_05`).
+- `period_hypothesis_test_results.csv` contains separate jury tests for `2016-2019` and `2021-2025`, and `statistical_summary.png` summarizes the main jury vs. public findings.
 
 ## Data source
 
