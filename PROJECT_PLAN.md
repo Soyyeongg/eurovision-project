@@ -70,7 +70,7 @@ All milestones are presented to the instructor in person.
 | 5A | Public data preparation | Soyeong | Done |
 | 6-9 | Network, PageRank, robustness checks, period comparison | Soyeong | Done |
 | 10 | Findings so far | Soyeong | Done |
-| 11 | Statistical analysis | Kelly | To do |
+| 11 | Statistical analysis | Kelly | Done |
 | 12 | Clustering and temporal analysis | Fiona | To do |
 | 13 | Poster figures | Whole team | To do |
 | 14 (to add) | Conclusions | Whole team | To do |
@@ -87,6 +87,12 @@ All milestones are presented to the instructor in person.
 | `results/network/network_2021_2025.csv` | Directed country pairs, second period |
 | `results/network/pagerank_results.csv` | PageRank scores and ranks |
 | `results/network/initial_network.png` | Draft figure, not for the final poster |
+| `results/statistics/strong_preference_rates.csv` | Observed 10- and 12-point jury preference rates |
+| `results/statistics/simulation_results.csv` | Full 10,000-run Monte Carlo simulation results (jury) |
+| `results/statistics/hypothesis_test_results.csv` | Jury hypothesis test results (3+ opportunities, FDR-adjusted) |
+| `results/statistics/public_hypothesis_test_results.csv` | Public televote hypothesis test results for comparison |
+| `results/statistics/period_hypothesis_test_results.csv` | Period-by-period jury test results (2016-2019 vs. 2021-2025) |
+| `results/statistics/statistical_summary.png` | 3-panel statistical summary chart (jury, public, comparison) |
 
 ### Variables ready to use in the notebook
 
@@ -309,7 +315,7 @@ The data comes from the [Graph Drawing Contest Eurovision dataset](https://githu
 **Analysis**
 
 - [ ] Test rules were written down before the results were reviewed
-- [ ] Monte Carlo tests and multiple-testing correction are complete
+- [x] Monte Carlo tests and multiple-testing correction are complete
 - [ ] Communities and temporal changes are analyzed
 - [ ] Limitations are stated with the findings
 
