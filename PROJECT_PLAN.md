@@ -71,7 +71,7 @@ All milestones are presented to the instructor in person.
 | 6-9 | Network, PageRank, robustness checks, period comparison | Soyeong | Done |
 | 10 | Findings so far | Soyeong | Done |
 | 11 | Statistical analysis | Kelly | Done |
-| 12 | Clustering and temporal analysis | Fiona | To do |
+| 12 | Clustering and temporal analysis | Fiona | Done |
 | 13 | Poster figures | Whole team | To do |
 | 14 (to add) | Conclusions | Whole team | To do |
 
@@ -93,6 +93,11 @@ All milestones are presented to the instructor in person.
 | `results/statistics/public_hypothesis_test_results.csv` | Public televote hypothesis test results for comparison |
 | `results/statistics/period_hypothesis_test_results.csv` | Period-by-period jury test results (2016-2019 vs. 2021-2025) |
 | `results/statistics/statistical_summary.png` | 3-panel statistical summary chart (jury, public, comparison) |
+| `results/clustering/community_results.csv` | Louvain community of each country, per period |
+| `results/clustering/community_by_year.csv` | Louvain community of each country, per contest year |
+| `results/clustering/community_stability.csv` | Adjusted Rand Index between the communities of each pair of years |
+| `results/clustering/temporal_changes.csv` | Persistent, fading, and emerging relationships between periods |
+| `results/clustering/*.png` | Community matrices, yearly stability, persistent pairs, and temporal change figures |
 
 ### Variables ready to use in the notebook
 
@@ -316,7 +321,7 @@ The data comes from the [Graph Drawing Contest Eurovision dataset](https://githu
 
 - [ ] Test rules were written down before the results were reviewed
 - [x] Monte Carlo tests and multiple-testing correction are complete
-- [ ] Communities and temporal changes are analyzed
+- [x] Communities and temporal changes are analyzed
 - [ ] Limitations are stated with the findings
 
 **Poster and presentation**
