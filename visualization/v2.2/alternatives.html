@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Version 2.2 · Alliance Orbits separation variants</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#FBF9F4;color:#14202F;font:13px Inter,Arial,sans-serif;padding:16px}.g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.g div b{display:block;margin:4px 0}.g p{margin:2px 0 0;color:#3A4757}h1{font-size:18px;margin:0 0 8px}</style></head>
+<body><h1>Alliance Orbits: community separation variants (same data, same layout, light theme)</h1><div class="g" id="g"></div>
+<script src="orbits22.js"></script>
+<script>
+fetch('data.json').then(r => r.json()).then(D => {
+  V22.prep(D);
+  const base = { theme: 'light', size: 440, cx: 220, cy: 220, rfrac: 0.44, countryLabels: 'none', yearLabels: 'ring', yearSmooth: 10, yearPreferW: 0, fsYear: 10,
+    yearAvoid: [{ x0: 160, x1: 280, y0: 200, y1: 240 }], centre: { big: '0.05', lines: [], fsBig: 26 } };
+  const V = [
+    ['A · Version 2.1', 'fill opacity only, thin edge, background lines 0.42', { uncertainty: 'combined', bgOpacity: 0.42 }],
+    ['B · outline (chosen)', 'fill × 0.6, outline 0.8 px at 75%, background lines 0.32, larger dots', { uncertainty: 'v22', bgOpacity: 0.32, dotR1: 3.2, dotStroke: 1.1 }],
+    ['C · outline + angular gap', 'as B, plus a 2 px gap at each arc end', { uncertainty: 'v22', bgOpacity: 0.32, separation: { gap: 2 }, dotR1: 3.2, dotStroke: 1.1 }],
+    ['D · heavy outline, faint fill', 'fill × 0.35, outline 1.2 px at 95%, background lines 0.22', { uncertainty: 'v22', bgOpacity: 0.22, separation: { fill: 0.35, strokeW: 1.2, strokeOp: 0.95 }, dotR1: 3.2, dotStroke: 1.1 }],
+  ];
+  document.getElementById('g').innerHTML = V.map(([t, d, o], i) => `<div><b>${t}</b>${V22.orbits(D, { ...base, ...o, id: 'v' + i })}<p>${d}</p></div>`).join('');
+  document.title = 'ready';
+});
+</script></body></html>

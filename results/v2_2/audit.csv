@@ -1,0 +1,34 @@
+item,shown,recomputed,ok,how
+Jury voting opportunities kept,"8,827","8,827",True,"8,999 rows in voting_opportunities.csv minus substitute_jury rows"
+Substitute-jury rows removed,172,172,True,"sum of the substitute_jury flag (2019: BY; 2022: AZ, GE, ME, PL, RO, SM)"
+Top votes (10 or 12),2 per jury,702 top votes / 351 juries,True,every jury gives exactly one 10 and one 12
+Directed pairs tested (>= 3 shared finals),"1,453","1,453",True,"pairs of (voting jury, finalist) with at least 3 grand finals in which the jury could vote for it"
+"Observed pairs (>= 1 top vote), tested set",473,473,True,tested pairs with O > 0; all pairs incl. < 3 finals: 518
+Tested pairs with no top vote (p = 1),980,980,True,"O = 0, so every replay is >= O"
+Monte Carlo p = (#replays >= O + 1) / (N + 1),all pairs,0 mismatches of 1453,True,"recomputed from each pair's stored 10,000-replay histogram; one-sided (>= O)"
+Smallest attainable p,1.0 x 10^-4 (never 0),9.9990e-05,True,"finite-simulation correction (+1 / +1), Davison & Hinkley 1997; Phipson & Smyth 2010"
+Pairs never matched by any replay,3,3,True,"GR>CY, CY>GR, SM>IT"
+O and n agree with the vote file,all pairs,0 mismatches,True,data.json pairs vs voting_opportunities.csv
+BH step-up rejections at FDR 5%,3,3,True,largest k with p_(k) <= k * 0.05 / 1453
+BH threshold,p <= 1.03 x 10^-4,k * 0.05 / m = 1.0323e-04,True,next p after the 3 ties: 8.00e-04 (needs <= 1.38e-04)
+BH-adjusted q of the 3,0.048,0.0484,True,"tied p-values share q = p * m / 3; all 1,453 q match the stored values"
+"Significant set unchanged at 100,000 replays",same 3,same 3 (q = 0.019),True,re-run documented in Version 2 (results not stored in data.json)
+GR>CY,"5 of 7, 0.43 expected","5 of 7, mu 0.43, z 7.36, p 1.00e-04, q 0.048",True,"data.json pairs (from mc_null.py, seed 42)"
+CY>GR,"5 of 6, 0.45 expected","5 of 6, mu 0.45, z 7.14, p 1.00e-04, q 0.048",True,"data.json pairs (from mc_null.py, seed 42)"
+SM>IT,"6 of 8, 1.07 expected","6 of 8, mu 1.07, z 5.22, p 1.00e-04, q 0.048",True,"data.json pairs (from mc_null.py, seed 42)"
+ME>RS,"2 of 3, z 6.35, q 0.61","2 of 3, mu 0.09, z 6.35, p 2.50e-03, q 0.605",True,"data.json pairs (from mc_null.py, seed 42)"
+Sweden: incoming top votes vs expected,75 vs 56,75 vs 56.0 over 42 pairs; 0 significant,True,tested pairs into Sweden only
+Sweden: all top votes received,(context),75,True,includes pairs with < 3 shared finals
+"Mean ARI, consecutive contests",0.05,0.0535,True,"sklearn ARI on the countries present in both contests, from community_by_year.csv"
+"Mean ARI between two Louvain runs, same contest",0.51,0.5129,True,mean over contests of the mean pairwise ARI of 100 runs (seeds 0-99)
+Consecutive ARI range,(context),"2016-2017: 0.138, 2017-2018: 0.182, 2018-2019: 0.000, 2019-2021: 0.102, 2021-2022: -0.038, 2022-2023: 0.035, 2023-2024: 0.005, 2024-2025: 0.003",True,no significance test is made; the poster does not call 0.05 'random'
+Reported partition (arcs) = notebook partition,-,True,True,every arc's member set
+Persistence strip GR-CY (share of 100 runs),100 100 88 100 100 20 16 80 100,100 100 88 100 100 20 16 80 100,True,data.json co (100 Louvain runs per contest)
+Persistence strip SM-IT (share of 100 runs),18 1 13 0 0 - 41 95 100,18 1 13 0 0 - 41 95 100,True,San Marino's 2022 jury was a substitute and it did not reach the final: '-' = not in that contest's graph
+GR-CY same community in the reported partition,7 of 9,7 of 9,True,community_by_year.csv
+SM-IT same community in the reported partition,3 of 8,3 of 8,True,2016 reported together although only 18% of runs agree
+Communities with > 1 member / under 50% certainty,34 / 5,34 / 5,True,certainty = mean co-membership of member pairs
+"Crossings, optimised layout",732,732 (formula) / 732 (sampled drawing),True,pairs of consecutive-contest segments that intersect; same count for every layout and for V1 storyline
+"Crossings, random orders","1,819",1818.8 +/- 65.1 (200 orders),True,"radial_layout.py, seed 42"
+"Crossings, alphabetical / V1 circle / V1 straight","1,662 / 1,319 / 1,405",1662 / 1319 / 1405,True,V1 straight storyline: pair order inversions between consecutive contests = straight-segment intersections
+'60% fewer than random',60%,59.8%,True,1 - 732 / 1818.8

@@ -1,0 +1,39 @@
+{
+ "corridor": {
+  "all": 543,
+  "focus": 37
+ },
+ "stagger": {
+  "all": 593,
+  "focus": 45
+ },
+ "ring, smoothness 0.6": {
+  "all": 346,
+  "focus": 0,
+  "cases": 2,
+  "spread_deg": 165
+ },
+ "ring, smoothness 3": {
+  "all": 399,
+  "focus": 0,
+  "cases": 4,
+  "spread_deg": 108
+ },
+ "ring, smoothness 10": {
+  "all": 519,
+  "focus": 0,
+  "cases": 14,
+  "spread_deg": 21
+ },
+ "ring, smoothness 40": {
+  "all": 531,
+  "focus": 0,
+  "cases": 42,
+  "spread_deg": 9
+ },
+ "ruler beside the graph": {
+  "all": 0,
+  "focus": 0,
+  "note": "outside the circle by construction, but the eye must travel to it"
+ }
+}

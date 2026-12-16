@@ -1,0 +1,236 @@
+{
+ "all_ok": true,
+ "rows": [
+  {
+   "item": "Jury voting opportunities kept",
+   "shown": "8,827",
+   "recomputed": "8,827",
+   "ok": true,
+   "how": "8,999 rows in voting_opportunities.csv minus substitute_jury rows"
+  },
+  {
+   "item": "Substitute-jury rows removed",
+   "shown": "172",
+   "recomputed": "172",
+   "ok": true,
+   "how": "sum of the substitute_jury flag (2019: BY; 2022: AZ, GE, ME, PL, RO, SM)"
+  },
+  {
+   "item": "Top votes (10 or 12)",
+   "shown": "2 per jury",
+   "recomputed": "702 top votes / 351 juries",
+   "ok": true,
+   "how": "every jury gives exactly one 10 and one 12"
+  },
+  {
+   "item": "Directed pairs tested (>= 3 shared finals)",
+   "shown": "1,453",
+   "recomputed": "1,453",
+   "ok": true,
+   "how": "pairs of (voting jury, finalist) with at least 3 grand finals in which the jury could vote for it"
+  },
+  {
+   "item": "Observed pairs (>= 1 top vote), tested set",
+   "shown": "473",
+   "recomputed": "473",
+   "ok": true,
+   "how": "tested pairs with O > 0; all pairs incl. < 3 finals: 518"
+  },
+  {
+   "item": "Tested pairs with no top vote (p = 1)",
+   "shown": "980",
+   "recomputed": "980",
+   "ok": true,
+   "how": "O = 0, so every replay is >= O"
+  },
+  {
+   "item": "Monte Carlo p = (#replays >= O + 1) / (N + 1)",
+   "shown": "all pairs",
+   "recomputed": "0 mismatches of 1453",
+   "ok": true,
+   "how": "recomputed from each pair's stored 10,000-replay histogram; one-sided (>= O)"
+  },
+  {
+   "item": "Smallest attainable p",
+   "shown": "1.0 x 10^-4 (never 0)",
+   "recomputed": "9.9990e-05",
+   "ok": true,
+   "how": "finite-simulation correction (+1 / +1), Davison & Hinkley 1997; Phipson & Smyth 2010"
+  },
+  {
+   "item": "Pairs never matched by any replay",
+   "shown": "3",
+   "recomputed": "3",
+   "ok": true,
+   "how": "GR>CY, CY>GR, SM>IT"
+  },
+  {
+   "item": "O and n agree with the vote file",
+   "shown": "all pairs",
+   "recomputed": "0 mismatches",
+   "ok": true,
+   "how": "data.json pairs vs voting_opportunities.csv"
+  },
+  {
+   "item": "BH step-up rejections at FDR 5%",
+   "shown": "3",
+   "recomputed": "3",
+   "ok": true,
+   "how": "largest k with p_(k) <= k * 0.05 / 1453"
+  },
+  {
+   "item": "BH threshold",
+   "shown": "p <= 1.03 x 10^-4",
+   "recomputed": "k * 0.05 / m = 1.0323e-04",
+   "ok": true,
+   "how": "next p after the 3 ties: 8.00e-04 (needs <= 1.38e-04)"
+  },
+  {
+   "item": "BH-adjusted q of the 3",
+   "shown": "0.048",
+   "recomputed": "0.0484",
+   "ok": true,
+   "how": "tied p-values share q = p * m / 3; all 1,453 q match the stored values"
+  },
+  {
+   "item": "Significant set unchanged at 100,000 replays",
+   "shown": "same 3",
+   "recomputed": "same 3 (q = 0.019)",
+   "ok": true,
+   "how": "re-run documented in Version 2 (results not stored in data.json)"
+  },
+  {
+   "item": "GR>CY",
+   "shown": "5 of 7, 0.43 expected",
+   "recomputed": "5 of 7, mu 0.43, z 7.36, p 1.00e-04, q 0.048",
+   "ok": true,
+   "how": "data.json pairs (from mc_null.py, seed 42)"
+  },
+  {
+   "item": "CY>GR",
+   "shown": "5 of 6, 0.45 expected",
+   "recomputed": "5 of 6, mu 0.45, z 7.14, p 1.00e-04, q 0.048",
+   "ok": true,
+   "how": "data.json pairs (from mc_null.py, seed 42)"
+  },
+  {
+   "item": "SM>IT",
+   "shown": "6 of 8, 1.07 expected",
+   "recomputed": "6 of 8, mu 1.07, z 5.22, p 1.00e-04, q 0.048",
+   "ok": true,
+   "how": "data.json pairs (from mc_null.py, seed 42)"
+  },
+  {
+   "item": "ME>RS",
+   "shown": "2 of 3, z 6.35, q 0.61",
+   "recomputed": "2 of 3, mu 0.09, z 6.35, p 2.50e-03, q 0.605",
+   "ok": true,
+   "how": "data.json pairs (from mc_null.py, seed 42)"
+  },
+  {
+   "item": "Sweden: incoming top votes vs expected",
+   "shown": "75 vs 56",
+   "recomputed": "75 vs 56.0 over 42 pairs; 0 significant",
+   "ok": true,
+   "how": "tested pairs into Sweden only"
+  },
+  {
+   "item": "Sweden: all top votes received",
+   "shown": "(context)",
+   "recomputed": "75",
+   "ok": true,
+   "how": "includes pairs with < 3 shared finals"
+  },
+  {
+   "item": "Mean ARI, consecutive contests",
+   "shown": "0.05",
+   "recomputed": "0.0535",
+   "ok": true,
+   "how": "sklearn ARI on the countries present in both contests, from community_by_year.csv"
+  },
+  {
+   "item": "Mean ARI between two Louvain runs, same contest",
+   "shown": "0.51",
+   "recomputed": "0.5129",
+   "ok": true,
+   "how": "mean over contests of the mean pairwise ARI of 100 runs (seeds 0-99)"
+  },
+  {
+   "item": "Consecutive ARI range",
+   "shown": "(context)",
+   "recomputed": "2016-2017: 0.138, 2017-2018: 0.182, 2018-2019: 0.000, 2019-2021: 0.102, 2021-2022: -0.038, 2022-2023: 0.035, 2023-2024: 0.005, 2024-2025: 0.003",
+   "ok": true,
+   "how": "no significance test is made; the poster does not call 0.05 'random'"
+  },
+  {
+   "item": "Reported partition (arcs) = notebook partition",
+   "shown": "-",
+   "recomputed": "True",
+   "ok": true,
+   "how": "every arc's member set"
+  },
+  {
+   "item": "Persistence strip GR-CY (share of 100 runs)",
+   "shown": "100 100 88 100 100 20 16 80 100",
+   "recomputed": "100 100 88 100 100 20 16 80 100",
+   "ok": true,
+   "how": "data.json co (100 Louvain runs per contest)"
+  },
+  {
+   "item": "Persistence strip SM-IT (share of 100 runs)",
+   "shown": "18 1 13 0 0 - 41 95 100",
+   "recomputed": "18 1 13 0 0 - 41 95 100",
+   "ok": true,
+   "how": "San Marino's 2022 jury was a substitute and it did not reach the final: '-' = not in that contest's graph"
+  },
+  {
+   "item": "GR-CY same community in the reported partition",
+   "shown": "7 of 9",
+   "recomputed": "7 of 9",
+   "ok": true,
+   "how": "community_by_year.csv"
+  },
+  {
+   "item": "SM-IT same community in the reported partition",
+   "shown": "3 of 8",
+   "recomputed": "3 of 8",
+   "ok": true,
+   "how": "2016 reported together although only 18% of runs agree"
+  },
+  {
+   "item": "Communities with > 1 member / under 50% certainty",
+   "shown": "34 / 5",
+   "recomputed": "34 / 5",
+   "ok": true,
+   "how": "certainty = mean co-membership of member pairs"
+  },
+  {
+   "item": "Crossings, optimised layout",
+   "shown": "732",
+   "recomputed": "732 (formula) / 732 (sampled drawing)",
+   "ok": true,
+   "how": "pairs of consecutive-contest segments that intersect; same count for every layout and for V1 storyline"
+  },
+  {
+   "item": "Crossings, random orders",
+   "shown": "1,819",
+   "recomputed": "1818.8 +/- 65.1 (200 orders)",
+   "ok": true,
+   "how": "radial_layout.py, seed 42"
+  },
+  {
+   "item": "Crossings, alphabetical / V1 circle / V1 straight",
+   "shown": "1,662 / 1,319 / 1,405",
+   "recomputed": "1662 / 1319 / 1405",
+   "ok": true,
+   "how": "V1 straight storyline: pair order inversions between consecutive contests = straight-segment intersections"
+  },
+  {
+   "item": "'60% fewer than random'",
+   "shown": "60%",
+   "recomputed": "59.8%",
+   "ok": true,
+   "how": "1 - 732 / 1818.8"
+  }
+ ]
+}
