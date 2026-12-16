@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 Points Forever? · Version 2.3 audit, changes and evaluation</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF9F4;color:#14202F;font:15px/1.55 Inter,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:32px 20px 60px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.1}h1{font-size:36px;margin:0 0 6px}h2{font-size:25px;margin:38px 0 8px;border-top:1px solid #D5DBE3;padding-top:22px}
+p,li{color:#3A4757;max-width:80ch}b{color:#14202F}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #E3E0D8;vertical-align:top}th{font-size:12px;color:#5A6676;text-transform:uppercase;letter-spacing:.5px}
+.m{font-family:"IBM Plex Mono",monospace;font-size:12.5px}.h{color:#5A6676;font-size:12.5px}.ok{color:#0B7E8E;font-weight:700}.bad{color:#A8245E;font-weight:700}
+tr.best td{color:#8F600B;font-weight:600}.scroll{overflow-x:auto}img{max-width:100%;border:1px solid #D5DBE3;border-radius:6px}
+.note{background:#F1EEE6;border-radius:8px;padding:10px 14px;color:#3A4757}
+</style></head><body><main>
+<h1>Version 2.3: audit, changes and evaluation</h1>
+<p>12 Points Forever? · The Gravity of Votes · Soyeong Jeong · Fiona Aurelia Tunggalmuljo · Mingwai Kelly Bin.
+<a href="index.html">Interactive page</a> · <a href="poster_v23.pdf">Poster PDF (A0)</a> · <a href="comparison_v1_v22_v23.png">Versions 1, 2.2 and 2.3 side by side</a></p>
+
+<h2>0. What Version 2.3 adds to Version 2.2</h2>
+<p>Version 2.2 was compared with Version 1. Version 1 was easier to read at first sight, for two reasons: its straight storyline and its vote-by-vote rows of real points. Version 2.3 keeps all of Version 2.2 and takes those two strengths back:</p>
+<ul>
+<li><b>A direct answer in the headline:</b> “Rarely, and not for long.”, then the 3 of 1,453 sentence.</li>
+<li><b>The exceptions, vote by vote.</b> For the three significant directions and one popular non-significant contrast (Finland → Sweden), the matrix shows the points given in every final:
+  <ul>
+  <li>filled circle = 10 or 12;</li>
+  <li>ring = 1–8 points;</li>
+  <li>dot = 0;</li>
+  <li>– = not both in the final.</li>
+  </ul>
+  Beside each row, the count of top votes is drawn against the popularity-only expectation. It replaces the schematic. The test result can now be checked by eye: Greece gave Cyprus a 10 or 12 in 5 of 7 shared finals, when about 0.4 were expected.</li>
+<li><b>Story markers.</b> ① (Greece leaves Cyprus’ community in 2022) and ② (San Marino joins Italy in 2024) sit on the real dots in the orbit and on the same cells of the persistence strip. They link the two views without repeating text.</li>
+</ul>
+<p>Each matrix row was rebuilt from <code>voting_opportunities.csv</code>. Its count of 10s and 12s and its number of shared finals equal O and n of the Monte Carlo test:</p>
+<table><thead><tr><th>Pair</th><th>Points per final</th><th>Matrix O of n</th><th>Test O of n</th><th></th></tr></thead><tbody><tr><td>GR → CY</td><td class='m'>2016:8 2017:12 2018:12 2019:12 2021:12 2023:4 2024:10</td><td class='m'>5 of 7</td><td class='m'>5 of 7</td><td class='ok'>✓</td></tr><tr><td>CY → GR</td><td class='m'>2017:12 2019:12 2021:12 2022:12 2024:7 2025:12</td><td class='m'>5 of 6</td><td class='m'>5 of 6</td><td class='ok'>✓</td></tr><tr><td>SM → IT</td><td class='m'>2016:10 2017:3 2018:4 2019:12 2021:10 2023:12 2024:10 2025:12</td><td class='m'>6 of 8</td><td class='m'>6 of 8</td><td class='ok'>✓</td></tr><tr><td>FI → SE</td><td class='m'>2016:12 2017:12 2018:8 2019:12 2021:5 2022:12 2023:12 2024:7 2025:10</td><td class='m'>6 of 9</td><td class='m'>6 of 9</td><td class='ok'>✓</td></tr></tbody></table>
+<p><b>Heuristic comparison of Version 1, Version 2.2 and Version 2.3</b> (our own reading, not a user study):</p>
+<ul>
+<li><b>Version 1</b> is the quickest to read.</li>
+<li><b>Version 2.2</b> has the strongest evidence: all 1,453 pairs, the FDR threshold, null distributions, uncertainty and the measured layout benefit.</li>
+<li><b>Version 2.3</b> keeps the Version 2.2 evidence. It brings back the concrete votes and the direct answer, so a reader who skips the statistics still sees why Greece ↔ Cyprus and San Marino → Italy stand out and why Sweden does not.</li>
+</ul>
+<img src="comparison_v1_v22_v23.png" alt="Versions 1, 2.2 and 2.3 of the poster side by side">
+
+<h2>1. Scientific audit</h2>
+<p>Every number printed on the poster was recomputed from <code>data/processed/voting_opportunities.csv</code>, the stored partitions and the stored
+simulation histograms by <code>notebooks/v2_2/audit_v22.py</code>, without the drawing code. Result: <b>33 of 33 checks agree</b>; no number had to change.</p>
+<div class="scroll"><table><thead><tr><th>Item</th><th>On the poster</th><th>Recomputed</th><th></th><th>How</th></tr></thead><tbody><tr><td>Jury voting opportunities kept</td><td>8,827</td><td class='m'>8,827</td><td class='ok'>✓</td><td class='h'>8,999 rows in voting_opportunities.csv minus substitute_jury rows</td></tr><tr><td>Substitute-jury rows removed</td><td>172</td><td class='m'>172</td><td class='ok'>✓</td><td class='h'>sum of the substitute_jury flag (2019: BY; 2022: AZ, GE, ME, PL, RO, SM)</td></tr><tr><td>Top votes (10 or 12)</td><td>2 per jury</td><td class='m'>702 top votes / 351 juries</td><td class='ok'>✓</td><td class='h'>every jury gives exactly one 10 and one 12</td></tr><tr><td>Directed pairs tested (&gt;= 3 shared finals)</td><td>1,453</td><td class='m'>1,453</td><td class='ok'>✓</td><td class='h'>pairs of (voting jury, finalist) with at least 3 grand finals in which the jury could vote for it</td></tr><tr><td>Observed pairs (&gt;= 1 top vote), tested set</td><td>473</td><td class='m'>473</td><td class='ok'>✓</td><td class='h'>tested pairs with O &gt; 0; all pairs incl. &lt; 3 finals: 518</td></tr><tr><td>Tested pairs with no top vote (p = 1)</td><td>980</td><td class='m'>980</td><td class='ok'>✓</td><td class='h'>O = 0, so every replay is &gt;= O</td></tr><tr><td>Monte Carlo p = (#replays &gt;= O + 1) / (N + 1)</td><td>all pairs</td><td class='m'>0 mismatches of 1453</td><td class='ok'>✓</td><td class='h'>recomputed from each pair&#x27;s stored 10,000-replay histogram; one-sided (&gt;= O)</td></tr><tr><td>Smallest attainable p</td><td>1.0 x 10^-4 (never 0)</td><td class='m'>9.9990e-05</td><td class='ok'>✓</td><td class='h'>finite-simulation correction (+1 / +1), Davison &amp; Hinkley 1997; Phipson &amp; Smyth 2010</td></tr><tr><td>Pairs never matched by any replay</td><td>3</td><td class='m'>3</td><td class='ok'>✓</td><td class='h'>GR&gt;CY, CY&gt;GR, SM&gt;IT</td></tr><tr><td>O and n agree with the vote file</td><td>all pairs</td><td class='m'>0 mismatches</td><td class='ok'>✓</td><td class='h'>data.json pairs vs voting_opportunities.csv</td></tr><tr><td>BH step-up rejections at FDR 5%</td><td>3</td><td class='m'>3</td><td class='ok'>✓</td><td class='h'>largest k with p_(k) &lt;= k * 0.05 / 1453</td></tr><tr><td>BH threshold</td><td>p &lt;= 1.03 x 10^-4</td><td class='m'>k * 0.05 / m = 1.0323e-04</td><td class='ok'>✓</td><td class='h'>next p after the 3 ties: 8.00e-04 (needs &lt;= 1.38e-04)</td></tr><tr><td>BH-adjusted q of the 3</td><td>0.048</td><td class='m'>0.0484</td><td class='ok'>✓</td><td class='h'>tied p-values share q = p * m / 3; all 1,453 q match the stored values</td></tr><tr><td>Significant set unchanged at 100,000 replays</td><td>same 3</td><td class='m'>same 3 (q = 0.019)</td><td class='ok'>✓</td><td class='h'>re-run documented in Version 2 (results not stored in data.json)</td></tr><tr><td>GR&gt;CY</td><td>5 of 7, 0.43 expected</td><td class='m'>5 of 7, mu 0.43, z 7.36, p 1.00e-04, q 0.048</td><td class='ok'>✓</td><td class='h'>data.json pairs (from mc_null.py, seed 42)</td></tr><tr><td>CY&gt;GR</td><td>5 of 6, 0.45 expected</td><td class='m'>5 of 6, mu 0.45, z 7.14, p 1.00e-04, q 0.048</td><td class='ok'>✓</td><td class='h'>data.json pairs (from mc_null.py, seed 42)</td></tr><tr><td>SM&gt;IT</td><td>6 of 8, 1.07 expected</td><td class='m'>6 of 8, mu 1.07, z 5.22, p 1.00e-04, q 0.048</td><td class='ok'>✓</td><td class='h'>data.json pairs (from mc_null.py, seed 42)</td></tr><tr><td>ME&gt;RS</td><td>2 of 3, z 6.35, q 0.61</td><td class='m'>2 of 3, mu 0.09, z 6.35, p 2.50e-03, q 0.605</td><td class='ok'>✓</td><td class='h'>data.json pairs (from mc_null.py, seed 42)</td></tr><tr><td>Sweden: incoming top votes vs expected</td><td>75 vs 56</td><td class='m'>75 vs 56.0 over 42 pairs; 0 significant</td><td class='ok'>✓</td><td class='h'>tested pairs into Sweden only</td></tr><tr><td>Sweden: all top votes received</td><td>(context)</td><td class='m'>75</td><td class='ok'>✓</td><td class='h'>includes pairs with &lt; 3 shared finals</td></tr><tr><td>Mean ARI, consecutive contests</td><td>0.05</td><td class='m'>0.0535</td><td class='ok'>✓</td><td class='h'>sklearn ARI on the countries present in both contests, from community_by_year.csv</td></tr><tr><td>Mean ARI between two Louvain runs, same contest</td><td>0.51</td><td class='m'>0.5129</td><td class='ok'>✓</td><td class='h'>mean over contests of the mean pairwise ARI of 100 runs (seeds 0-99)</td></tr><tr><td>Consecutive ARI range</td><td>(context)</td><td class='m'>2016-2017: 0.138, 2017-2018: 0.182, 2018-2019: 0.000, 2019-2021: 0.102, 2021-2022: -0.038, 2022-2023: 0.035, 2023-2024: 0.005, 2024-2025: 0.003</td><td class='ok'>✓</td><td class='h'>no significance test is made; the poster does not call 0.05 &#x27;random&#x27;</td></tr><tr><td>Reported partition (arcs) = notebook partition</td><td>-</td><td class='m'>True</td><td class='ok'>✓</td><td class='h'>every arc&#x27;s member set</td></tr><tr><td>Persistence strip GR-CY (share of 100 runs)</td><td>100 100 88 100 100 20 16 80 100</td><td class='m'>100 100 88 100 100 20 16 80 100</td><td class='ok'>✓</td><td class='h'>data.json co (100 Louvain runs per contest)</td></tr><tr><td>Persistence strip SM-IT (share of 100 runs)</td><td>18 1 13 0 0 - 41 95 100</td><td class='m'>18 1 13 0 0 - 41 95 100</td><td class='ok'>✓</td><td class='h'>San Marino&#x27;s 2022 jury was a substitute and it did not reach the final: &#x27;-&#x27; = not in that contest&#x27;s graph</td></tr><tr><td>GR-CY same community in the reported partition</td><td>7 of 9</td><td class='m'>7 of 9</td><td class='ok'>✓</td><td class='h'>community_by_year.csv</td></tr><tr><td>SM-IT same community in the reported partition</td><td>3 of 8</td><td class='m'>3 of 8</td><td class='ok'>✓</td><td class='h'>2016 reported together although only 18% of runs agree</td></tr><tr><td>Communities with &gt; 1 member / under 50% certainty</td><td>34 / 5</td><td class='m'>34 / 5</td><td class='ok'>✓</td><td class='h'>certainty = mean co-membership of member pairs</td></tr><tr><td>Crossings, optimised layout</td><td>732</td><td class='m'>732 (formula) / 732 (sampled drawing)</td><td class='ok'>✓</td><td class='h'>pairs of consecutive-contest segments that intersect; same count for every layout and for V1 storyline</td></tr><tr><td>Crossings, random orders</td><td>1,819</td><td class='m'>1818.8 +/- 65.1 (200 orders)</td><td class='ok'>✓</td><td class='h'>radial_layout.py, seed 42</td></tr><tr><td>Crossings, alphabetical / V1 circle / V1 straight</td><td>1,662 / 1,319 / 1,405</td><td class='m'>1662 / 1319 / 1405</td><td class='ok'>✓</td><td class='h'>V1 straight storyline: pair order inversions between consecutive contests = straight-segment intersections</td></tr><tr><td>&#x27;60% fewer than random&#x27;</td><td>60%</td><td class='m'>59.8%</td><td class='ok'>✓</td><td class='h'>1 - 732 / 1818.8</td></tr></tbody></table></div>
+<p><b>Statistical points checked.</b></p>
+<ul>
+<li>The Monte Carlo p-value is one-sided, p = (#replays with at least O top votes + 1) / (10,000 + 1). It can never be 0. Its floor is 1/10,001 ≈ 1.0 × 10⁻⁴, and the poster never prints p = 0.</li>
+<li>Benjamini–Hochberg over all 1,453 tested pairs rejects k = 3 hypotheses, so the threshold is p ≤ 3 × 0.05 / 1,453 = 1.03 × 10⁻⁴.
+  <ul>
+  <li>The three significant pairs are tied at the floor.</li>
+  <li>The next p-value is 8.0 × 10⁻⁴ (Finland → Sweden). It would need to be ≤ 1.38 × 10⁻⁴ to be rejected.</li>
+  <li>Tied p-values share q = 0.048.</li>
+  </ul></li>
+<li><b>Monte Carlo resolution.</b> With 10,000 replays the three pairs reach the smallest p that can be shown. A re-run with 100,000 replays keeps the same three pairs (q = 0.019).</li>
+<li><b>Crossings.</b> The 732 crossings were counted two ways, by the exact formula and by intersecting the sampled drawn curves, and both give 732. Every baseline uses the same definition: two country lines intersect between consecutive contests. For the Version 1 straight storyline this is the number of order inversions, because straight segments cross at most once.</li>
+</ul>
+
+<h2>2. Wording corrected</h2>
+<ul>
+<li>“expected without any loyalty” → <b>“expected under the popularity-only null model”</b>.</li>
+<li>“ARI −0.04, no more alike than chance” is removed. The poster defines ARI (1 = same partition, 0 = chance-level agreement) and says that no test was made on it. The 0.05 between contests is compared with the 0.51 between two runs of the algorithm on the same contest. This is a comparison, not a significance test.</li>
+<li>“Voting blocs rarely persist” is supported by the low mean consecutive ARI and the strip. Greece–Cyprus is the exception, together in 7 of 9 contests.</li>
+<li>“Only 3 of 1,453 directed voting relationships significantly exceed popularity-based expectations” means: tested jury → finalist pairs with at least 3 shared finals, one-sided, BH FDR 5%.</li>
+<li><b>Limitation added.</b> Popularity is estimated from the same juries’ points, including the tested votes, which makes the test conservative. Songs and diaspora are not modelled.</li>
+<li>The persistence strip separates two quantities:
+  <ul>
+  <li>the share of 100 Louvain runs with the pair together (the cell value);</li>
+  <li>membership in the reported partition (the outline).</li>
+  </ul>
+  They can disagree. San Marino and Italy share an arc in 2016 although only 18% of runs agree. A dash marks San Marino 2022, whose jury result was replaced by a substitute and removed.</li>
+</ul>
+
+<h2>3. Design decisions, measured</h2>
+<p><b>Year labels.</b> Each option was scored by the trajectory sample points (every 4 px) covered by the year labels, both for all lines and for the Greece, Cyprus, San Marino and Italy lines alone. All options use the poster geometry.</p>
+<p>In the ring option a dynamic programme picks one angle per ring. It minimises covered points, weighting the four focus lines 25×, and keeps the angle change between consecutive years small. Labels may not overlap each other or the centre text.</p>
+<p>With smoothness 10, all ten labels fall within 21° and read as one spoke from 2016 inward to 2025 outward. They cover none of the focus lines and fewer background points than the corridor used in Version 2. The ruler beside the graph (Version 2.1) covers nothing but separates the years from the rings.</p>
+<table><thead><tr><th>Option</th><th>Covered points, all lines</th><th>Focus lines</th><th>Angular spread (°)</th><th></th></tr></thead><tbody><tr><td>corridor</td><td class='m'>543</td><td class='m'>37</td><td class='m'>–</td><td class='h'></td></tr><tr><td>stagger</td><td class='m'>593</td><td class='m'>45</td><td class='m'>–</td><td class='h'></td></tr><tr><td>ring, smoothness 0.6</td><td class='m'>346</td><td class='m'>0</td><td class='m'>165</td><td class='h'></td></tr><tr><td>ring, smoothness 3</td><td class='m'>399</td><td class='m'>0</td><td class='m'>108</td><td class='h'></td></tr><tr class=best><td>ring, smoothness 10 (used)</td><td class='m'>519</td><td class='m'>0</td><td class='m'>21</td><td class='h'></td></tr><tr><td>ring, smoothness 40</td><td class='m'>531</td><td class='m'>0</td><td class='m'>9</td><td class='h'></td></tr><tr><td>ruler beside the graph</td><td class='m'>0</td><td class='m'>0</td><td class='m'>–</td><td class='h'>outside the circle by construction, but the eye must travel to it</td></tr></tbody></table>
+<p><b>Community separation.</b> Four variants were rendered with the same data and layout (image below):</p>
+<ul>
+<li><b>A (Version 2.1).</b> Adjacent arcs merge into grey bands.</li>
+<li><b>C.</b> End gaps shorten each arc, which weakens “arc length = number of countries”.</li>
+<li><b>D.</b> Heavy outlines compete with the trajectories.</li>
+<li><b>B (used).</b> Fill × 0.6, still encoding certainty; a 0.8 px outline on every multi-country arc; dashed outline and hatching under 50%; background lines at opacity 0.32.</li>
+</ul>
+<p>Uncertainty is shown by opacity, dashes and hatching, never by size.</p>
+<img src="alternatives_separation.png" alt="Four renderings of Alliance Orbits with different community separation styles">
+<p><b>Trajectories.</b> The focus lines are traceable through several cues:</p>
+<ul>
+<li>a background-coloured casing;</li>
+<li>yearly dots of 3.6 px with a 1.2 px halo;</li>
+<li>solid versus dashed strokes within each pair;</li>
+<li>one label per pair at its 2025 end.</li>
+</ul>
+<p>No line was offset, so every dot sits at its true slot.</p>
+<p><b>Statistical Escape.</b> The changes are:</p>
+<ul>
+<li>axis titles in plain language (“How much more than expected?”, “How statistically unusual?”), with the formula as a subtitle;</li>
+<li>the null-distribution inset moved out of the data region into a row of four histograms below the plot;</li>
+<li>positive points at opacity 0.62 instead of 0.42;</li>
+<li>Greece → Cyprus and Cyprus → Greece labelled separately, above and below.</li>
+</ul>
+<p>The two significant points stay at their true positions: z = 7.36 and 7.14, both at the p floor.</p>
+
+<h2>4. Colour vision and contrast</h2>
+<p>The light poster was simulated with the Machado, Oliveira &amp; Fernandes (2009) matrices at full severity (image below). Distances between key hues are CIE ΔE₇₆; above about 20 is clearly distinguishable.</p>
+<p>The first V2.2 palette gave Greece/Cyprus against San Marino/Italy only ΔE 10 under protanopia. The colours were changed as follows:</p>
+<ul>
+<li>magenta #C72F6B → <b>#A8245E</b> (darker);</li>
+<li>teal #0B767B → <b>#0B7E8E</b>;</li>
+<li>Cyprus line → <b>#E58AB0</b>.</li>
+</ul>
+<p>The protanopia distance rose to 19.1. The remaining close pairs either never share a chart (Germany/Belgium and “fewer than expected”) or are separated by line width, dash and halo (San Marino against the thin background lines).</p>
+<table><thead><tr><th>Simulation</th><th>Greece/Cyprus vs San Marino/Italy</th><th>Closest pairs</th></tr></thead><tbody><tr><td>normal</td><td class='m'>81.0</td><td class='h'>Germany/Belgium #6C58A6 | fewer than expected #3D6CB0: 20.6; San Marino/Italy #0B7E8E | background lines #7D8999: 24.3; San Marino/Italy #0B7E8E | Italy line #5CC3CF: 25.6</td></tr><tr><td>protanopia</td><td class='m'>19.1</td><td class='h'>Germany/Belgium #6C58A6 | fewer than expected #3D6CB0: 5.1; San Marino/Italy #0B7E8E | background lines #7D8999: 7.3; Cyprus line #E58AB0 | background lines #7D8999: 7.6</td></tr><tr><td>deuteranopia</td><td class='m'>25.5</td><td class='h'>Germany/Belgium #6C58A6 | fewer than expected #3D6CB0: 4.4; San Marino/Italy #0B7E8E | background lines #7D8999: 13.6; Cyprus line #E58AB0 | background lines #7D8999: 16.8</td></tr><tr><td>tritanopia</td><td class='m'>98.2</td><td class='h'>San Marino/Italy #0B7E8E | fewer than expected #3D6CB0: 8.5; Germany/Belgium #6C58A6 | background lines #7D8999: 16.9; background lines #7D8999 | fewer than expected #3D6CB0: 22.2</td></tr></tbody></table>
+<img src="cvd_check.png" alt="The light poster simulated for normal vision, protanopia, deuteranopia and tritanopia">
+<p>WCAG contrast of text on the ivory background (#FBF9F4):</p>
+<ul>
+<li>ink 15.6; secondary 9.0; tertiary 5.5;</li>
+<li>magenta 6.5; teal 4.5; gold 5.2; purple 5.6.</li>
+</ul>
+<p>The light tints for Cyprus and Italy are used only for lines; their labels use the base hue.</p>
+
+<h2>5. Print size</h2>
+<p>The poster is designed for <b>A0 portrait, 841 × 1189 mm</b>, and the PDF is one vector page of that size. One layout pixel prints as 0.749 mm.</p>
+<ul>
+<li>The smallest text, histogram tick numbers at 8.1 px, prints at about 6 mm (about 17 pt).</li>
+<li>Body and methods text, 10.5–11 px, prints at about 8 mm (about 22–23 pt).</li>
+<li>The title prints at about 45 mm.</li>
+</ul>
+<p>The high-resolution PNG is 4492 × 6348 px; the web PNG is 1061 × 1500 px. The QR code decodes from the PNG.</p>
+
+<h2>6. Changes from Version 2.1 (light)</h2>
+<ul>
+<li><b>Base.</b> The light edition is now the default; dark is an alternative with the same layout.</li>
+<li><b>Header.</b> The conclusion “Voting blocs rarely persist.” is set large, followed by one sentence with 3 of 1,453 in the accent colour, not as a separate KPI tile.</li>
+<li><b>Graph 01, layout:</b>
+  <ul>
+  <li>The orbit sits on the left, with “Layout optimization · 60% fewer crossings vs. random ordering” and the five real baselines on the right (Random 1,819; Alphabetical 1,662; V1 straight 1,405; V1 circular 1,319; Optimized 732), plus the crossing definition and “An algorithmic score, not a reading test.”</li>
+  <li>The centre reads 0.05 · Between-contest ARI, with the same-contest value of 0.51.</li>
+  </ul></li>
+<li><b>Graph 01, drawing:</b>
+  <ul>
+  <li>Years are written on their rings; 2020 is labelled “no contest”.</li>
+  <li>Community outlines are added.</li>
+  <li>There are pair labels (Greece / Cyprus, San Marino / Italy, Germany / Belgium) and larger yearly markers.</li>
+  <li>The four long annotations are removed, because the strip now carries their content.</li>
+  </ul></li>
+<li><b>New: Community Persistence Strip.</b> “How often do they stay together?” shows real run shares for Greece–Cyprus and San Marino–Italy, 2016–2025. 2020 is marked “no contest”; a dash means not in the contest; outlines mark the reported partition; a 7 of 9 / 3 of 8 summary ends each row.</li>
+<li><b>Graph 02:</b>
+  <ul>
+  <li>plain-language axis titles;</li>
+  <li>the histograms moved out of the plot, with O, E, n, p and q for Greece → Cyprus, Cyprus → Greece, San Marino → Italy and Montenegro → Serbia;</li>
+  <li>separate labels for the two Greece–Cyprus directions;</li>
+  <li>Montenegro → Serbia now carries the message “Large deviation does not necessarily mean strong statistical evidence.”;</li>
+  <li>the BH line is labelled “FDR 5% threshold”.</li>
+  </ul></li>
+<li><b>Graph 03:</b>
+  <ul>
+  <li>two numbered steps (① account for popularity, R = O − E; ② test significance, Monte Carlo + FDR);</li>
+  <li>Sweden is outlined in the significant state, and its note says the node keeps its size while its edges vanish;</li>
+  <li>larger arrowheads;</li>
+  <li>a “Significant relationships — magnified detail” schematic, marked as not the layout, replaces the ×3 zoom circles.</li>
+  </ul></li>
+<li><b>Footer.</b> Three findings: Time 0.05, Chance 3 / 1,453, Graph drawing 60%. The methods are shorter and the text is larger, and the limitations are stated.</li>
+<li><b>Interactive:</b>
+  <ul>
+  <li>light theme by default with a dark toggle;</li>
+  <li>hovering or clicking a year highlights its ring and communities and lists that contest’s memberships with certainty and ARI;</li>
+  <li>selecting one country shows its yearly membership and certainty;</li>
+  <li>selecting two countries adds their row to the persistence strip;</li>
+  <li>each pair shows O, E, n, z, raw p, q, the null distribution and a classification;</li>
+  <li>the four gravity states and the λ slider are kept, with their explanation, in the advanced panel.</li>
+  </ul>
+  Automated checks: 53 of 53 pass.</li>
+</ul>
+
+<h2>7. Heuristic evaluation, Version 2.1 light vs Version 2.2</h2>
+<p class="note">This is the authors’ own walkthrough against the brief, not a user study; nobody outside the team was tested.</p>
+<table><thead><tr><th>Test</th><th>Version 2.1 light</th><th>Version 2.2</th></tr></thead><tbody>
+<tr><td>3 seconds: Eurovision, changing communities, few significant relationships</td><td>Title and orbit visible. The answer sentence is long, and “3 of 1,453” is inside it at body weight.</td><td>“Voting blocs rarely persist.” is the largest text after the title. The “3 of 1,453” in magenta and the strip are visible before any graph is read.</td></tr>
+<tr><td>10 seconds: what each graph shows</td><td>Four annotations and a year ruler beside the orbit compete for attention.</td><td>One orbit, a crossing chart next to it and a two-row strip below. Every graph has a kicker and a one-line lede.</td></tr>
+<tr><td>30 seconds: the evidence chain</td><td>The Monte Carlo inset covers part of the scatter, and the ×3 zooms are hard to read.</td><td>The steps read in order: scatter, then histograms below it, then the two numbered steps, then the schematic with counts and expectations.</td></tr>
+<tr><td>Tracing Greece, Cyprus, San Marino and Italy</td><td>Years are on a separate ruler, and labels name single countries.</td><td>Years sit on the rings, off the focus lines, and labels name pairs. The strip gives the yearly answer directly.</td></tr>
+<tr><td>Statistics</td><td>The BH line was labelled; p was never 0 in the data, but the floor was not explained.</td><td>The threshold, the p floor and q are printed; the limitation of popularity estimated from the same votes is added; no significance is claimed for ARI.</td></tr>
+<tr><td>Print (A0)</td><td>Smallest text 9.5 px</td><td>Smallest text 8.1 px, only for histogram ticks; body text is larger (10.5–13 px); CVD-checked palette.</td></tr>
+</tbody></table>
+<p>Open issues we are aware of:</p>
+<ul>
+<li>The four focus lines still cross other lines (the layout minimises all crossings, not theirs alone).</li>
+<li>In the observed network the Greece–Cyprus edges are short because the nodes are close.</li>
+<li>Below about 900 px the interactive page stacks its panels.</li>
+</ul>
+
+<h2>8. Reproduce</h2>
+<p>From the repository root, run:</p>
+<ol>
+<li><code>python notebooks/v2_2/audit_v22.py</code> — the audit, and <code>visualization/v2.2/data.json</code>;</li>
+<li>serve <code>visualization/</code> on port 8792;</li>
+<li><code>bash notebooks/v2_3/export_poster.sh</code> — PDF, PNG, SVG, per-graph SVG and the CVD check;</li>
+<li><code>python notebooks/v2_3/build_data_v23.py</code>, then <code>python notebooks/v2_3/build_audit_page.py</code> — this page.</li>
+</ol>
+<p>The drawing code is <code>visualization/v2.3/orbits23.js</code>. Versions 1, 2, 2.1 and 2.2 are unchanged in their own folders.</p>
+</main></body></html>

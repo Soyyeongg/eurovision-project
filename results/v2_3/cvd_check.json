@@ -1,0 +1,86 @@
+{
+ "normal": {
+  "focus_pair_distance": 81.0,
+  "closest": [
+   [
+    "Germany/Belgium #6C58A6 | fewer than expected #3D6CB0",
+    20.6
+   ],
+   [
+    "San Marino/Italy #0B7E8E | background lines #7D8999",
+    24.3
+   ],
+   [
+    "San Marino/Italy #0B7E8E | Italy line #5CC3CF",
+    25.6
+   ],
+   [
+    "Italy line #5CC3CF | background lines #7D8999",
+    31.0
+   ]
+  ]
+ },
+ "protanopia": {
+  "focus_pair_distance": 19.1,
+  "closest": [
+   [
+    "Germany/Belgium #6C58A6 | fewer than expected #3D6CB0",
+    5.1
+   ],
+   [
+    "San Marino/Italy #0B7E8E | background lines #7D8999",
+    7.3
+   ],
+   [
+    "Cyprus line #E58AB0 | background lines #7D8999",
+    7.6
+   ],
+   [
+    "Cyprus line #E58AB0 | Italy line #5CC3CF",
+    12.0
+   ]
+  ]
+ },
+ "deuteranopia": {
+  "focus_pair_distance": 25.5,
+  "closest": [
+   [
+    "Germany/Belgium #6C58A6 | fewer than expected #3D6CB0",
+    4.4
+   ],
+   [
+    "San Marino/Italy #0B7E8E | background lines #7D8999",
+    13.6
+   ],
+   [
+    "Cyprus line #E58AB0 | background lines #7D8999",
+    16.8
+   ],
+   [
+    "Italy line #5CC3CF | background lines #7D8999",
+    17.0
+   ]
+  ]
+ },
+ "tritanopia": {
+  "focus_pair_distance": 98.2,
+  "closest": [
+   [
+    "San Marino/Italy #0B7E8E | fewer than expected #3D6CB0",
+    8.5
+   ],
+   [
+    "Germany/Belgium #6C58A6 | background lines #7D8999",
+    16.9
+   ],
+   [
+    "background lines #7D8999 | fewer than expected #3D6CB0",
+    22.2
+   ],
+   [
+    "San Marino/Italy #0B7E8E | background lines #7D8999",
+    24.0
+   ]
+  ]
+ }
+}
