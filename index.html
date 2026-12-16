@@ -213,7 +213,7 @@ summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}
 <div class="pick"><label for="who">Highlight a country<select id="who"></select></label></div>
 <div class="chips" id="whoChips"></div>
 <div class="scroll" style="margin-top:16px"><svg class="story" id="story" role="img" aria-label="Storyline chart of yearly voting blocs from 2016 to 2025"></svg></div>
-<div class="key"><span><b style="color:var(--claret)">━</b> Greece and Cyprus</span><span><b style="color:var(--teal)">━</b> San Marino and Italy (the two alliances, colours as above)</span><span><b>━</b> any other country you pick, <b style="color:var(--grey)">━</b> its most frequent bloc partner</span><span>outlined box: the two share a bloc that year</span><span>label above a box: its main region(s); "Mixed" when no two regions make up 60%</span><span>dotted: no valid jury vote that year</span></div>
+<div class="key"><span><b style="color:var(--claret)">━</b> Greece and Cyprus</span><span><b style="color:var(--teal)">━</b> San Marino and Italy (the two alliances, colours as above; faint when you pick another country)</span><span><b>━</b> any other country you pick, <b style="color:var(--grey)">━</b> its most frequent bloc partner</span><span>outlined box: the two share a bloc that year</span><span>label above a box: its main region(s); "Mixed" when no two regions make up 60%</span><span>dotted: no valid jury vote that year</span></div>
 <p id="whoTxt" style="margin-top:14px"></p>
 <p class="small">On average, two countries share a bloc in about <span id="med">25%</span> of contests. Greece and Cyprus share one in 7 of 9.</p>
 <p><b>Same bloc is not the same as friendship.</b> Germany and Belgium shared a bloc in 5 of 9 contests, yet neither jury ever gave the other a 10 or 12. A bloc means two countries voted in a similar way that year; the friendship test above is about top points beyond popularity.</p>
@@ -706,12 +706,15 @@ function drawStory() {
   });
   const shown = [...new Set([...Object.keys(PIN), other, selected].filter(Boolean))];
   for (const c of Object.keys(S.lines)) if (!shown.includes(c)) out += path(c, 'var(--line)', .8);
-  for (const c of Object.keys(PIN)) if (c !== selected && c !== other) out += path(c, PIN[c], 2.2);
+  // the two alliances stay as a faint reference when another country is picked, so the pick stands out
+  const pinFocus = !!PIN[selected];
+  const pinLines = Object.keys(PIN).filter(c => c !== selected && c !== other).map(c => path(c, PIN[c], pinFocus ? 2.2 : 1.4)).join('');
+  out += pinFocus ? pinLines : `<g opacity=".28">${pinLines}</g>`;
   if (other) out += path(other, othCol, 3);
   out += path(selected, selCol, 3.8);
   // end labels for every coloured line, pushed apart so they never overlap
   const ends = c => { const L = S.lines[c], f = L.findIndex(v => v !== null), l = L.length - 1 - [...L].reverse().findIndex(v => v !== null); return { c, f, l, yf: ys(L[f]) + 4, yl: ys(L[l]) + 4 }; };
-  const E = shown.map(ends);
+  const E = (pinFocus ? shown : [other, selected].filter(Boolean)).map(ends);
   for (const k of ['yf', 'yl']) {
     const byX = new Map();
     E.forEach(e => { const key = k === 'yf' ? e.f : e.l; if (!byX.has(key)) byX.set(key, []); byX.get(key).push(e); });
