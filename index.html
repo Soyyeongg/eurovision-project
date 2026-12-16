@@ -643,7 +643,7 @@ function initStory() {
   const cs = Object.keys(S.lines).sort((a, b) => D.names[a].localeCompare(D.names[b]));
   $('who').innerHTML = cs.map(c => `<option value="${esc(c)}">${esc(D.names[c])}</option>`).join('');
   $('who').value = selected;
-  $('whoChips').innerHTML = '<span class="small" style="align-self:center">Countries in our story:</span>' + ['GR','CY','SM','IT','FI','SE','DE'].map(c => `<button type="button" data-c="${c}" aria-pressed="false">${esc(D.names[c])}</button>`).join('');
+  $('whoChips').innerHTML = ['GR','CY','SM','IT','FI','SE','DE'].map(c => `<button type="button" data-c="${c}" aria-pressed="false">${esc(D.names[c])}</button>`).join('');
   $('whoChips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { selected = b.dataset.c; $('who').value = selected; drawStory(); } });
   $('who').addEventListener('change', () => { selected = $('who').value; drawStory(); });
 }
