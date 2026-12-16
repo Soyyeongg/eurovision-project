@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Version 2.1: what changed and why</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF9F4;color:#14202F;font:16px/1.55 Inter,Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:40px 24px 60px}
+h1{font-family:"Source Serif 4",serif;font-size:36px;line-height:1.1;margin:0 0 6px}
+h2{font-family:"Source Serif 4",serif;font-size:24px;margin:34px 0 8px}
+p,li{color:#2C3948}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border-bottom:1px solid #D5DBE3;padding:6px 8px;text-align:left;vertical-align:top}
+th{font-weight:700}
+td.n{font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.note{background:#F1EEE6;border-radius:6px;padding:10px 14px;font-size:14px}
+a{color:#0B767B}
+img{max-width:100%;border:1px solid #D5DBE3;border-radius:4px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Version 2.1: what changed and why</h1>
+<p>12 Points Forever? The Gravity of Votes · Soyeong Jeong · Fiona Aurelia Tunggalmuljo · Mingwai Kelly Bin</p>
+<p><b>Goal:</b> make the finding immediate and the method discoverable. Version 2.1 reuses the Version 2 data, statistics and layout algorithm. No result was recomputed except one new, reported layout variant and the axis comparison below. Version 1 and Version 2 are unchanged and still online.</p>
+<img src="comparison_v1_v2_v21.png" alt="Version 1, Version 2 and Version 2.1 posters side by side">
+
+<h2>What changed</h2>
+<table>
+<tr><th>Element</th><th>Version 2</th><th>Version 2.1</th><th>Why</th></tr>
+<tr><td>Header</td><td>Long answer paragraph</td><td>One two-sentence answer: “Voting communities reshuffle from contest to contest. Only 3 of 1,453 directed relationships significantly exceed popularity-based expectations.”</td><td>The answer is the first thing read after the title.</td></tr>
+<tr><td>Hierarchy</td><td>Five panels of similar weight</td><td>One hero graph (≈ 70% of its band), two supporting graphs, a footer</td><td>Title → finding → hero → evidence → conclusion.</td></tr>
+<tr><td>Country lines</td><td>All lines similar; cases only coloured</td><td>Three tiers: Greece, Cyprus, San Marino, Italy thick with a dark halo; Germany, Belgium, Sweden thinner; others thin grey. Partners differ by lightness <i>and</i> dash.</td><td>Foreground/background separation; not colour alone.</td></tr>
+<tr><td>Year labels</td><td>Years and ARI values interleaved on one axis in the top wedge</td><td>Separate radial ruler beside the graph; ARI 0.05 as one number in the empty centre; per-transition ARI only in the interactive page</td><td>Measured: labels inside the circle sit on 1,457–1,566 sampled points of lines; the ruler on 0.</td></tr>
+<tr><td>Country names</td><td>All names rotated around the circle</td><td>Seven horizontal names with leader lines; all names in the interactive page</td><td>Readable without turning one’s head.</td></tr>
+<tr><td>Uncertainty</td><td>Opacity + hatch below 50%</td><td>Same rule, lighter sectors and hatch; legend drawn with real arc shapes</td><td>Four encodings compared; this one textures 5 of 34 arcs only.</td></tr>
+<tr><td>Explanations</td><td>Four numbered notes beside the graph</td><td>Four annotations inside the graph, each pointing at the place it describes</td><td>No back-and-forth between note and graph.</td></tr>
+<tr><td>Graph 02</td><td>Radial anomaly map (radius √|z|, angle = voter)</td><td>Statistical Escape: x = z, y = Monte Carlo p (log). FDR 5% is one dashed line. “3 / 1,453” beside the title. Radial map kept as an option online.</td><td>The angle carried no part of the answer; on these axes the significance rule is visible.</td></tr>
+<tr><td>Graph 03</td><td>Four small panels</td><td>Two large states (observed → significant) with the transition “account for popularity (R = O − E) + test significance”; edge strengths ≥ 3 / 2 / 1; enlarged details of the two significant pairs; four states in an advanced panel online</td><td>The contrast “many → three” is visible before reading.</td></tr>
+<tr><td>Wording</td><td>“The change is real, not noise.”</td><td>“Between-contest differences far exceed run-to-run variability.” Also: “Not significant ≠ no alliance.”</td><td>No claim beyond the comparison made.</td></tr>
+<tr><td>Contrast</td><td>Secondary text down to 3.2:1</td><td>Secondary text ≥ 7.6:1 on dark; ≥ 4.5:1 for all text colours on the light print version</td><td>Low opacity for background lines, never for text.</td></tr>
+<tr><td>Print</td><td>Dark only</td><td>Dark and light versions from the same file</td><td>Dark backgrounds can print muddy at A0.</td></tr>
+</table>
+
+<h2>Comparisons that decided the design</h2>
+<p>All are on <a href="alternatives.html">the alternatives page</a>, drawn by the same code.</p>
+<table>
+<tr><th>Question</th><th>Measured</th><th>Decision</th></tr>
+<tr><td>Year labels (5 options)</td><td class="n">line points under labels: axis 1,566 · corridor 1,457 · staggered 1,246 · leader column 647 · ruler 0</td><td>Ruler</td></tr>
+<tr><td>Y-axis of Graph 02 (3 options)</td><td class="n">FDR is one line: shared finals no · observed count no · p yes. Gap between significant and far-out non-significant pairs: −0.50 · −0.17 · +0.23</td><td>p (log scale)</td></tr>
+<tr><td>Layout: all lines vs weighted toward the four highlighted countries (w = 4)</td><td class="n">highlighted crossings 134 → 110 (−18%), their mean turn 47° → 33°, total crossings 732 → 833 (+14%). With w = 1: no change in highlighted crossings.</td><td>Keep all-lines layout on the poster; offer the variant online</td></tr>
+<tr><td>Crossings benchmark</td><td class="n">732 vs 1,819 ± 65 random (−60%), 1,662 alphabetical, 1,319 V1 order on the circle, 1,405 V1 straight storyline (−48%)</td><td>Same definition for all: crossings between consecutive contests among countries in both; a straight line can cross another once, a circular one is counted exactly.</td></tr>
+<tr><td>Text</td><td class="n">words outside graphs: 524 → 353 (−33%); all words incl. graph labels: 728 → 469 (−36%)</td><td>Definitions, data source, limitations, references kept</td></tr>
+</table>
+
+<h2>Readability review (heuristic, not a user study)</h2>
+<p class="note">We did not test with readers. The checks below are our own inspection of renders at print size and at thumbnail size, plus automated measurements where possible.</p>
+<table>
+<tr><th>Test</th><th>What we checked</th><th>Result</th></tr>
+<tr><td>A · 3-second overview</td><td>Poster at 260 px wide</td><td>Title, answer, the orbit graph and “60%”, “3 / 1,453”, “0.05” are visible. “Eurovision” was too small; enlarged in the header.</td></tr>
+<tr><td>B · 30-second interpretation</td><td>Legend and annotations only</td><td>Time direction: ruler arrow and “2016 centre → 2025 edge”. Relationships: four annotations. Observed vs expected: Graph 02 x-axis words and Graph 03 transition. Why only three: the dashed FDR line and the Montenegro → Serbia counterexample.</td></tr>
+<tr><td>C · Trajectory tracing</td><td>Followed Greece, Cyprus, San Marino, Italy ring by ring</td><td>Possible with the halo and dashes; hardest where Greece and Cyprus run side by side in the same community, which is the finding itself. Their lines still cross other lines 134 times; the layout variant lowers this to 110 at a cost elsewhere.</td></tr>
+<tr><td>D · Statistical reading</td><td>Graph 02</td><td>Left/right of the vertical line = fewer/more than expected; dashed circle + label = large but not significant (Montenegro → Serbia); filled, outlined, above the line = significant.</td></tr>
+<tr><td>E · Network comparison</td><td>Graph 03 without the text</td><td>Dense left, nearly empty right; the two enlarged details show the arrow directions, which are too small at full scale.</td></tr>
+<tr><td>F · Print</td><td>Vector PDF at A0, PNG at 4× and 1061 × 1500</td><td>No label collisions found; QR decodes from the PDF render and the 4× PNG; the 1061 px web image decodes when enlarged (as a phone camera would). Text contrast listed above.</td></tr>
+</table>
+
+<h2>Our three questions</h2>
+<p><b>Easier without being less scientific?</b> Yes for Graph 02 and 03, where the statistical rule is now drawn. Graph 01 is still the hardest to read; the hierarchy helps, the radial form itself does not get simpler.</p>
+<p><b>Does every element help the viewer discover something?</b> We removed the per-transition ARI values and the background country names from the poster because they did not; both remain online.</p>
+<p><b>Graph drawing researcher and first-time viewer?</b> The benchmark and the measured alternatives are on the poster and on this page; the first-time viewer gets the answer in the header and the three numbers.</p>
+
+<h2>Files</h2>
+<p>Poster: <a href="poster_v21.pdf">PDF (dark)</a> · <a href="poster_v21_light.pdf">PDF (light)</a> · <a href="poster_v21.svg">SVG</a> · <a href="poster_v21_light.svg">SVG (light)</a> · <a href="poster_v21.png">PNG 4492 × 6348</a> · <a href="poster_v21_web.png">PNG 1061 × 1500</a>. Graphs: <a href="g01_alliance_orbits.svg">01</a> · <a href="g02_statistical_escape.svg">02</a> · <a href="g03_gravity_filter.svg">03</a>. Code: <code>notebooks/v2_1/refine_layout.py</code>, <code>notebooks/v2_1/build_data_v21.py</code>, <code>visualization/v2.1/</code>.</p>
+</div></body>
+</html>
