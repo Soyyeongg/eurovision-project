@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Version 2.1 design alternatives, measured</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0D1522;color:#F4F1EA;font:13px/1.45 Inter,Arial,sans-serif}
+.wrap{width:1400px;padding:28px 36px}
+h1{font-family:"Source Serif 4",serif;font-size:30px;margin:0 0 4px}
+h2{font-family:"Source Serif 4",serif;font-size:21px;margin:26px 0 4px}
+p{margin:0 0 8px;color:#C9D2DD;max-width:1100px}
+.row{display:grid;gap:14px;align-items:start}
+.cell{background:#111C2C;border:1px solid #2A3849;border-radius:6px;padding:8px}
+.cell.pick{border-color:#E0B46A;box-shadow:0 0 0 1px #E0B46A}
+.cell h3{font-size:13px;margin:0 0 4px}
+.cell .m{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:#C9D2DD;margin-top:4px}
+.cell svg{display:block;width:100%;height:auto}
+.tag{font-size:11px;color:#E0B46A;font-weight:700}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Version 2.1: design alternatives, measured</h1>
+<p>Each alternative is drawn by the same code from the same data. Numbers under each drawing are computed on the drawing itself (this page), or read from the analysis files. Gold outline = the alternative used on the poster. These are heuristic, automated checks, not a user study.</p>
+
+<h2>A · Year labels in Alliance Orbits</h2>
+<p>Count = sampled points of country lines (every 1 px of path) that fall under a year label or its leader line. Lower is better; the second number counts only the four highlighted countries. Labels inside the circle always sit on lines that wrap through the corridor (Greece crosses it in 2021→22), so the poster uses the separate ruler, which by construction covers nothing.</p>
+<div class="row" style="grid-template-columns:repeat(5,minmax(0,1fr))" id="A"></div>
+
+<h2>B · Community uncertainty</h2>
+<p>Same communities, same stability values (mean co-assignment over 100 Louvain runs). Only the encoding changes. Crops of the upper-right quarter.</p>
+<div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr))" id="B"></div>
+
+<h2>C · The y-axis of Statistical Escape (x = z in every case)</h2>
+<p>From <code>data.json → escape.y_axis_comparison</code>. “Threshold” = the FDR result is a single horizontal line on this axis. “Gap” = vertical distance (0–1 scale) between the lowest significant pair and the highest non-significant pair with z ≥ 4; negative means they overlap.</p>
+<div class="row" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="C"></div>
+
+<h2>D · Layout: optimised for all lines vs weighted toward the four highlighted countries</h2>
+<p id="Dp"></p>
+<div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))" id="D"></div>
+</div>
+<script src="orbits21.js"></script>
+<script>
+fetch('data.json').then(r => r.json()).then(D => {
+  V21.prep(D);
+  const T = V21.THEMES.dark, f = V21.f;
+  // ---------- A
+  const modes = [['axis', 'Version 2: years and ARI on one axis'], ['corridor', 'Years only, in the empty corridor'], ['stagger', 'Staggered left/right'], ['leader', 'Column with leader lines'], ['timeline', 'Separate radial ruler']];
+  const A = document.getElementById('A');
+  for (const [m, t] of modes) {
+    const c = document.createElement('div'); c.className = 'cell' + (m === 'timeline' ? ' pick' : '');
+    c.innerHTML = `<h3>${t}</h3>` + V21.orbits(D, { size: 360, rfrac: 0.36, cx: m === 'leader' || m === 'timeline' ? 205 : 180, width: 390, height: 360, yearLabels: m, countryLabels: 'none', id: 'a' + m, fsYear: 9 });
+    A.appendChild(c);
+    const svg = c.querySelector('svg');
+    const boxes = [...svg.querySelectorAll('text.yr')].map(e => e.getBBox());
+    const leaders = [...svg.querySelectorAll('line')].filter(l => l.getAttribute('stroke-dasharray') === '1 2').map(l => [+l.getAttribute('x1'), +l.getAttribute('y1'), +l.getAttribute('x2'), +l.getAttribute('y2')]);
+    let all = 0, foc = 0;
+    for (const p of svg.querySelectorAll('path.trj')) {
+      const L = p.getTotalLength(), t1 = p.classList.contains('t1');
+      for (let s = 0; s < L; s += 1) {
+        const q = p.getPointAtLength(s);
+        const hit = boxes.some(b => q.x >= b.x - 1 && q.x <= b.x + b.width + 1 && q.y >= b.y - 1 && q.y <= b.y + b.height + 1) ||
+          leaders.some(([x1, y1, x2, y2]) => q.x >= Math.min(x1, x2) && q.x <= Math.max(x1, x2) && Math.abs(q.y - y1) < 1);
+        if (hit) { all++; if (t1) foc++; }
+      }
+    }
+    c.insertAdjacentHTML('beforeend', `<div class="m">under labels: ${all} points · highlighted: ${foc}</div>`);
+  }
+  // ---------- B
+  const B = document.getElementById('B');
+  for (const [m, t, note] of [['opacity', 'Opacity only', 'unsure arcs simply fade; easy to miss'], ['hatch', 'Hatching for all < 80%', 'texture on half of the arcs: noisy'], ['boundary', 'Dashed outline < 50%', 'outline competes with country lines'], ['combined', 'Opacity + hatching only < 50%', '5 of 34 arcs textured; used']]) {
+    const c = document.createElement('div'); c.className = 'cell' + (m === 'combined' ? ' pick' : '');
+    const svg = V21.orbits(D, { size: 600, rfrac: 0.4, uncertainty: m, countryLabels: 'none', yearLabels: 'none', id: 'b' + m }).replace('viewBox="0 0 600 600"', 'viewBox="300 60 240 240"');
+    c.innerHTML = `<h3>${t}</h3>${svg}<div class="m">${note}</div>`;
+    B.appendChild(c);
+  }
+  // ---------- C
+  const C = document.getElementById('C');
+  for (const k of D.escape.y_axis_comparison) {
+    const W = 420, H = 260, m = 34, ys = D.pairs.map(p => k.key === 'n' ? p.n : k.key === 'O' ? p.o : -Math.log10(p.p));
+    const y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const X = z => m + (z + 2.6) / 10.8 * (W - m - 8), Y = v => H - m - (v - y0) / (y1 - y0) * (H - m - 10);
+    let s = `<svg viewBox="0 0 ${W} ${H}"><line x1="${X(0)}" y1="6" x2="${X(0)}" y2="${H - m}" stroke="${T.ink3}"/>`;
+    D.pairs.forEach((p, i) => { s += `<circle cx="${f(X(p.z))}" cy="${f(Y(ys[i]))}" r="${p.sig ? 4 : 1.8}" fill="${p.sig ? T.gc : p.f === 'ME' && p.t === 'RS' ? T.sw : T.pos}" fill-opacity="${p.sig || (p.f === 'ME' && p.t === 'RS') ? 1 : 0.35}"/>`; });
+    s += `<text x="${m}" y="${H - 8}" font-size="11" fill="${T.ink2}">x = z · y = ${k.label}</text></svg>`;
+    const c = document.createElement('div'); c.className = 'cell' + (k.key === D.escape.chosen ? ' pick' : '');
+    c.innerHTML = `<h3>${k.label}</h3>${s}<div class="m">threshold: ${k.significance_is_threshold ? 'yes' : 'no'} · gap: ${f(k.gap_sig_vs_high_z_nonsig, 2)} · distinct y: ${k.distinct_values} · ρ(y, z) = ${f(k.spearman_with_z, 2)}</div><div class="m" style="color:${T.ink3}">pink = significant, gold = Montenegro → Serbia</div>`;
+    C.appendChild(c);
+  }
+  // ---------- D
+  const met = D.layout_refined.metrics;
+  const a = met.find(x => x.layout.startsWith('Version 2 (')), b = met.find(x => x.layout.startsWith('Version 2.1')), r = met.find(x => x.layout.startsWith('Random'));
+  document.getElementById('Dp').innerHTML = `Same communities and moves; the refined objective adds w = ${D.layout_refined.w_f} × (crossings involving Greece, Cyprus, San Marino or Italy + their turning), each normalised by random layouts. Trade-off: ${a.focus_crossings} → ${b.focus_crossings} crossings on the highlighted lines (−${Math.round((1 - b.focus_crossings / a.focus_crossings) * 100)}%) and ${f(a.focus_mean_disp_deg, 0)}° → ${f(b.focus_mean_disp_deg, 0)}° mean turn, but ${a.crossings} → ${b.crossings} crossings overall (+${Math.round((b.crossings / a.crossings - 1) * 100)}%). Random layouts: ${Math.round(r.crossings)} and ${Math.round(r.focus_crossings)}. With w = 1 the search found no change in highlighted crossings. The poster keeps the all-lines layout: the visual hierarchy (thick, haloed lines for four countries) separates them more than 24 fewer crossings would, and the benchmark stays one consistent measure. The interactive page offers both.`;
+  for (const [lay, t, M] of [['opt', 'Optimised for all lines (poster)', a], ['refined', 'Weighted toward the highlighted four', b]]) {
+    const c = document.createElement('div'); c.className = 'cell' + (lay === 'opt' ? ' pick' : '');
+    c.innerHTML = `<h3>${t}</h3>` + V21.orbits(D, { size: 560, width: 640, cx: 320, rfrac: 0.38, layout: lay, yearLabels: 'timeline', countryLabels: 'focus', id: 'd' + lay, bgOpacity: 0.25 }) + `<div class="m">crossings ${M.crossings} · highlighted ${M.focus_crossings} · highlighted turn ${f(M.focus_mean_disp_deg, 1)}° · order kept ${Math.round(M.order_stability * 100)}%</div>`;
+    document.getElementById('D').appendChild(c);
+  }
+  document.title = 'ready';
+});
+</script>
+</body>
+</html>
