@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Gravity of Votes: how the drawings were made</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 17mm 15mm}
+body{font:9.6pt/1.42 "Source Serif 4",Georgia,serif;color:#111;margin:0}
+h1{font-size:17pt;margin:0 0 2pt;line-height:1.1}
+h2{font:600 10.5pt Inter,Arial,sans-serif;margin:9pt 0 3pt}
+p{margin:0 0 5pt;text-align:justify;hyphens:auto}
+.by{font:8.5pt Inter,Arial,sans-serif;color:#444;margin-bottom:8pt}
+.eq{font:8.6pt "IBM Plex Mono",monospace;background:#f2f2f2;padding:2pt 6pt;display:inline-block;margin:1pt 0 4pt}
+table{border-collapse:collapse;width:100%;font:8.2pt Inter,Arial,sans-serif;margin:3pt 0 6pt}
+th,td{border-bottom:.5pt solid #bbb;padding:2pt 4pt;text-align:right}
+th:first-child,td:first-child{text-align:left}
+tr.b td{font-weight:600}
+.cols{columns:2;column-gap:7mm}
+.cols h2:first-child{margin-top:0}
+small{font-size:8pt;color:#444}
+</style>
+</head>
+<body>
+<h1>12 Points Forever? The Gravity of Votes</h1>
+<div class="by">Soyeong Jeong · Fiona Aurelia Tunggalmuljo · Mingwai Kelly Bin — how the graphs and layouts were produced. Interactive version: soyyeongg.github.io/eurovision-project/v2</div>
+<div class="cols" id="body"></div>
+<script src="orbits.js"></script>
+<script>
+{
+const f = V2.f, pct = v => Math.round(v * 100) + '%';
+fetch('data.json').then(r => r.json()).then(D => {
+  V2.prep(D); const F = V2.facts(D), M = D.meta, L = D.layout;
+  const m = n => L.metrics.find(x => x.layout.startsWith(n));
+  const opt = L.metrics.find(x => x.layout === L.chosen), rnd = m('Random (mean'), sd = m('Random (sd)');
+  const g = D.pairIndex['GR>CY'], c = D.pairIndex['CY>GR'], s = D.pairIndex['SM>IT'], me = D.pairIndex['ME>RS'];
+  const rows = ['Random (mean', 'Alphabetical', 'Version 1 order', 'Circular sweeps only', 'Sweeps + hill climbing', 'Sweeps + hill climbing + annealing'].map(m);
+  document.getElementById('body').innerHTML = `
+<h2>Question and data</h2>
+<p>We ask whether Eurovision jury voting alliances survive <i>time</i> (do voting communities persist?), <i>chance</i> (which pairs exceed a popularity null model?) and <i>popularity</i> (what remains of the network once expected popularity is subtracted?). Data: jury votes of the nine Grand Finals 2016–2025 (no contest in 2020) from the Graph Drawing Contest Eurovision dataset; ${M.votes.toLocaleString('en')} votes after removing 172 results of juries replaced by substitutes. A <i>top vote</i> is a 10 or a 12. Every number in the drawings is computed by our scripts from these votes and stored in one data file that both the poster and the interactive page read.</p>
+
+<h2>Graph 01 — Alliance Orbits</h2>
+<p><b>Encoding.</b> Each contest is a ring; radius grows with the calendar year, so 2020 is an empty band. On each ring the countries of that contest occupy equal slots, grouped into their Louvain community (Blondel et al. 2008; per contest, edge weight = points/12 summed over both directions; best modularity of 20 seeds). A community is drawn as an arc whose angle is proportional to its size, with 1.6 empty slots between communities and a 22° wedge at 12 o'clock for year and ARI labels. A country is one line through its slots; a missing contest breaks the line.</p>
+<p><b>Uncertainty.</b> Louvain is re-run with ${M.runs} seeds per contest. For countries i, j in contest t,</p>
+<span class="eq">P_ij(t) = (1/R) Σ_r 1[c_i(t,r) = c_j(t,r)],  R = ${M.runs}</span>
+<p>and a community's stability is the mean P_ij over its member pairs, encoded as arc opacity, with hatching below 50%. Mean stability is ${pct(F.meanStab)} (range ${pct(F.minStab)}–${pct(F.maxStab)}); ${F.lowStab} of ${F.nCom} communities fall below 50%. Between rings we print the Adjusted Rand Index (Hubert &amp; Arabie 1985) with the previous contest, on the countries in both: mean ${f(F.conAri, 2)}, against ${f(F.runAri, 2)} between two runs on the same contest. The yearly reshuffling is therefore far larger than algorithm noise (a comparison, not a test).</p>
+<p><b>Layout.</b> Membership is a hard constraint; the layout chooses the cyclic order of communities on each ring (which also sets the ring's rotation) and the order of countries inside each community. A line between two rings turns by the signed circular displacement d = wrap(θ′ − θ) ∈ (−π, π], always the shorter way round, with the same easing for every line. Two lines therefore cross between rings exactly |⌊Δ₁/2π⌋ − ⌊Δ₀/2π⌋| times, where Δ₀ and Δ₁ are their angular differences before and after, which gives an exact crossing count on the circle. We minimise</p>
+<span class="eq">J = C/C₀ + D/D₀ + ½·S/S₀ + ½·B/B₀</span>
+<p>with C crossings, D total circular displacement, S order flips of two countries that share a community in both contests, and B bends (change of d between consecutive transitions); C₀…B₀ are their means over 200 random layouts, so every term is 1 for a random layout. The optimiser runs circular barycentric sweeps (forward and backward; each country's target is the circular mean of its neighbouring positions, the previous contest counted twice; the ring is then rotated to the best cyclic shift), followed by hill climbing on four moves: swap neighbouring communities, rotate a ring, reverse a community, swap two neighbours inside a community. Simulated annealing (20,000 steps, seed 42) from the hill-climbing result found no better layout and is not used.</p>
+<table><tr><th>Layout (same communities)</th><th>Crossings</th><th>Mean turn</th><th>Order kept</th><th>J</th><th>s</th></tr>
+${rows.map(r => `<tr class="${r.layout === L.chosen ? 'b' : ''}"><td>${r.layout.replace('Random (mean of 200)', 'Random, mean of 200')}</td><td>${Math.round(r.crossings)}${r === rnd ? ' ± ' + Math.round(sd.crossings) : ''}</td><td>${f(r.mean_disp_deg, 0)}°</td><td>${pct(r.order_stability)}</td><td>${f(r.J, 2)}</td><td>${f(r.runtime_s, 1)}</td></tr>`).join('')}
+<tr><td>Version 1 straight storyline</td><td>${L.v1_linear_crossings}</td><td colspan="4" style="text-align:left">other geometry; only crossings comparable</td></tr></table>
+<p>The optimised circle has ${opt.crossings} crossings, ${Math.round((1 - opt.crossings / rnd.crossings) * 100)}% fewer than random orders and ${Math.round((1 - opt.crossings / L.v1_linear_crossings) * 100)}% fewer than our Version 1 straight storyline (${L.v1_linear_crossings}); outer labels do not overlap. Lines still turn ${f(opt.mean_disp_deg, 0)}° on average, because the communities themselves change.</p>
+
+<h2>Graph 02 — Beyond the Gravity</h2>
+<p><b>Null model.</b> Each final is replayed ${M.sims.toLocaleString('en')} times (seed ${M.seed}): every jury gives its two top votes, without replacement, to finalists other than itself, with probability proportional to each finalist's total points that year + 1. For each directed pair with at least ${M.min_opps} shared finals (${M.tested.toLocaleString('en')} pairs) we record the observed count O, the simulated mean μ and SD σ, the empirical p = (#{sim ≥ O}+1)/(${M.sims.toLocaleString('en')}+1), and Benjamini–Hochberg FDR 5%. We re-ran the model to keep each pair's full simulated distribution; it reproduces the notebook's μ, σ and p exactly.</p>
+<p><b>Encoding.</b> Each pair is a dot; radius ∝ √(|z|/8) with z = (O − μ)/σ (no pair has σ = 0), so the dense centre opens up; angle = voting country, sectors grouped by region and sized by the number of tested pairs, recipients in the same order inside each sector. Filled dots got more top votes than expected, open rings fewer; a white ring marks the ${M.significant} pairs significant after FDR. We draw no threshold circle, because the FDR cut-off is not a fixed z: Montenegro → Serbia has z = ${f(me.z, 1)} (${me.o} of ${me.n} finals) but q = ${f(me.q, 2)}. Greece → Cyprus (${g.o}/${g.n}, μ ${f(g.mu, 2)}), Cyprus → Greece (${c.o}/${c.n}, μ ${f(c.mu, 2)}) and San Marino → Italy (${s.o}/${s.n}, μ ${f(s.mu, 2)}) are significant (q = ${f(g.q, 3)}).</p>
+
+<h2>Graph 03 — The Gravity Filter</h2>
+<p>Observed weight O_ij and expected weight E_ij = μ_ij in top votes over 2016–2025, residual R_ij = O_ij − E_ij. All four views (observed, expected, residual, significant only) share one node layout: Kamada–Kawai (1989) on the observed network, both directions summed, with an edge of w top votes having length 1/w; each node's distance from the centre is then square-rooted to spread the dense core. Node area ∝ Σ_i E_ij, the top votes a country should receive from popularity alone; PageRank is offered only as a separate optional encoding. The interactive slider shows W(λ) = O − λE as a visual blend; significance comes only from the FDR result. ${F.observedEdges} pairs exchanged at least one top vote; ${M.significant} remain after the filter. Sweden received ${F.seIn.o} top votes against ${f(F.seIn.mu, 0)} expected, yet none of its ${F.seIn.n} incoming pairs is significant on its own.</p>
+
+<h2>What is new, and limits</h2>
+<p>Established methods: Louvain, ARI, Monte Carlo null models, FDR, stress layout, storyline crossing reduction by sweeps (Tanahashi &amp; Ma 2012). Adapted: the sweep to a circle with an exact cyclic crossing count and free ring rotation. New combination: per-community uncertainty from repeated runs drawn in the layout, linked to an anomaly map of all tested pairs and a fixed-coordinate popularity filter. We did not run a systematic literature review, so we do not claim the radial layout itself is new. Limits: 3–9 finals per pair is little data, so a non-significant pair may still be a real preference; the null model knows only popularity; communities depend on Louvain's resolution.</p>
+<p><small>References: Blondel V. et al. (2008) Fast unfolding of communities in large networks. Hubert L., Arabie P. (1985) Comparing partitions. Benjamini Y., Hochberg Y. (1995) Controlling the false discovery rate. Kamada T., Kawai S. (1989) An algorithm for drawing general undirected graphs. Tanahashi Y., Ma K.-L. (2012) Design considerations for optimizing storyline visualizations.</small></p>`;
+  document.title = 'ready';
+});
+}
+</script>
+</body>
+</html>
