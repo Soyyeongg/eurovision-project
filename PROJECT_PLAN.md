@@ -216,17 +216,18 @@ Requirements for the poster:
 1. Agree on a one-sentence main message as a team.
 2. Create every figure in Section 13 of the notebook and save it to `visualization/poster/`.
 3. Reuse the same country order and positions across periods.
-4. Include the research question, the null model, and the limitations.
+4. Follow the format of a Graph Drawing Contest poster: the research question and the short answer go in the title area, the method goes in one short strip, and the figures carry the findings. There is no separate box for the question, the answer or the limitations. The limitations stay in the notebook, on the explainer site, and in the presentation.
 
-**Layout idea to discuss**
+**Current layout (A0, draft)**
 
 | Part | Content | Why |
 | --- | --- | --- |
-| Main | Country x country matrix, ordered by community, with yearly detail in each cell | It can show nearly all relationships without becoming unreadable |
-| Supporting | Network of the persistent and statistically unusual relationships | It keeps the network view promised in our pitch |
-| Stories | 2-3 selected relationships | They make the findings memorable |
-
-The draft network code in Section 9 of the notebook can be reused.
+| Title area | Question, short answer ("Rarely, and not for long"), authors, and a 1–12 points motif with 10 and 12 marked | The reader sees the question and the answer first |
+| Main | Storyline of yearly jury blocs, 2016–2025, with each year's winner and the share of 100 Louvain runs in which a pair shares a bloc | It shows every country and how blocs change over time |
+| Supporting | Jury points of five pairs against what popularity predicts | It shows which pairs are beyond chance |
+| Supporting | Map of strong jury pairs: held, new and faded between 2016–2019 and 2021–2025 | It shows that alliances fade and new ones follow the winners |
+| Stories | Four short cards (Greece ↔ Cyprus, San Marino → Italy, Germany & Belgium, Sweden) | They make the findings memorable |
+| Method | One strip: the popularity null model and the over-time analysis | Readers can check how we got the answer |
 
 ### Soyeong
 
@@ -306,7 +307,7 @@ The repository is private for now, because we did not find a license for the dat
 
 ## 12. Data Source and Contest Theme
 
-The data comes from the [Graph Drawing Contest Eurovision dataset](https://github.com/Graph-Drawing-Contest/eurovision-dataset), at commit `1f39f6b`. The 2026 contest deadline has passed, so the course requirements in Section 3 come first. Its advice is still useful for our poster: state the question on the poster, show most of the relationships, and aim for readability and interesting findings.
+The data comes from the [Graph Drawing Contest Eurovision dataset](https://github.com/Graph-Drawing-Contest/eurovision-dataset), at commit `1f39f6b`. The 2026 contest deadline has passed, so the course requirements in Section 3 come first. Its advice is still useful for our poster: state the question on the poster, show most of the relationships, and aim for readability and interesting findings. We follow the format of a contest poster (see Section 8).
 
 ## 13. Definition of Done
 
