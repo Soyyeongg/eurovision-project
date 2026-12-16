@@ -185,8 +185,8 @@ summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}
 
 <section class="band pink" id="last">
 <div class="wrap">
-<h2>Do alliances last? Of 16 strong early alliances, 3 held</h2>
-<p>We split the contests in two halves: 2016–2019 and 2021–2025. For every pair that met in at least 3 finals in each half, the chart shows how often the jury gave a 10 or 12: first half on the left, second half on the right. <b>A stable alliance would run flat.</b></p>
+<h2>Do alliances last? Too few finals to tell</h2>
+<p>We split the contests in two halves: 2016–2019 and 2021–2025. For every pair that met in at least 3 finals in each half, the chart shows how often the jury gave a 10 or 12: first half on the left, second half on the right. <b>A stable alliance would stay high</b>, though with so few finals chance also moves the lines.</p>
 <p>We follow the 16 pairs that gave top points in at least half of the early finals. Only 3 still did so later (bold lines ending above the dashed line). The other 13 dropped (grey). The pale grey lines are the other 426 pairs.</p>
 <div class="scroll" style="margin-top:16px"><svg class="slope" id="slope" role="img" aria-label="Slope chart: share of finals with a 10 or 12 in 2016 to 2019 against 2021 to 2025, per jury pair. Of 16 pairs at 50 percent or more early, 3 stayed at 50 percent or more: San Marino to Italy, Greece to Cyprus, Finland to Sweden."></svg></div>
 <div class="key"><span><b style="color:var(--claret)">━</b> Greece → Cyprus and <b style="color:var(--teal)">━</b> San Marino → Italy, the two alliances beyond chance (colours as on the maps)</span><span><b>━</b> Finland → Sweden: held, not beyond chance</span><span><b style="color:var(--grey)">━</b> faded: half or more early, less later</span><span>pale grey: all other pairs</span><span>thicker line: more pairs on the same path</span></div>
@@ -202,6 +202,7 @@ summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}
 <p class="readout" id="chInfo" aria-live="polite">Point at or tap an arrow to see the pair and its counts.</p>
 <p style="margin-top:18px"><b>Most early "alliances" were votes for winners.</b> 15 of the 16 pointed at Sweden or Italy, first and fourth in the popularity ranking above. Greece → Cyprus is the only one that did not. The new pairs follow the winners too: <span id="chHub"></span></p>
 <p><b>Even the 3 that held are thin evidence.</b> Each half has only 3 to 5 finals per pair (the counts are on the chart), so a single vote moves a line by 20 to 33 points. That is too little data: within one half, no jury pair is beyond chance. Across all 442 pairs, the first half predicts the second only weakly (correlation 0.24, where 1 would mean the same pattern).</p>
+<p><b>The drop is what chance alone would give.</b> Even if no pair had changed at all, chance would leave only about 1 in 4 of the early strong pairs strong again (between 12% and 41% in 20,000 simulations in which every pair keeps one rate for both halves). We see 3 of 16 (19%), so the drop does not show that alliances faded.</p>
 </div>
 </section>
 
@@ -213,7 +214,7 @@ summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}
 <div class="pick"><label for="who">Highlight a country<select id="who"></select></label></div>
 <div class="chips" id="whoChips"></div>
 <div class="scroll" style="margin-top:16px"><svg class="story" id="story" role="img" aria-label="Storyline chart of yearly voting blocs from 2016 to 2025"></svg></div>
-<div class="key"><span><b style="color:var(--claret)">━</b> Greece and Cyprus</span><span><b style="color:var(--teal)">━</b> San Marino and Italy (the two alliances, colours as above; faint when you pick another country)</span><span><b>━</b> any other country you pick, <b style="color:var(--grey)">━</b> its most frequent bloc partner</span><span>outlined box: the two share a bloc that year</span><span>label above a box: its main region(s); "Mixed" when no two regions make up 60%</span><span>dotted: no valid jury vote that year</span></div>
+<div class="key"><span><b style="color:var(--claret)">━</b> Greece and Cyprus</span><span><b style="color:var(--teal)">━</b> San Marino and Italy (the two alliances, colours as above; faint when you pick another country)</span><span><b>━</b> any other country you pick, <b style="color:var(--grey)">━</b> its most frequent bloc partner</span><span>outlined box: shared bloc in the notebook's run; the % row counts 100 runs</span><span>label above a box: its main region(s); "Mixed" when no two regions make up 60%</span><span>dotted: no valid jury vote that year</span></div>
 <p id="whoTxt" style="margin-top:14px"></p>
 <p class="small">On average, two countries share a bloc in about <span id="med">25%</span> of contests. Greece and Cyprus share one in 7 of 9.</p>
 <p><b>Same bloc is not the same as friendship.</b> Germany and Belgium shared a bloc in 5 of 9 contests, yet neither jury ever gave the other a 10 or 12. A bloc means two countries voted in a similar way that year; the friendship test above is about top points beyond popularity.</p>
@@ -234,8 +235,8 @@ summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}
 <ul>
 <li><b>Juries mostly vote for songs.</b> Once popularity is accounted for, only Greece ↔ Cyprus and San Marino → Italy stand out.</li>
 <li><b>The public is more loyal, and mostly to neighbours.</b> 26 public pairs are beyond chance. Counted as country pairs, 14 of 23 share a border and 4 more are across a short stretch of sea: Latvia → Lithuania, Croatia → Serbia, Romania → Moldova. Most of the other 5 link countries with large emigrant communities, such as the UK → Poland and Italy → Moldova.</li>
-<li><b>Alliances fade.</b> Of 16 pairs strong in 2016–2019, 3 were still strong in 2021–2025, and 15 of the 16 pointed at Sweden or Italy, first and fourth in popularity.</li>
-<li><b>Blocs don't last.</b> From one contest to the next, the blocs barely match (similarity between −0.04 and 0.18, where 1 would mean identical).</li>
+<li><b>Strong pairs follow the winners.</b> 15 of the 16 pairs strong in 2016–2019 pointed at Sweden or Italy, first and fourth in popularity. With 3 to 5 finals per half, we can't tell whether single pairs faded.</li>
+<li><b>Blocs don't last.</b> From one contest to the next, the blocs barely match (similarity between −0.04 and 0.18, where 1 would mean identical). Two Louvain runs on the same year agree far more (0.51 on average), so this is real change, not algorithm noise.</li>
 <li><b>"Not beyond chance" is not "no friendship".</b> It means the evidence is not strong enough. Finland → Sweden (6 of 9 finals, against 1.5 of 9 predicted by popularity) is unusual, but with 1,453 pairs tested it does not clear the bar.</li>
 <li><b>Not proof of anything shady.</b> A shared language, culture or taste in music can explain a pattern. We show patterns, not motives.</li>
 </ul>
