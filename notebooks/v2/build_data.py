@@ -2,7 +2,7 @@
 
 Run from the repository root, after mc_null.py and radial_layout.py:
     python notebooks/v2/build_data.py
-Writes visualization/v2/data.json.
+Writes visualization/v2.0/data.json.
 
 Everything comes from the notebook's outputs or is recomputed from the same data:
   pairs         results/statistics/hypothesis_test_results.csv  (1,453 directed pairs with 3+ shared finals)
@@ -24,7 +24,7 @@ from networkx.algorithms.community import louvain_communities
 from sklearn.metrics import adjusted_rand_score
 
 YEARS = [2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025]
-OUT = Path("visualization/v2"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = Path("visualization/v2.0"); OUT.mkdir(parents=True, exist_ok=True)
 R = 100
 
 votes = pd.read_csv("data/processed/voting_opportunities.csv")

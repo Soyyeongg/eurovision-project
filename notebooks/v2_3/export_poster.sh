@@ -5,8 +5,8 @@
 #   python3 -m http.server 8792 --directory visualization &   then   bash notebooks/v2_3/export_poster.sh
 set -e
 C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-U=http://localhost:8792/v2.3/poster.html
-cd visualization/v2.3
+U=http://localhost:8792/v2/poster.html
+cd visualization/v2
 for t in light dark; do
   s=$([ $t = light ] && echo "" || echo "_dark")
   "$C" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=9000 --print-to-pdf=poster_v23$s.pdf "$U?theme=$t" 2>/dev/null

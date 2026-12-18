@@ -24,6 +24,20 @@ results/clustering/    Clustering and temporal results
 visualization/poster/  A0 poster files
 ```
 
+## Poster versions
+
+| Version | Poster and interactive page | Files to edit |
+| --- | --- | --- |
+| Version 1 (storyline) | [soyyeongg.github.io/eurovision-project](https://soyyeongg.github.io/eurovision-project/) | Poster: `visualization/poster/v1/`. Interactive page: `index.html` on the `gh-pages` branch |
+| Version 2 (Alliance Orbits) | [soyyeongg.github.io/eurovision-project/v2](https://soyyeongg.github.io/eurovision-project/v2/) | `visualization/v2/` (the live site is a copy on the `gh-pages` branch, folder `v2/`) |
+
+Version 2 at a glance:
+
+- `poster.html`: the A0 poster. `index.html` and `app.js`: the interactive page. `orbits23.js`: draws every graph for both.
+- `data.json`: all numbers, built by `notebooks/v2_3/build_data_v23.py`. Do not edit it by hand.
+- To export the poster again (PDF, PNG, SVG), run from the repository root: `python3 -m http.server 8792 --directory visualization &`, then `bash notebooks/v2_3/export_poster.sh`.
+- Earlier drafts are kept unchanged in `visualization/v2.0/`, `v2.1/` and `v2.2/`.
+
 ## Setup
 
 ```bash

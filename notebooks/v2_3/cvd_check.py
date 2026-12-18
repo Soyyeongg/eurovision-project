@@ -1,7 +1,7 @@
 """Colour-vision-deficiency check for the Version 2.3 poster (Machado, Oliveira & Fernandes 2009, severity 1.0).
 
 Run from the repository root:  python notebooks/v2_3/cvd_check.py
-Writes visualization/v2.3/cvd_check.png (light poster simulated four ways) and results/v2_3/cvd_check.json
+Writes visualization/v2/cvd_check.png (light poster simulated four ways) and results/v2_3/cvd_check.json
 (CIEDE76 distances between the key hues under each simulation; > 20 is clearly distinguishable).
 """
 import json
@@ -44,7 +44,7 @@ json.dump(out, open("results/v2_3/cvd_check.json", "w"), indent=1)
 for k, v in out.items():
     print(k, "GR/CY vs SM/IT:", v["focus_pair_distance"], "closest:", v["closest"][:2])
 
-im = np.asarray(Image.open("visualization/v2.3/poster_v23_web.png").convert("RGB")).astype(float) / 255
+im = np.asarray(Image.open("visualization/v2/poster_v23_web.png").convert("RGB")).astype(float) / 255
 tiles = []
 for name, m in M.items():
     t = Image.fromarray((sim(im, m) * 255).astype(np.uint8)).resize((530, 750), Image.LANCZOS)
@@ -54,4 +54,4 @@ for name, m in M.items():
 W = Image.new("RGB", (530 * 4 + 30, 790), "white")
 for i, t in enumerate(tiles):
     W.paste(t, (i * 540, 0))
-W.save("visualization/v2.3/cvd_check.png")
+W.save("visualization/v2/cvd_check.png")

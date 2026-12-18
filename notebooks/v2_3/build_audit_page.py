@@ -1,4 +1,4 @@
-"""Builds visualization/v2.3/audit.html: the Version 2.2 scientific audit, the measured design decisions,
+"""Builds visualization/v2/audit.html: the Version 2.2 scientific audit, the measured design decisions,
 the colour-vision check, the changelog from Version 2.1 and a heuristic (not user-tested) evaluation.
 
 Version 2.3 = Version 2.2 + vote matrix + story markers + direct headline; the Version 2.2 audit still applies.
@@ -227,8 +227,8 @@ simulation histograms by <code>notebooks/v2_2/audit_v22.py</code>, without the d
 <li><code>bash notebooks/v2_3/export_poster.sh</code> — PDF, PNG, SVG, per-graph SVG and the CVD check;</li>
 <li><code>python notebooks/v2_3/build_data_v23.py</code>, then <code>python notebooks/v2_3/build_audit_page.py</code> — this page.</li>
 </ol>
-<p>The drawing code is <code>visualization/v2.3/orbits23.js</code>. Versions 1, 2, 2.1 and 2.2 are unchanged in their own folders.</p>
+<p>The drawing code is <code>visualization/v2/orbits23.js</code>. Versions 1, 2, 2.1 and 2.2 are unchanged in their own folders.</p>
 </main></body></html>
 """
-open("visualization/v2.3/audit.html", "w").write(html)
+open("visualization/v2/audit.html", "w").write(html)
 print("audit.html written")

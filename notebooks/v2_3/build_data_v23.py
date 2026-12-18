@@ -5,7 +5,7 @@ rebuilds each row from data/processed/voting_opportunities.csv (substitute jurie
 its count of 10s and 12s and its number of shared finals equal O and n of the Monte Carlo test.
 
 Run from the repository root:  python notebooks/v2_3/build_data_v23.py
-Writes visualization/v2.3/data.json and results/v2_3/matrix_check.json.
+Writes visualization/v2/data.json and results/v2_3/matrix_check.json.
 """
 import json
 import pandas as pd
@@ -29,4 +29,4 @@ ok = all(r["matches_test"] and r["matches_data_json"] for r in out)
 json.dump({"all_ok": ok, "rows": out}, open("results/v2_3/matrix_check.json", "w"), indent=1)
 print("ALL OK" if ok else "MISMATCH")
 D["meta"]["version"] = "2.3"
-json.dump(D, open("visualization/v2.3/data.json", "w"), separators=(",", ":"))
+json.dump(D, open("visualization/v2/data.json", "w"), separators=(",", ":"))

@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import spearmanr
 
-D = json.load(open("visualization/v2/data.json"))
+D = json.load(open("visualization/v2.0/data.json"))
 R = json.load(open("results/v2_1/radial_layout_refined.json"))
 P = D["pairs"]
 m = len(P)

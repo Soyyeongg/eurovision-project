@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gravity of Votes</title>
+<meta name="claude:search" content="An interactive scientific visualization of Eurovision jury voting from 2016 to 2025, in three linked views: a radial timeline of yearly voting communities, a radial map of how far each jury pair departs from a popularity null model, and a network that subtracts expected popularity. Readers hover, select countries or pairs, filter, and follow a guided tour. Dark navy page with rose, teal, lavender and gold highlights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0D1522;--bg2:#131E2D;--ink:#F4F1EA;--mute:#A8B5C5;--net:#657487;--grid:#354354;--gc:#F06A9B;--si:#55D6D9;--db:#A99BC9;--sw:#D6AD68;--neg:#6f8fb8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+p{margin:0 0 .8em}
+a{color:var(--si)}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.num,code,.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.mute{color:var(--mute)}
+.small{font-size:13px;color:var(--mute);line-height:1.45}
+header.hero{padding-top:clamp(28px,4vw,48px);padding-bottom:8px}
+.hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.5px}
+.hero .sub{font-family:"Source Serif 4",serif;font-size:clamp(22px,2.6vw,30px);margin-top:6px}
+.hero .sub2{color:var(--mute);margin-top:4px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:14px;margin-top:14px}
+.hero .lead{max-width:62ch;font-size:17px;margin-top:18px}
+.hero .q{font-family:"Source Serif 4",serif;font-size:21px;font-style:italic}
+button,select,input[type=search],input[type=text]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid var(--grid);border-radius:6px;min-height:44px;padding:0 12px}
+button{cursor:pointer}
+button:hover{border-color:var(--mute)}
+button[aria-pressed=true]{background:#24324a;border-color:var(--mute)}
+:focus-visible{outline:2px solid var(--si);outline-offset:2px}
+label{font-size:14px;color:var(--mute)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--sw);min-height:32px}
+.selbar{position:sticky;top:0;z-index:20;background:rgba(13,21,34,.94);backdrop-filter:none;border-bottom:1px solid var(--grid);padding:8px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+.selbar .chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--grid);border-radius:999px;padding:2px 10px;font-size:13px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);grid-template-areas:"t c" "k c";gap:8px 36px;align-items:start}
+.htext{grid-area:t}.hgrid>.canvas{grid-area:c;position:sticky;top:60px}.hctrl{grid-area:k}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "c" "k"}.hgrid>.canvas{position:relative;top:0}}
+.h2t{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.chap{border-top:1px solid var(--grid)}
+.chap .kick{color:var(--mute);font-size:14px;margin-bottom:6px}
+.chap h2{font-size:clamp(30px,4vw,44px);margin-bottom:6px}
+.chap .q2{color:var(--mute);font-size:17px;margin-bottom:18px;max-width:70ch}
+.fig{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.fig{grid-template-columns:minmax(0,1fr)}}
+.canvas{position:relative;background:var(--bg);border:1px solid var(--grid);border-radius:8px;overflow:hidden;touch-action:none}
+.canvas svg{display:block;width:100%;height:auto}
+.panel{display:flex;flex-direction:column;gap:14px}
+.panel h3{font-size:19px}
+fieldset{border:1px solid var(--grid);border-radius:8px;padding:10px 12px;margin:0;display:flex;flex-direction:column;gap:8px}
+legend{padding:0 6px;font-size:13px;color:var(--mute)}
+.key{display:grid;grid-template-columns:42px minmax(0,1fr);gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.key svg{display:block}
+.tip{position:fixed;z-index:50;pointer-events:none;background:#0a111c;border:1px solid var(--grid);border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.45;max-width:320px;display:none;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+.tip b{color:var(--ink)}
+.detail{background:var(--bg2);border-radius:8px;padding:12px 14px;font-size:14px}
+.detail table{width:100%;border-collapse:collapse;font-size:13px}
+.detail td{padding:3px 0;border-bottom:1px solid #1d2a3c}
+.detail td:last-child{text-align:right;font-family:"IBM Plex Mono",monospace}
+.cobar{display:grid;grid-template-columns:44px minmax(0,1fr) 46px 18px;gap:6px;align-items:center;font-size:12px;font-family:"IBM Plex Mono",monospace}
+.cobar .bar{height:10px;background:#1d2a3c;border-radius:2px;overflow:hidden}
+.cobar .bar i{display:block;height:100%;background:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--grid);border-radius:8px;padding:16px;text-align:left;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.5;min-height:auto}
+.card h3{font-size:22px;margin:4px 0 8px}
+.card .tag{font-size:13px;color:var(--mute)}
+.methods{columns:2 380px;column-gap:40px;font-size:15px}
+.methods h3{font-size:19px;margin:14px 0 6px;break-after:avoid}
+.methods p{break-inside:avoid}
+.eq{font-family:"IBM Plex Mono",monospace;font-size:14px;background:var(--bg2);padding:6px 10px;border-radius:6px;display:block;margin:6px 0 10px;overflow-x:auto}
+.scroll{overflow-x:auto}
+table.m{border-collapse:collapse;font-size:13px;width:100%}
+table.m th,table.m td{padding:6px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+table.m th:first-child,table.m td:first-child{text-align:left}
+table.m tr.best td{color:var(--sw)}
+.poster img{width:100%;max-width:760px;display:block;border:1px solid var(--grid);border-radius:6px}
+.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;width:min(680px,calc(100% - 24px));background:#0a111c;border:1px solid var(--mute);border-radius:10px;padding:14px 16px;display:none;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.tour .step{font-size:13px;color:var(--mute)}
+.tour p{margin:4px 0 10px}
+.loading{padding:40px;color:var(--mute)}
+footer{color:var(--mute);font-size:13px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* highlight classes */
+svg.focus .trj{stroke-opacity:.08}
+svg.focus .trj.case{stroke-opacity:.25}
+svg.focus .dot{fill-opacity:.15}
+svg.focus .lab{opacity:.3}
+svg.focus .trj.on{stroke-opacity:1;stroke-width:2.6}
+svg.focus .dot.on{fill-opacity:1}
+svg.focus .lab.on{opacity:1}
+svg.focus .pp{opacity:.12}
+svg.focus .pp.on{opacity:1}
+svg.focus .ed{opacity:.08}
+svg.focus .ed.on{opacity:1}
+svg.focus .ed.rev{opacity:.55}
+svg.focus .nd{opacity:.35}
+svg.focus .nd.on{opacity:1}
+.hit{cursor:pointer}.sec{cursor:help}.pp,.nd,.ed{cursor:pointer}
+</style>
+</head>
+<body>
+<div class="selbar" id="selbar" aria-live="polite"><span class="mute">Selection</span><span class="chips" id="selChips"><span class="mute">none: hover or click a country, a pair or a case below</span></span><span id="selPair" class="mute"></span><button id="selClear" type="button" style="min-height:36px">Clear</button></div>
+
+<section class="band hero" id="time"><div class="wrap hgrid">
+  <div class="htext">
+  <div class="meta"><span>Eurovision Song Contest</span><span>2016–2025 · jury voting · network science</span></div>
+  <h1>12 Points Forever?</h1>
+  <div class="sub">The Gravity of Votes</div>
+  <div class="sub2">Separating popularity from loyalty in Eurovision voting networks</div>
+  <p class="lead"><span class="q">Do voting alliances survive time, chance and popularity?</span> <span id="finding">Loading the data…</span></p>
+  <div class="row"><button id="tourBtn" type="button">Follow the evidence</button><span class="small">A nine-step guided tour. You can pause or leave it at any step.</span></div>
+
+  <div class="kick" style="margin-top:26px">01 — Time</div>
+  <h2 class="h2t">Alliances are not fixed.</h2>
+  <p class="q2">Alliance Orbits: each ring is one contest, from 2016 in the centre to 2025 at the edge. Each arc is one voting community that year, sized by its number of countries. Each line is one country.</p>
+  </div>
+  <div class="canvas" id="orbBox"><div class="loading" id="loading">Loading data…</div></div>
+  <div class="panel hctrl">
+      <fieldset><legend>Find and compare</legend>
+        <input type="search" id="search" list="countryList" placeholder="Country, e.g. Greece" aria-label="Search for a country">
+        <datalist id="countryList"></datalist>
+        <span class="small">Click a line to lock it. Click a second country to compare the two. Ctrl or ⌘ + scroll, or pinch, to zoom; drag to pan.</span>
+      </fieldset>
+      <fieldset><legend>Contests</legend>
+        <div class="row"><label for="y0">From</label><select id="y0"></select><label for="y1">to</label><select id="y1"></select></div>
+        <div class="row"><button id="play" type="button">Play</button><button id="restart" type="button">Restart</button><label for="speed">Speed</label><select id="speed"><option value="0.5">slow</option><option value="1" selected>normal</option><option value="2">fast</option></select></div>
+      </fieldset>
+      <fieldset><legend>Show</legend>
+        <div class="row"><button id="tBg" type="button" aria-pressed="true">Other countries</button><button id="tStab" type="button" aria-pressed="true">Stability</button><button id="tAri" type="button" aria-pressed="true">ARI</button><button id="oReset" type="button">Reset view</button></div>
+      </fieldset>
+      <div class="key" id="orbKey"></div>
+      <div class="detail" id="cmp"><b>Compare two countries</b><p class="small" style="margin:4px 0 0">Select two countries to see, for every contest, the share of the 100 Louvain runs that put them in the same community.</p></div>
+  </div>
+</div></section>
+
+<section class="chap band" id="chance"><div class="wrap">
+  <div class="kick">02 — Chance</div>
+  <h2>Strong voting is not necessarily exceptional voting.</h2>
+  <p class="q2">Beyond the Gravity: every one of the <span id="nTested">1,453</span> jury pairs with at least 3 shared finals. The centre is what popularity alone predicts; a pair sits further out the more its count of 10s and 12s departs from that prediction.</p>
+  <div class="fig">
+    <div class="canvas" id="anoBox"></div>
+    <div class="panel">
+      <fieldset><legend>Filter</legend>
+        <div class="row"><label for="aSrc">From</label><select id="aSrc"></select><label for="aDst">to</label><select id="aDst"></select></div>
+        <div class="row"><select id="aSig" aria-label="Significance"><option value="all">All pairs</option><option value="sig">Significant after FDR only</option></select><select id="aSign" aria-label="Direction of deviation"><option value="all">Above and below expectation</option><option value="pos">Above expectation</option><option value="neg">Below expectation</option></select></div>
+        <label for="aZ">Minimum |z|: <span id="aZv" class="num">0</span></label><input type="range" id="aZ" min="0" max="7" step="0.5" value="0">
+        <label for="aN">Minimum shared finals: <span id="aNv" class="num">3</span></label><input type="range" id="aN" min="3" max="9" step="1" value="3">
+        <div class="row"><button id="aRecip" type="button" aria-pressed="false">Reciprocal significant pairs</button><button id="aEff" type="button" aria-pressed="false">Radius: excess rate</button><button id="aReset" type="button">Reset</button></div>
+        <span class="small" id="aNote">Filters only change what you see. Significance is the reported result: Monte Carlo p-values, Benjamini–Hochberg FDR 5% over all 1,453 pairs.</span>
+      </fieldset>
+      <div class="detail" id="pairBox"><b>Click a pair</b><p class="small" style="margin:4px 0 0">You will see its numbers and its 10,000 simulated outcomes. Shift-click to add pairs to a comparison.</p></div>
+      <div class="detail" id="cmpPairs" style="display:none"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="chap band" id="gravity"><div class="wrap">
+  <div class="kick">03 — Gravity</div>
+  <h2>What remains after accounting for popularity?</h2>
+  <p class="q2">The Gravity Filter: the same countries in the same places throughout. Node area is popularity, the 10s and 12s a country should receive if juries voted by popularity alone. Only the edges change.</p>
+  <div class="fig">
+    <div class="canvas" id="graBox"></div>
+    <div class="panel">
+      <fieldset><legend>Network</legend>
+        <div class="row" role="group" aria-label="Network view"><button data-m="observed" type="button">Observed</button><button data-m="expected" type="button">Expected</button><button data-m="residual" type="button">Residual</button><button data-m="sig" type="button">Significant</button></div>
+        <label for="lam">Observed → popularity-adjusted: λ = <span id="lamv" class="num">0.00</span></label><input type="range" id="lam" min="0" max="1" step="0.01" value="0">
+        <span class="small">Shows W(λ) = O − λ·E. λ between 0 and 1 is a visual blend, not a separate model. Significance comes only from the button.</span>
+        <div class="row"><button id="gPlay" type="button">Play: observed → significant</button><button id="gReset" type="button">Reset</button></div>
+      </fieldset>
+      <fieldset><legend>Edges</legend>
+        <div class="row"><select id="gDir" aria-label="Edges of the selected countries"><option value="both">In and out of selection</option><option value="out">Outgoing only</option><option value="in">Incoming only</option></select></div>
+        <div class="row"><button id="gPos" type="button" aria-pressed="true">More than expected</button><button id="gNeg" type="button" aria-pressed="true">Less than expected</button></div>
+        <label for="gMin">Minimum |weight|: <span id="gMinv" class="num">0.05</span></label><input type="range" id="gMin" min="0.05" max="3" step="0.05" value="0.05">
+        <div class="row"><button id="gSize" type="button" aria-pressed="false">Node size: PageRank</button></div>
+      </fieldset>
+      <div class="key" id="graKey"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="chap band" id="findings"><div class="wrap">
+  <div class="kick">04 — Findings</div>
+  <h2>Four countries, four different stories.</h2>
+  <p class="q2">Click a case to select it in all three views.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="chap band" id="methods"><div class="wrap">
+  <div class="kick">05 — Methods</div>
+  <h2>How the drawings are made.</h2>
+  <div class="methods" id="methodsText"></div>
+  <h3 style="font-size:22px;margin:26px 0 8px">Layout of Alliance Orbits, measured</h3>
+  <p class="small">All layouts keep each country in its community. Crossings and displacement are counted between consecutive contests; J is the objective (1 per term for an average random layout).</p>
+  <div class="scroll"><table class="m" id="metrics"></table></div>
+  <h3 style="font-size:22px;margin:26px 0 8px">Version 1 and Version 2</h3>
+  <div class="scroll"><table class="m" id="v1v2"></table></div>
+</div></section>
+
+<section class="chap band poster" id="poster"><div class="wrap">
+  <div class="kick">06 — Poster</div>
+  <h2>The Version 2 poster.</h2>
+  <p class="q2">Drawn by the same code from the same data file as this page.</p>
+  <div class="row" style="margin-bottom:14px"><a href="https://soyyeongg.github.io/eurovision-project/v2.0/poster_v2.pdf" target="_blank" rel="noopener">Poster PDF (vector, A0)</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/poster_v2.png" target="_blank" rel="noopener">Poster PNG (4492 × 6348)</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/poster_v2_web.png" target="_blank" rel="noopener">Poster PNG (1061 × 1500)</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/description_v2.pdf" target="_blank" rel="noopener">How it was made (2 pages, PDF)</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/g01_alliance_orbits.svg" target="_blank" rel="noopener">Graph 01 SVG</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/g02_beyond_the_gravity.svg" target="_blank" rel="noopener">Graph 02 SVG</a><span class="mute">·</span><a href="https://soyyeongg.github.io/eurovision-project/v2.0/g03_gravity_filter.svg" target="_blank" rel="noopener">Graph 03 SVG</a></div>
+  <div class="row" style="margin-bottom:14px"><button type="button" data-copy="orbBox">Copy Graph 01 SVG</button><button type="button" data-copy="anoBox">Copy Graph 02 SVG</button><button type="button" data-copy="graBox">Copy Graph 03 SVG</button><span class="small" id="copyMsg"></span></div>
+  <img src="poster_v2_web.png" alt="The Version 2 poster: Alliance Orbits at the top, Beyond the Gravity and the Gravity Filter below.">
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>Soyeong Jeong · Fiona Aurelia Tunggalmuljo · Mingwai Kelly Bin.</p>
+  <p>Data: Graph Drawing Contest Eurovision dataset (github.com/Graph-Drawing-Contest/eurovision-dataset, commit 1f39f6b): nine Grand Finals 2016–2025, 8,827 jury votes after removing 172 substitute jury results. Code: github.com/Soyyeongg/eurovision-project.</p>
+</div></footer>
+
+<div class="tour" id="tour" role="dialog" aria-label="Follow the evidence"><div class="step" id="tStep"></div><p id="tText"></p><div class="row"><button id="tPrev" type="button">Back</button><button id="tNext" type="button">Next</button><button id="tPause" type="button">Pause</button><button id="tExit" type="button">Leave tour</button></div></div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="orbits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
