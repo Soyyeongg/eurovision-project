@@ -120,6 +120,9 @@ const V23 = (() => {
   }
   // sector fill opacity as a function of stability (shared by the graph and its legend)
   const stabOpacity = (s, mode) => mode === 'none' ? 0.12 : 0.04 + 0.26 * clamp((s - 0.35) / 0.6, 0, 1);
+  // Version 2 (final): three clearly separate fill steps that match the legend's three classes
+  const CERT_STEPS = [0.42, 0.2, 0.07];   // >= 80%, 50-80%, < 50% of runs
+  const certFill = (st, steps = CERT_STEPS) => st >= 0.8 ? steps[0] : st >= 0.5 ? steps[1] : steps[2];
 
   function orbits(D, o = {}) {
     prep(D);
@@ -143,7 +146,7 @@ const V23 = (() => {
       const d = sectorPath(G, a0 + gapA, a1 - gapA, rad(y) - band, rad(y) + band);
       const st = c.stability ?? 1, low = c.size > 1 && st < 0.5, dim = inR(y) ? 1 : 0.25;
       let op = unc === 'hatch' || unc === 'boundary' ? 0.16 : stabOpacity(st, unc);
-      if (unc === 'v22') op = (sep.fill ?? 0.6) * stabOpacity(st, 'combined');
+      if (unc === 'v22') op = c.size > 1 ? certFill(st, sep.steps) : (sep.fill ?? 0.6) * stabOpacity(st, 'combined');
       const dashed = (unc === 'boundary' || unc === 'v22') && low;
       let so = dashed ? 0.9 : 0.22, sw = dashed ? 1 : 0.5;
       if (unc === 'v22' && c.size > 1) { so = sep.strokeOp ?? 0.75; sw = sep.strokeW ?? 0.8; }
@@ -377,14 +380,14 @@ const V23 = (() => {
   }
 
   // legend pieces drawn with the same shapes as the graph
-  function arcSwatch(T, stab, mode, id) {
+  function arcSwatch(T, stab, mode, id, steps) {
     const w = 46, h = 22, r2 = 60, r1 = 52, cx = w / 2, cy = r2 + 3, a = 0.34;
     const G = { cx, cy };
     const d = sectorPath(G, -a, a, r1, r2);
     const low = stab < 0.5, dashed = mode === 'boundary' && low;
     let s = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><pattern id="hs${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="${T.sector}" stroke-width="1" stroke-opacity="0.7"/></pattern></defs>`;
     const v = mode === 'v22', dsh = dashed || (v && low);
-    s += `<path d="${d}" fill="${T.sector}" fill-opacity="${v ? 0.6 * stabOpacity(stab, 'combined') : mode === 'hatch' || mode === 'boundary' ? 0.16 : stabOpacity(stab, mode)}" stroke="${T.sector}" stroke-opacity="${v ? (low ? 0.9 : 0.75) : dashed ? 0.9 : 0.25}" stroke-width="${v ? (low ? 1 : 0.8) : dashed ? 1 : 0.6}" ${dsh ? 'stroke-dasharray="2.5 2"' : ''}/>`;
+    s += `<path d="${d}" fill="${T.sector}" fill-opacity="${v ? certFill(stab, steps) : mode === 'hatch' || mode === 'boundary' ? 0.16 : stabOpacity(stab, mode)}" stroke="${T.sector}" stroke-opacity="${v ? (low ? 0.9 : 0.75) : dashed ? 0.9 : 0.25}" stroke-width="${v ? (low ? 1 : 0.8) : dashed ? 1 : 0.6}" ${dsh ? 'stroke-dasharray="2.5 2"' : ''}/>`;
     if (((mode === 'combined' || mode === 'hatch' || v) && low) || (mode === 'hatch' && stab < 0.8)) s += `<path d="${d}" fill="url(#hs${id})"/>`;
     return s + `</svg>`;
   }
@@ -678,6 +681,6 @@ const V23 = (() => {
     return s + `</svg>`;
   }
 
-  return { voteMatrix, strip, schematic, placeYearLabels, labelCover, trajSamples, gravityZoom, THEMES, STYLE, prep, facts, co, sameCom, stabClass, orbits, orbitGeom, arcSwatch, lineSwatch, stabOpacity, escape, nullHist, gravity2, esc, f, minus };
+  return { voteMatrix, strip, schematic, placeYearLabels, labelCover, trajSamples, gravityZoom, THEMES, STYLE, prep, facts, co, sameCom, stabClass, orbits, orbitGeom, arcSwatch, lineSwatch, stabOpacity, certFill, CERT_STEPS, escape, nullHist, gravity2, esc, f, minus };
 })();
 if (typeof module !== 'undefined') module.exports = V23;

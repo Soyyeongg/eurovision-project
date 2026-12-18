@@ -167,7 +167,7 @@ fetch('data.json').then(r => r.json()).then(D => {
 
   // ---------------- Graph 01
   const OW = 742, OH = 590, cx = 362, cy = 318, rfrac = 0.405;
-  const sep = { fill: +(qs.get('fill') || 0.6), strokeOp: +(qs.get('sop') || 0.75), strokeW: +(qs.get('sw') || 0.8), gap: +(qs.get('gap') || 0) };
+  const sep = { fill: +(qs.get('fill') || 0.6), strokeOp: +(qs.get('sop') || 0.75), strokeW: +(qs.get('sw') || 0.8), gap: +(qs.get('gap') || 0), steps: qs.get('steps') ? qs.get('steps').split(',').map(Number) : undefined };
   $('g1').innerHTML = V.orbits(D, {
     theme, size: 600, width: OW, height: OH, cx, cy, rfrac: rfrac * 600 / 600, id: 'p',
     uncertainty: 'v22', separation: sep, bgOpacity: +(qs.get('bgop') || 0.32), bgWidth: 0.7,
@@ -179,13 +179,13 @@ fetch('data.json').then(r => r.json()).then(D => {
   const ico = inner => `<svg width="46" height="22" viewBox="0 0 46 22">${inner}</svg>`;
   $('howto').innerHTML = [
     [ico(`<path d="M8,21 A15,15 0 0 1 38,21" fill="none" stroke="${T.ink3}"/><path d="M2,21 A21,21 0 0 1 44,21" fill="none" stroke="${T.ink3}"/><path d="M23,20 L23,3" stroke="${T.ink}" stroke-width="1.2"/><path d="M20,6 L23,1 L26,6" fill="none" stroke="${T.ink}" stroke-width="1.2"/>`), 'Ring = one contest; time runs outward (2020: no contest).'],
-    [V.arcSwatch(T, 0.9, 'v22', 'h'), 'Arc = a voting community; longer = more countries.'],
+    [V.arcSwatch(T, 0.9, 'v22', 'h', sep.steps), 'Arc = a voting community; longer = more countries.'],
     [ico(`<path d="M2,17 C18,17 28,5 44,5" fill="none" stroke="${T.bgLine}" stroke-width="1.2"/><circle cx="2.5" cy="17" r="2" fill="${T.bgLine}"/><circle cx="43.5" cy="5" r="2" fill="${T.bgLine}"/>`), 'Line = one country; dot = its place in each contest.'],
   ].map(([a, b]) => `${a}<span>${b}</span>`).join('');
   $('unc').innerHTML = [
-    [V.arcSwatch(T, 0.95, 'v22', 'u1'), 'Together in ≥ 80% of runs: darker'],
-    [V.arcSwatch(T, 0.62, 'v22', 'u2'), '50–80%: lighter'],
-    [V.arcSwatch(T, 0.38, 'v22', 'u3'), `Under 50%: dashed, hatched (${F.lowStab} of ${F.nCom})`],
+    [V.arcSwatch(T, 0.95, 'v22', 'u1', sep.steps), 'Together in ≥ 80% of runs: strong fill'],
+    [V.arcSwatch(T, 0.62, 'v22', 'u2', sep.steps), '50–80%: light fill'],
+    [V.arcSwatch(T, 0.38, 'v22', 'u3', sep.steps), `Under 50%: dashed, hatched (${F.lowStab} of ${F.nCom})`],
   ].map(([a, b]) => `${a}<span>${b}</span>`).join('');
 
   $('pctRnd').textContent = `${Math.round(F.lessThanRandom * 100)}% fewer`;
