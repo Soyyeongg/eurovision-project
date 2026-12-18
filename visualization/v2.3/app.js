@@ -15,7 +15,7 @@ const S = {
 const name = c => D.countries[c]?.name || c;
 const pct = v => v === null || v === undefined ? '–' : Math.round(v * 100) + '%';
 const fmtP = p => p < 0.001 ? p.toExponential(1) : p.toFixed(3);
-const BASE = 'https://soyyeongg.github.io/eurovision-project/v2.3/';
+const BASE = 'https://soyyeongg.github.io/eurovision-project/v2/';
 
 async function load() {
   const r = await fetch('data.json');
@@ -499,6 +499,6 @@ load().then(data => {
   $('tPause').onclick = () => tourAuto ? tourPauseIt() : tourPlay();
   $('tExit').onclick = tourExit;
   addEventListener('keydown', e => { if (e.key === 'Escape') { tourExit(); hideTip(); } });
-  document.title = 'The Gravity of Votes · Version 2.3';
+  document.title = 'The Gravity of Votes · Version 2';
 }).catch(err => { $('loading').textContent = 'Could not load the data: ' + err.message; });
 }
